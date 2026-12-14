@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.2.0 (2026-12-12)
+
+- Added: Chapter 0 — A 30-Minute On-Ramp for AI Practitioners (00b-chapter-0-on-ramp.md).
+  Reproduce all 17 published scores in one command; mutation control; verification report.
+- Added: scripts/verify_all.py — stdlib-only verifier (sha256 + score + diff + mutation).
+- Updated: corpus count 619,440 (2026-12-12, after gap-fill round 2).
+
 ## v0.1.0-part2.1 (2026-12-12)
 
 - Updated: corpus count in Chapter 6 (S5.3) - 597/597 source books processed, 619,440 structured statements as of 2026-12-12 (after gap-fill round 2; previously 619,437 as of 2026-12-10). Machine-extracted; not verified item by item.
