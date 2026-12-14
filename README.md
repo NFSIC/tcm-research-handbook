@@ -10,8 +10,7 @@
 git clone https://github.com/NFSIC/tcm-research-handbook.git
 cd tcm-research-handbook
 
-# Download the audit-chain package (545 KB: 17 model logs + benchmark + scorer)
-curl -LO https://nfsic.org/data/audit_chain/audit_chain_20261203.zip
+# The audit-chain package (545 KB: 17 model logs + benchmark + scorer) is in data/ — no download needed
 
 # Verify all 17 published scores regenerate from raw logs
 python3 scripts/verify_all.py --zip audit_chain_20261203.zip \
