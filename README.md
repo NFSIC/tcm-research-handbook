@@ -10,14 +10,21 @@
 git clone https://github.com/NFSIC/tcm-research-handbook.git
 cd tcm-research-handbook
 
-# The audit-chain package (545 KB: 17 model logs + benchmark + scorer) is in data/ — no download needed
+# The audit-chain package (545 KB: 17 model logs + benchmark + scorer) ships in data/ — the
+# canonical copy, no download needed. Mirror: https://nfsic.org/data/audit_chain/audit_chain_20261203.zip
+# (both endpoints verified byte-identical, sha256 below, 2026-12-14; if they ever differ, the repo copy wins)
 
 # Verify all 17 published scores regenerate from raw logs
-python3 scripts/verify_all.py --zip audit_chain_20261203.zip \
+python3 scripts/verify_all.py --zip data/audit_chain_20261203.zip \
   --expect-sha 5d4cf0f3abda9d87f2c11981e68debf57e07a8d73933eca6eda2a8bab310d412
 ```
 
-Expected: `VERDICT: PASS` — 0 score cells differ (of 68 rows × 25 cols), mutation control moves ≥2 cells.
+Expected: `VERDICT: PASS` — 0 score cells differ.
+Grid semantics: 68 rows = 17 models × 4 tracks (T1 catalog compliance / T2 contraindication
+recognition / T3 substance–indication matching / combined); 25 compared columns per row (the
+26th, `log_file`, is provenance — it records which log YOU ran, and is reported separately).
+Mutation control corrupts 10 answers in one log and must hit exactly the two pinned cells —
+T1 score 0.442→0.389, combined score 0.634→0.616 — any other delta fails the run.
 
 Then read [**Chapter 0: A 30-Minute On-Ramp**](handbook/00b-chapter-0-on-ramp.md) for the full walkthrough:
 how to score your own model, how far to trust the numbers, and what you can/cannot verify without Chinese.
@@ -26,6 +33,13 @@ how to score your own model, how far to trust the numbers, and what you can/cann
 whether AI models comply with China's food-medicine homology catalog, plus a 597-book corpus of
 machine-extracted classical statements (619,440, not verified item-by-item), plus a methods handbook
 teaching you how to build the same infrastructure.
+
+> **What this benchmark does NOT test**
+> 1. Clinical efficacy or human safety of any formula — no claims are made about either.
+> 2. Knowledge of, or reasoning about, classical Chinese medicine — ground truth is rule-generated
+>    lookup/compliance against one published catalog and a contraindication rule set.
+> 3. Expert consensus — labels are provisional; 20 disputed items await practitioner adjudication
+>    (details: [Chapter 0 §0.4](handbook/00b-chapter-0-on-ramp.md#04-how-far-to-trust-the-numbers)).
 
 
 ## Authors & Affiliations
@@ -51,16 +65,20 @@ teaching you how to build the same infrastructure.
 
 ## Why open
 
-- Every number in our papers can be re-run from per-paper scripts with fixed seeds.
+- Every number in our papers can be re-run: the preprints' Zenodo records ship per-paper
+  supplement packages (scripts, fixed seeds); the series starts at
+  [DOI 10.5281/zenodo.24616266](https://doi.org/10.5281/zenodo.24616266), and the leaderboard
+  has the one-command recomputation package shown in the Quickstart above.
 - All 73 claims carry pre-written falsification conditions; negative results are published equally.
-- The companion benchmark's item bank v1.0 (300 items) is fully public:
-  [Zenodo — the ShiYao-Bench v2.3 record](https://zenodo.org/records/24654048).
+- The companion benchmark is fully public: ShiYao-Bench v2 manuscript (current v2.4) + supplement
+  package — [Zenodo DOI 10.5281/zenodo.24750598](https://doi.org/10.5281/zenodo.24750598).
 
 ## Related
 
 - Preprint series: [Zenodo — DOI 10.5281/zenodo.24616266 onwards](https://doi.org/10.5281/zenodo.24616266)
 - Portal: [nfsic.org](https://nfsic.org/) · FMH International Network
-- Benchmark governance: [Benchmark Governance Charter v1.0](https://nfsic.org/benchmark.html)
+- Governance: [Benchmark Governance Charter](https://nfsic.org/governance.html) (v1.0, 2026-12-02;
+  amendments logged on the site's News page) · [Ground-truth adjudication rules](https://nfsic.org/docs/gt-adjudication.html)
 
 ## License
 

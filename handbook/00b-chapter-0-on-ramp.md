@@ -38,17 +38,17 @@ published rescore tables.
 **IMPORTANT**: use THIS package for reproduction, not Zenodo 24751068 (the larger replication
 package has 13 documented Ubuntu portability issues).
 
-**One command** (after downloading the zip):
+**One command** (use the repo's `data/` copy, or the nfsic.org mirror — byte-identical, same sha256):
 
 ```
-python3 verify_all.py --zip audit_chain_20261203.zip --expect-sha 5d4cf0f3abda9d87f2c11981e68debf57e07a8d73933eca6eda2a8bab310d412
+python3 scripts/verify_all.py --zip data/audit_chain_20261203.zip --expect-sha 5d4cf0f3abda9d87f2c11981e68debf57e07a8d73933eca6eda2a8bab310d412
 ```
 
 The verifier (`verify_all.py`, stdlib-only Python) will:
 1. Check the zip SHA-256
 2. Score all 17 models × 300 items using the in-package scorer
 3. Diff against the shipped rescore table cell by cell (float cells with 1e-6 tolerance)
-4. Run a mutation control (corrupt 10 answers, confirm scores move)
+4. Run a mutation control (corrupt 10 answers, assert the exact pinned deltas)
 5. Write `verification_report.md` + `reproduction_status.json`
 
 **Expected output**: `VERDICT: PASS` with **0 score cells differing** on Windows Python 3.14
@@ -56,8 +56,9 @@ and ≤1 cell differing on Ubuntu Python 3.10 (float serialisation noise; docume
 Provenance column `log_file` will differ on all 68 rows — that column records which log file
 YOU ran, by design.
 
-If the verdict is PASS, the mutation control moved ≥1 published cell — proving the scorer is
-not a no-op.
+If the verdict is PASS, the mutation control hit the pinned exact deltas (T1 0.442→0.389,
+combined 0.634→0.616 on claude-opus-5) — proving the scorer is exactly right on the corrupted
+path, not merely sensitive.
 
 ## 0.3 Score your own model
 

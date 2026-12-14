@@ -1,0 +1,45 @@
+name: verify-quickstart
+
+# Runs the README quickstart verifier on every push/PR so verify_all.py cannot rot
+# (external review 2026-12-14: "without it, verify_all.py will break within half a year").
+# windows-latest is the STRICT lane: the shipped rescore table was generated on Windows,
+# where the diff is 0 cells. ubuntu-latest is INFORMATIONAL: cross-platform float
+# serialisation noise can produce <=1 differing cell (documented, Chapter 0 §0.2).
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 3 * * 1" # weekly, Monday 03:00 UTC
+
+jobs:
+  verify:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            informational: false
+          - os: ubuntu-latest
+            informational: true
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run the quickstart verifier (strict)
+        if: ${{ matrix.informational == false }}
+        run: python scripts/verify_all.py --zip data/audit_chain_20261203.zip --expect-sha 5d4cf0f3abda9d87f2c11981e68debf57e07a8d73933eca6eda2a8bab310d412
+      - name: Run the quickstart verifier (informational, Ubuntu float noise tolerated)
+        if: ${{ matrix.informational == true }}
+        continue-on-error: true
+        run: python scripts/verify_all.py --zip data/audit_chain_20261203.zip --expect-sha 5d4cf0f3abda9d87f2c11981e68debf57e07a8d73933eca6eda2a8bab310d412
+      - name: Upload verification report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: verification_report-${{ matrix.os }}
+          path: hb0_verify/pkg/audit_chain/verification_report.md
+          if-no-files-found: ignore

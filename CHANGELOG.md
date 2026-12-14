@@ -1,5 +1,30 @@
 # Changelog
 
+## v0.2.1 (2026-12-14)
+
+External-review hardening round (all changes machine-verified on this machine the same day):
+
+- Fixed: quickstart zip path — `--zip data/audit_chain_20261203.zip` (previous text pointed at
+  the repo root and would error on first run).
+- Verified: repo `data/` zip and the nfsic.org mirror are byte-identical (sha256
+  `5d4cf0f3…310d412`; anonymous download HTTP 200, 545,312 bytes). README now states the repo
+  copy is canonical and the mirror is secondary. One path, one hash.
+- Hardened: mutation control now asserts the exact pinned deltas (claude-opus-5, T1
+  0.442→0.389, combined 0.634→0.616) instead of "≥1 cell moved"; a scorer producing any other
+  delta fails the run.
+- Documented: grid semantics in the README (68 rows = 17 models × 4 tracks; 25 compared
+  columns/row; `log_file` provenance reported separately) and a "What this benchmark does NOT
+  test" box.
+- Fixed: benchmark version label — ShiYao-Bench v2 manuscript, current v2.4, Zenodo DOI
+  24750598 (the earlier "item bank v1.0" label appears nowhere in the published record).
+- Fixed: governance link points at the actual charter page (nfsic.org/governance.html);
+  added ground-truth adjudication rules link.
+- Pointed: per-paper scripts → each preprint's Zenodo supplement package (series DOI
+  24616266 onwards).
+- Added: CI (`.github/workflows/verify.yml`) running the quickstart verifier on every push/PR
+  and weekly (Windows strict; Ubuntu informational — documented cross-platform float noise).
+- CITATION.cff: url moved to the NFSIC org; version v0.2.1.
+
 ## v0.2.0 (2026-12-12)
 
 - Added: Chapter 0 — A 30-Minute On-Ramp for AI Practitioners (00b-chapter-0-on-ramp.md).

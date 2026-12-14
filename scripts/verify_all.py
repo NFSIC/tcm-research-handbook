@@ -7,7 +7,7 @@ One command that proves the published leaderboard regenerates from the raw answe
   3. diff the result against the shipped rescore table (semantic cell compare; the
      `log_file` column is provenance and is reported separately; float cells compare
      with tolerance 1e-6 to absorb cross-Python-version CSV serialisation noise)
-  4. mutation control: corrupt 10 answers in one log, confirm the score moves
+  4. mutation control: corrupt 10 answers in one log, assert the exact pinned deltas
   5. write verification_report.md + reproduction_status.json
 
 Stdlib only. Works on CPython 3.8+.
@@ -101,7 +101,15 @@ def main():
     print("      score cells differing: %d (of %d rows x %d cols) | provenance(log_file) differing: %d (expected: you ran your own copies)"
           % (score_diff, len(mk), len(mh) - 1, prov_diff))
 
-    # 5. mutation control
+    # 5. mutation control — assert exact pinned deltas, not just "any movement"
+    #    Deterministic by construction: logs[0] (sorted) is claude-opus-5 and exactly its first
+    #    10 answers are replaced with a wrong string, which lands in T1. Pinned expectation
+    #    (verified 2026-12-14 on the package with sha256 5d4cf0f3…310d412): score_3dp moves on
+    #    exactly two rows of that model and nowhere else —
+    #      T1 (catalog compliance): 0.442 -> 0.389   (10 first-match hits lost out of 100)
+    #      combined (all three tracks): 0.634 -> 0.616
+    #    T2/T3 must not move. A scorer yielding any other delta is wrong, not "more sensitive".
+    EXPECT_MUT = {"目录合规": (0.442, 0.389), "合计（三赛道合并）": (0.634, 0.616)}
     print("[5/5] mutation control: corrupting 10 answers of one log ...")
     src = logs[0]
     lines = src.read_text(encoding="utf-8").splitlines()
@@ -118,25 +126,32 @@ def main():
                         "bare", "bench/shiyao_bench_v2.csv", "out_mut.csv",
                         "%s=logs_bare_mut/%s" % (src.stem, src.name)], capture_output=True, cwd=str(pkg), timeout=1800)
     mh2, mk2 = keymap(cells(pkg / "out_mut.csv"))
-    moved = 0
+    j3, k3 = mh2.index("score_3dp"), sh.index("score_3dp")
+    deltas = {}
     for k, a in mk2.items():
-        if k in sk:
-            b = sk[k][sh.index("score_3dp")]
-            try:
-                if abs(float(a[mh2.index("score_3dp")]) - float(b)) > 1e-6:
-                    moved += 1
-            except ValueError:
-                moved += 1
-    print("      mutated %s: %d published score cells moved (0 would mean the scorer is a no-op)" % (src.stem, moved))
+        if k not in sk:
+            continue
+        try:
+            b, m = float(sk[k][k3]), float(a[j3])
+        except ValueError:
+            continue
+        if abs(m - b) > 1e-6:
+            deltas[k[1]] = round(m, 3)
+    rows_ok = set(deltas) == set(EXPECT_MUT) and all(
+        tr in deltas and abs(deltas[tr] - exp[1]) < 5e-4 for tr, exp in EXPECT_MUT.items())
+    print("      mutated %s: score_3dp moved on %d row(s), new values %s" % (src.stem, len(deltas), ascii(deltas)))
+    print("      pinned expectation: T1 0.442->0.389, combined 0.634->0.616; any other delta = FAIL")
+    if not rows_ok:
+        print("      MUTATION MISMATCH: observed deltas differ from the pinned expectation.")
 
     # verdict + artifacts
-    ok = sha_ok and score_diff == 0 and moved >= 1
+    ok = sha_ok and score_diff == 0 and rows_ok
     verdict = "PASS" if ok else "FAIL"
     now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     env = {"os": platform.platform(), "python": sys.version.split()[0], "machine": platform.machine(),
            "date": now, "zip_sha256": zsha, "scorer_sha256": sha256(pkg / "tools" / "independent_scorer.py"),
            "n_models": len(logs), "score_cells_differ": score_diff, "provenance_cells_differ": prov_diff,
-           "mutation_model": src.stem, "mutation_cells_moved": moved,
+           "mutation_model": src.stem, "mutation_pinned_ok": rows_ok, "mutation_rows_moved": deltas,
            "verdict": verdict, "expected_zip_sha": args.expect_sha or "not given", "wd": str(wd)}
     (pkg / "reproduction_status.json").write_text(json.dumps(env, indent=1), encoding="utf-8")
     rep = """# W2 verification report
@@ -148,7 +163,7 @@ def main():
 - Command: `python3 verify_all.py --zip <zip> --workdir {wd}`
 - Models scored: {n_models} x 300 items
 - Score cells differing from the shipped table: **{score_cells_differ}** (provenance column log_file differs on {provenance_cells_differ} rows - that column records which log YOU ran, by design)
-- Mutation control: 10 corrupted answers -> {mutation_cells_moved} published cells moved
+- Mutation control: 10 corrupted answers -> exact pinned deltas hit: {mutation_pinned_ok} (rows moved: {mutation_rows_moved})
 - **VERDICT: {verdict}**
 
 Interpretation: this verifies that the scorer + released logs regenerate the published table.

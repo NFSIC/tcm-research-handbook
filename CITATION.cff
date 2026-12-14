@@ -21,7 +21,7 @@ authors:
   - family-names: Wen
     given-names: Weicong
     affiliation: Zhuhai (Hengqin) Food Safety Research Institute
-version: v0.1.0-part2
-date-released: "2026-12-09"
+version: v0.2.1
+date-released: "2026-12-14"
 license: CC-BY-4.0
-url: https://github.com/alexlihk/tcm-research-handbook
+url: https://github.com/NFSIC/tcm-research-handbook
