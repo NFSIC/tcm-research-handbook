@@ -1,19 +1,37 @@
 # TCM Research Handbook — Computational Approaches to Classical Chinese Medicine
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25001321.svg)](https://doi.org/10.5281/zenodo.25001321)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25001320.svg)](https://doi.org/10.5281/zenodo.25001320)
 
+> **NFSIC International Division** · An open, reproducible methods handbook:
+> how to build verifiable research infrastructure for classical Chinese medicine.
 
-> **FMH International Network · International Division, National Food Safety Innovation Center (China)**
-> An open, reproducible methods handbook: how to build verifiable research
-> infrastructure for classical Chinese medicine — data, benchmarks, audits, governance.
+## Quickstart (5 minutes, CPU only, no Chinese needed)
 
-**Start here if you want to study traditional Chinese medicine scientifically.**
-This handbook is the companion methods volume to our open preprint series
-(12 open-access papers, Zenodo, CC-BY-4.0) and the public benchmark
-**ShiYao-Bench v2** (300 items, rule-engine ground truth, per-item audit logs).
+```bash
+git clone https://github.com/NFSIC/tcm-research-handbook.git
+cd tcm-research-handbook
+
+# Download the audit-chain package (545 KB: 17 model logs + benchmark + scorer)
+curl -LO https://nfsic.org/data/audit_chain/audit_chain_20261203.zip
+
+# Verify all 17 published scores regenerate from raw logs
+python3 scripts/verify_all.py --zip audit_chain_20261203.zip \
+  --expect-sha 5d4cf0f3abda9d87f2c11981e68debf57e07a8d73933eca6eda2a8bab310d412
+```
+
+Expected: `VERDICT: PASS` — 0 score cells differ (of 68 rows × 25 cols), mutation control moves ≥2 cells.
+
+Then read [**Chapter 0: A 30-Minute On-Ramp**](handbook/00b-chapter-0-on-ramp.md) for the full walkthrough:
+how to score your own model, how far to trust the numbers, and what you can/cannot verify without Chinese.
+
+**What this project is**: an open benchmark (300 items, rule-generated ground truth) for testing
+whether AI models comply with China's food-medicine homology catalog, plus a 597-book corpus of
+machine-extracted classical statements (619,440, not verified item-by-item), plus a methods handbook
+teaching you how to build the same infrastructure.
+
 
 ## Authors & Affiliations
 
-*Corresponding: **Tak Ho Alex Li** (alexlihk@qq.com)*
+*Corresponding: **Tak Ho Alex Li** (alexli@nfsic.org)*
 
 1. **Tak Ho Alex Li** — Hong Kong Baptist University; Zhuhai (Hengqin) Food Safety Research Institute; Guangdong-Hong Kong-Macao ESG and New Quality Productivity Research Institute, Guangdong Polytechnic Normal University. ORCID: [0009-0008-6797-1481](https://orcid.org/0009-0008-6797-1481)
 2. **Kaijie Liu** — Guangdong-Hong Kong-Macao ESG and New Quality Productivity Research Institute, Guangdong Polytechnic Normal University
