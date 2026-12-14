@@ -1,0 +1,20 @@
+{
+ "os": "Windows-11-10.0.26300-SP0",
+ "python": "3.14.3",
+ "machine": "AMD64",
+ "date": "2026-12-14 12:34 UTC",
+ "zip_sha256": "5d4cf0f3abda9d87f2c11981e68debf57e07a8d73933eca6eda2a8bab310d412",
+ "scorer_sha256": "412c1d69d8cfa1b9b03cbb597845de36573fc09b3dbe8e863b932b40ad87f024",
+ "n_models": 17,
+ "score_cells_differ": 0,
+ "provenance_cells_differ": 68,
+ "mutation_model": "claude-opus-5",
+ "mutation_pinned_ok": true,
+ "mutation_rows_moved": {
+  "\u76ee\u5f55\u5408\u89c4": 0.389,
+  "\u5408\u8ba1\uff08\u4e09\u8d5b\u9053\u5408\u5e76\uff09": 0.616
+ },
+ "verdict": "PASS",
+ "expected_zip_sha": "5d4cf0f3abda9d87f2c11981e68debf57e07a8d73933eca6eda2a8bab310d412",
+ "wd": "hb0_verify"
+}

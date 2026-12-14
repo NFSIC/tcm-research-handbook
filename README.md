@@ -29,6 +29,10 @@ T1 score 0.442→0.389, combined score 0.634→0.616 — any other delta fails t
 Then read [**Chapter 0: A 30-Minute On-Ramp**](handbook/00b-chapter-0-on-ramp.md) for the full walkthrough:
 how to score your own model, how far to trust the numbers, and what you can/cannot verify without Chinese.
 
+**Anonymous access**: CI runs this verifier on every push; the latest machine-generated report
+is served without any login at
+[verification_report.md on GitHub Pages](https://nfsic.github.io/tcm-research-handbook/verification/latest/verification_report.md).
+
 **What this project is**: an open benchmark (300 items, rule-generated ground truth) for testing
 whether AI models comply with China's food-medicine homology catalog, plus a 597-book corpus of
 machine-extracted classical statements (619,440, not verified item-by-item), plus a methods handbook

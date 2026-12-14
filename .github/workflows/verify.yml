@@ -5,6 +5,8 @@ name: verify-quickstart
 # windows-latest is the STRICT lane: the shipped rescore table was generated on Windows,
 # where the diff is 0 cells. ubuntu-latest is INFORMATIONAL: cross-platform float
 # serialisation noise can produce <=1 differing cell (documented, Chapter 0 §0.2).
+# The portal-consistency job asserts nfsic.org/metrics.json still agrees with this repo
+# (review round 3, item 5: single-source numbers, asserted on both sides).
 
 on:
   push:
@@ -12,6 +14,9 @@ on:
   workflow_dispatch:
   schedule:
     - cron: "0 3 * * 1" # weekly, Monday 03:00 UTC
+
+permissions:
+  contents: write # needed to publish the public verification report on main
 
 jobs:
   verify:
@@ -36,10 +41,36 @@ jobs:
         if: ${{ matrix.informational == true }}
         continue-on-error: true
         run: python scripts/verify_all.py --zip data/audit_chain_20261203.zip --expect-sha 5d4cf0f3abda9d87f2c11981e68debf57e07a8d73933eca6eda2a8bab310d412
-      - name: Upload verification report
+      - name: Upload verification report (Actions artifact)
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: verification_report-${{ matrix.os }}
           path: hb0_verify/pkg/audit_chain/verification_report.md
           if-no-files-found: ignore
+      - name: Publish public verification report (anonymous access via Pages)
+        if: ${{ matrix.informational == false && github.ref == 'refs/heads/main' }}
+        shell: bash
+        run: |
+          mkdir -p verification/latest
+          cp hb0_verify/pkg/audit_chain/verification_report.md verification/latest/
+          cp hb0_verify/pkg/audit_chain/reproduction_status.json verification/latest/
+          git config user.name "verify-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add verification/latest
+          if git diff --cached --quiet; then
+            echo "report unchanged"
+          else
+            git commit -m "ci: refresh public verification report [skip ci]"
+            git push
+          fi
+
+  portal-consistency:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Assert nfsic.org/metrics.json agrees with repo numbers and package sha256
+        run: python scripts/portal_check.py
