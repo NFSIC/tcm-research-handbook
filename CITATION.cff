@@ -21,7 +21,12 @@ authors:
   - family-names: Wen
     given-names: Weicong
     affiliation: Zhuhai (Hengqin) Food Safety Research Institute
-version: v0.2.1
-date-released: "2026-12-14"
+version: v0.2.3
+date-released: "2026-12-15"
 license: CC-BY-4.0
 url: https://github.com/NFSIC/tcm-research-handbook
+keywords:
+  - TCM, Made Scientific — International Handbooks
+  - food-medicine homology
+  - reproducible research infrastructure
+  - benchmark governance

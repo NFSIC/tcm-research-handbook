@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.2.3 (2026-12-15)
+
+- Joined the **TCM, Made Scientific — International Handbooks** series (中医科学化·国际手册系列)
+  as **Volume 2** (audience: researchers & developers). Title unchanged — DOI/citations unaffected.
+- Added SERIES.md: series definition and the outline of Volume 1 (*Food–Medicine Homology: An
+  Evidence-Graded Introduction for International Readers*, in preparation — compiled from the
+  102 bilingual substance ID cards, the 4,259-case registry, and the B2 grading method).
+- README: series banner + audience line; CITATION.cff: series keywords, version bump.
+
 ## v0.2.1 (2026-12-14)
 
 External-review hardening round (all changes machine-verified on this machine the same day):

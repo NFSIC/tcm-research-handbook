@@ -3,6 +3,12 @@
 
 > **NFSIC International Division** · An open, reproducible methods handbook:
 > how to build verifiable research infrastructure for classical Chinese medicine.
+>
+> Part of the **TCM, Made Scientific — International Handbooks** series (中医科学化·国际手册系列),
+> **Volume 2** — for researchers and developers building verifiable TCM data & evaluation
+> infrastructure. **Volume 1** (*Food–Medicine Homology: An Evidence-Graded Introduction for
+> International Readers*, for general international readers) is in preparation — outline in
+> [SERIES.md](SERIES.md).
 
 ## Quickstart (5 minutes, CPU only, no Chinese needed)
 
