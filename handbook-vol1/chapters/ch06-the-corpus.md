@@ -1,6 +1,6 @@
 # Ch. — The corpus: 597 books, 619,440 statements
 
-> status: SKELETON (owner: domain window; bilingual QA + publication: International Division)
+> status: DRAFT — compiled from parent handbook Ch.2–6; awaiting expert review (owner: domain window; bilingual QA + publication: International Division)
 
 ## Locked sources
 
@@ -13,4 +13,45 @@
 - Access routes
  to every chapter: this volume teaches the domain; audit/benchmark material
 appears only where the source asset requires it, labeled as instrumentation.
+
+## What one "statement" is
+
+Every analysis in the parent handbook (Volume 2 of this series) works on the same atomic record: a six-column structure (Handbook §2.1). The columns are not arbitrary; they correspond to six information channels that a TCM practitioner uses in a clinical encounter (Handbook §2.1):
+
+- **book** — provenance: which text, which era, which school.
+- **symptoms** — what the patient reports (主觀症狀).
+- **pulse** — what the practitioner feels (脈象).
+- **pattern** — the practitioner's synthesis (證型).
+- **formula** — the intervention (方劑).
+- **herbs** — the material basis (藥味).
+
+A statement in the corpus is one such structured record of formula and herb indications (Handbook §5.3). In plain words, a record links a source book to a case: the symptoms the patient reported, the pulse the practitioner felt, the pattern the practitioner synthesized, the formula prescribed, and the herbs composing it (Handbook §2.1).
+
+## From four books to 597
+
+The corpus began with 4 books and 1,019 cases. It was expanded to 28 books (4,259 cases) by adding public-domain digitizations (Handbook §5.1). The expansion was not random: it reflects the availability of structured digitizations for Ming–Qing and early Republican case books, with a Jiangzhe (江浙) medical school weighting disclosed as a coverage limitation (Handbook §5.1).
+
+Expansion changes what consensus sets contain. When the corpus expanded from 24 to 42 books, the 80%-threshold consensus set narrowed from 12 to 6 formulas—a single-direction narrowing with zero new entrants (Handbook §5.2). The source describes this dilution as expected when the threshold scales with the denominator; the substantive finding—that cross-book Jaccard remains low—was unchanged (Handbook §5.2).
+
+The corpus-wide extraction pipeline (v158) has ingested 597 source books, up from the original 28; the count is of books ingested, not publications (Handbook §5.3). As of 2026-12-12, 597 of them have been processed, yielding 619,440 structured statements of formula and herb indications, machine-extracted and not verified item by item by hand (Handbook §5.3). The source names three uses the expanded corpus will enable: higher statistical power for cross-book robustness tests; coverage of schools beyond the Jiangzhe tradition; and detection of rare herb pairs currently below the co-occurrence threshold (Handbook §5.3).
+
+## How the records are checked, and why "not hand-verified" matters
+
+Extraction runs in three stages (Handbook §2.2). In segmentation, text is split into candidate case segments using attribute markers (「屬性：」) and formula-name detection; multi-case adhesion within a single segment is a known limitation that produces a lower bound on case count (Handbook §2.2). In structured extraction, each segment is sent to a large language model (GLM-flash) with a format-stable prompt, and the model outputs patient context, symptoms, pulse, pattern, formula name, and herb list as structured fields (Handbook §2.2). In rule-based back-checking, every extracted herb and symptom must appear as a substring in the original text; this zero-LLM audit is designed to catch hallucinations (Handbook §2.2).
+
+The reported results of that check are: herb unseen rate 1.3%, symptom unseen rate 4.6%, and 82% of cases have zero extraction error (Handbook §2.2). The quality metrics are herb extraction error 2.7%, symptom extraction error 6.6%, case-level zero-error 82%, and hallucination rate <1.3% (Handbook §2.3). The source calls these numbers the quality contract: every downstream number inherits these error rates, and the perturbation experiments in Volume 2, Chapter 9—audit instrumentation, not the subject of this volume—quantify their impact on final grades (Handbook §2.3).
+
+Human review sits alongside machine checking as a gate. After extraction, a random sample of flagged cases undergoes human review, in which the reviewer checks whether the structured extraction matches the source text; the review is single-reviewer, disclosed as a limitation, with a dual-expert κ upgrade path reserved (Handbook §3.1). The deterministic audit engine (v87.3) encodes a 102-item FMH catalog (exact match), 36 shi-ba-fan pairs (十八反, pharmacopoeia caliber), 10 shi-jiu-wei pairs (十九畏), 12 pregnancy-taboo herbs, and false-friend exclusions such as 香附子 ≠ 附子 (Handbook §3.2). Its self-test reports 15/15 assertions passing and a median latency of 0.05 ms per audit (Handbook §3.2). The falsification registry registers 67 research claims with pre-written death conditions: each specifies the assertion, the threshold that would kill it, and the script that tests it (Handbook §3.3). These engines are instrumentation for checking the record, not evidence that any substance or formula works.
+
+The phrase "not hand-verified" matters because the 619,440 statements are machine-extracted and not verified item by item by hand (Handbook §5.3). Human review covers a random sample of flagged cases, not every record (Handbook §3.1). Machine extraction is not line-by-line human verification, and the error rates above should travel with any use of the numbers (Handbook §2.3).
+
+## What the corpus is good for, and what it is not
+
+The source states four limits. **Temporal and regional bias:** the corpus centers on Ming–Qing and early Republican clinical practice, with Jiangzhe school predominance; herbs popular in other schools or regions may be underrepresented, the historical window does not cover pre-Ming practice, and zero-record findings are facts about the corpus period, not about the substances (Handbook §6.1). **The vocabulary domain gap:** the symptom normalization vocabulary is the Shanghan Lun domain (208 terms), while Ming–Qing case records use colloquial symptom descriptions that do not map to this classical vocabulary; only 30% of the 1,429 unique symptom words in the corpus can be mapped to the 208-term vocabulary, and the source calls this a lexical gap—a domain-level non-overlap, not a synonym variation problem (Handbook §6.2). **No dose data:** the corpus does not capture dosage information, so two prescriptions with the same herb list but different doses are indistinguishable, and individualized dosing practice is invisible to the schema (Handbook §6.3). **No outcome data:** the corpus records what was prescribed, not what happened; treatment-to-outcome mapping requires the 转归 (outcome) column, which is not systematically present in classical case books, and the N-of-1 design (Volume 2, Chapter 14) is the response, generating outcome data prospectively (Handbook §6.4).
+
+The uses the source names for the expanded corpus are higher statistical power for cross-book robustness tests, coverage of schools beyond the Jiangzhe tradition, and detection of rare herb pairs currently below the co-occurrence threshold (Handbook §5.3). The corpus is not evidence that any substance or formula works: zero-record findings are facts about the corpus period, not about the substances (Handbook §6.1), and the record captures prescriptions without dose or outcome data (Handbook §6.3–§6.4).
+
+## Access
+
+Downloads, the data dictionary and licences are listed in the volume's Appendix.
 
