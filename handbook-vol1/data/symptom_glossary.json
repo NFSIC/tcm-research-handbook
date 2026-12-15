@@ -1,0 +1,146 @@
+[
+  {
+    "symptom_zh": "嘔吐",
+    "n_entries": 23,
+    "en": "vomiting",
+    "literal": "vomit + retch",
+    "source": "B2 table (published)",
+    "confidence": "published",
+    "note": ""
+  },
+  {
+    "symptom_zh": "腹痛",
+    "n_entries": 22,
+    "en": "abdominal pain",
+    "literal": "belly/abdomen + pain",
+    "source": "B2 table (published)",
+    "confidence": "published",
+    "note": ""
+  },
+  {
+    "symptom_zh": "頭痛",
+    "n_entries": 22,
+    "en": "headache",
+    "literal": "head + pain",
+    "source": "B2 table (published)",
+    "confidence": "published",
+    "note": ""
+  },
+  {
+    "symptom_zh": "不欲飲食",
+    "n_entries": 13,
+    "en": "poor appetite",
+    "literal": "not + want + drink + food",
+    "source": "B2 table (published)",
+    "confidence": "published",
+    "note": ""
+  },
+  {
+    "symptom_zh": "心悸",
+    "n_entries": 10,
+    "en": "heart palpitations",
+    "literal": "heart + thumping/palpitating",
+    "source": "proposed - no published English rendering",
+    "confidence": "review",
+    "note": "English 'palpitations' implies awareness of heartbeat; the Chinese is simply heart + throbbing."
+  },
+  {
+    "symptom_zh": "口燥渴",
+    "n_entries": 10,
+    "en": "dry-mouth-thirst",
+    "literal": "mouth + dry + thirst",
+    "source": "B2 table (published)",
+    "confidence": "published",
+    "note": ""
+  },
+  {
+    "symptom_zh": "不得臥",
+    "n_entries": 6,
+    "en": "cannot lie down",
+    "literal": "not + can + lie down",
+    "source": "proposed - no published English rendering",
+    "confidence": "review",
+    "note": "May mean inability to lie down or, by extension, inability to sleep; the literal reading is 'cannot lie down'."
+  },
+  {
+    "symptom_zh": "頭眩",
+    "n_entries": 5,
+    "en": "head dizziness",
+    "literal": "head + dizzy/vertigo",
+    "source": "proposed - no published English rendering",
+    "confidence": "review",
+    "note": "'眩' can mean dizziness, vertigo, or blurred vision; 'head dizziness' is the literal reading."
+  },
+  {
+    "symptom_zh": "煩躁",
+    "n_entries": 4,
+    "en": "irritability and restlessness",
+    "literal": "vexed/irritable + restless",
+    "source": "proposed - no published English rendering",
+    "confidence": "review",
+    "note": "Combines irritability and restlessness; no single common English word covers both."
+  },
+  {
+    "symptom_zh": "心中煩",
+    "n_entries": 2,
+    "en": "heart vexation",
+    "literal": "heart + within + vexed/irritable",
+    "source": "proposed - no published English rendering",
+    "confidence": "review",
+    "note": "'心' may mean the physical heart, the chest, or the mind; rendered literally as heart."
+  },
+  {
+    "symptom_zh": "咽乾",
+    "n_entries": 2,
+    "en": "dry throat",
+    "literal": "throat + dry",
+    "source": "proposed - no published English rendering",
+    "confidence": "review",
+    "note": ""
+  },
+  {
+    "symptom_zh": "心下痞",
+    "n_entries": 2,
+    "en": "stuffiness below the heart",
+    "literal": "heart + below + stuffiness/blockage",
+    "source": "proposed - no published English rendering",
+    "confidence": "review",
+    "note": "'心下' is the epigastric region (below the heart); '痞' is a feeling of stuffiness or blockage."
+  },
+  {
+    "symptom_zh": "四肢厥冷",
+    "n_entries": 1,
+    "en": "coldness of the four limbs",
+    "literal": "four + limbs + cold/coldness",
+    "source": "proposed - no published English rendering",
+    "confidence": "review",
+    "note": "'四肢' means the four limbs (arms and legs); '厥冷' is coldness, often of the extremities."
+  },
+  {
+    "symptom_zh": "便秘",
+    "n_entries": 1,
+    "en": "constipation",
+    "literal": "stool + blocked",
+    "source": "proposed - no published English rendering",
+    "confidence": "review",
+    "note": ""
+  },
+  {
+    "symptom_zh": "脈微",
+    "n_entries": 1,
+    "en": "faint pulse",
+    "literal": "pulse + faint/weak",
+    "source": "proposed - no published English rendering",
+    "confidence": "review",
+    "note": "'微' means faint or weak; 'weak pulse' is an alternative rendering."
+  },
+  {
+    "symptom_zh": "咽痛",
+    "n_entries": 1,
+    "en": "throat pain",
+    "literal": "throat + pain",
+    "source": "proposed - no published English rendering",
+    "confidence": "review",
+    "note": "English 'sore throat' is the common rendering; the literal reading is throat + pain."
+  }
+]

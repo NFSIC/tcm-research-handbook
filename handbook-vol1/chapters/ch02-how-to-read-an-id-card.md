@@ -102,27 +102,32 @@ Each card lists its top symptom pairs. Each pair carries the symptom term (`symp
 association score (`lift`), a supporting count (`n`), and optionally a formula (`formula_zh`) with a
 short basis sentence (`basis_zh`). For dried ginger the four pairs are:
 
-| Symptom (`symptom_zh`) | `lift` | `n` | `formula_zh` | `basis_zh` (verbatim, not hand-verified) |
+| Symptom (`symptom_zh`, with English gloss) | `lift` | `n` | `formula_zh` | `basis_zh` (verbatim, not hand-verified) |
 |---|---|---|---|---|
-| 嘔吐 | 8.37 | 19 | 理中丸 | 理中丸中干姜能温中散寒，止呕止泻，用于治疗呕吐。 |
-| 腹痛 | 5.51 | 25 | 四逆汤 | 四逆汤中干姜温中散寒，以治腹痛 |
-| 不得臥 | 3.97 | 9 | 干姜人参汤 | 干姜味辛，性温，能温中止呕，散寒止痛，故可用于治疗不得卧。 |
-| 不欲飲食 | 3.08 | 7 | — | — |
+| 嘔吐 (vomiting) | 8.37 | 19 | 理中丸 | 理中丸中干姜能温中散寒，止呕止泻，用于治疗呕吐。 |
+| 腹痛 (abdominal pain) | 5.51 | 25 | 四逆汤 | 四逆汤中干姜温中散寒，以治腹痛 |
+| 不得臥 (cannot lie down)* | 3.97 | 9 | 干姜人参汤 | 干姜味辛，性温，能温中止呕，散寒止痛，故可用于治疗不得卧。 |
+| 不欲飲食 (poor appetite) | 3.08 | 7 | — | — |
+
+The English glosses in parentheses are reading aids, not clinical terminology. Where B2 has a
+published rendering, the gloss in the table is B2's own; a gloss marked * is a proposed
+translation with no published source and awaits expert sign-off. The full glossary for the
+registry's sixteen symptom terms opens Chapter 3.
 
 How to read the columns:
 
 - **`lift`** compares how often the symptom appears in this substance's cases against a baseline
   frequency for that symptom. In B2 the baseline is the symptom's frequency across a curated Shang
   Han Lun formula registry, not its frequency in this corpus (B2 §2.3). Higher lift means a more
-  distinctive association. Dried ginger's 嘔吐 pair
-  (lift 8.37, n 19) is stronger than its 不欲飲食 pair (lift 3.08, n 7).
+  distinctive association. Dried ginger's 嘔吐 (vomiting) pair
+  (lift 8.37, n 19) is stronger than its 不欲飲食 (poor appetite) pair (lift 3.08, n 7).
 - **`n`** is the co-occurrence count: the number of distinct cases in which the substance and the
   symptom appear together. Always read `lift` and `n` together:
-  a dramatic lift resting on a tiny `n` is a lead, not a conclusion. Here 腹痛 has the largest count
-  (n 25) while 嘔吐 has the highest lift.
+  a dramatic lift resting on a tiny `n` is a lead, not a conclusion. Here 腹痛 (abdominal pain) has the largest count
+  (n 25) while 嘔吐 (vomiting) has the highest lift.
 - **`formula_zh`** and **`basis_zh`** are optional. Where present, they name a formula the corpus
   associates with the pair and give the machine-extracted rationale. Where absent (as with
-  不欲飲食), the card leaves them blank. The rationale sentences are **corpus statements, not
+  不欲飲食, poor appetite), the card leaves them blank. The rationale sentences are **corpus statements, not
   hand-verified**, and are reproduced here as data, not as medical guidance.
 
 ### 6. `top_formulas_zh` — associated formulas
