@@ -11,7 +11,8 @@
 - The grading rule set, restated for readers
 - The uncertainty audit and what tiers A–D mean — official descriptor translation TO FILL
 - Known limits of rule-derived grading
- to every chapter: this volume teaches the domain; audit/benchmark material
+
+Guardrail that applies to every chapter: this volume teaches the domain; audit/benchmark material
 appears only where the source asset requires it, labeled as instrumentation.
 
 ## Why grades at all

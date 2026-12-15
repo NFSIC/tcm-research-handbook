@@ -12,7 +12,8 @@
 - One-page history and scope of the catalog
 - What 'food-medicine' means: dual-use substances
 - Why a graded evidence registry (bridge to Ch.2)
- to every chapter: this volume teaches the domain; audit/benchmark material
+
+Guardrail that applies to every chapter: this volume teaches the domain; audit/benchmark material
 appears only where the source asset requires it, labeled as instrumentation.
 
 ## What "food–medicine homology" means

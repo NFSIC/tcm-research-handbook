@@ -10,7 +10,8 @@
 
 - Short chapter: what the benchmark measures (catalog compliance/contraindication/indication matching)
 - Headline numbers with CI caveat; pointer to Volume 2 for the machinery
- to every chapter: this volume teaches the domain; audit/benchmark material
+
+Guardrail that applies to every chapter: this volume teaches the domain; audit/benchmark material
 appears only where the source asset requires it, labeled as instrumentation.
 
 This chapter describes an instrument, not the subject: it presents ShiYao-Bench v2, a benchmark measuring how large language models (LLMs) handle food–medicine homology (FMH, 食药同源) tasks, and treats it throughout as a measuring tool rather than the domain itself.

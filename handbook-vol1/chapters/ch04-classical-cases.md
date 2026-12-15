@@ -12,6 +12,7 @@
 - From classical text to structured record: the extraction path
 - Two or three fully translated sample cases
 - What 'support' (sup) counts, and what it does not
- to every chapter: this volume teaches the domain; audit/benchmark material
+
+Guardrail that applies to every chapter: this volume teaches the domain; audit/benchmark material
 appears only where the source asset requires it, labeled as instrumentation.
 

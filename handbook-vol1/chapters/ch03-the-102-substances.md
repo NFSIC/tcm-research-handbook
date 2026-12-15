@@ -6,6 +6,9 @@
 
 - `../data/substances.json` (102 entries; tiers 21 A / 51 B / 17 C / 13 D)
 
+Guardrail that applies to every chapter: this volume teaches the domain; audit/benchmark material
+appears only where the source asset requires it, labeled as instrumentation.
+
 ## Guardrails carried by this chapter
 
 - Educational description of a research corpus only. This chapter contains **no clinical or medical

@@ -11,6 +11,9 @@
 - The ID-card app (site `apps/idcards`)
 - B2 (*Evidence Grading of 102 Food–Medicine Homology Substances From 4,259 Classical Cases*), §2.3–§2.4
 
+Guardrail that applies to every chapter: this volume teaches the domain; audit/benchmark material
+appears only where the source asset requires it, labeled as instrumentation.
+
 ## Guardrails carried by this chapter
 
 - Educational description of a research corpus only. This chapter contains **no clinical or medical

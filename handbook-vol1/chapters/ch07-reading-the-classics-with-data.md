@@ -10,7 +10,8 @@
 
 - A reader's companion: what the formal models say a classic line encodes
 - How a student can use this without reading classical Chinese
- to every chapter: this volume teaches the domain; audit/benchmark material
+
+Guardrail that applies to every chapter: this volume teaches the domain; audit/benchmark material
 appears only where the source asset requires it, labeled as instrumentation.
 
 ## 1. The question: what to ask, and when to stop

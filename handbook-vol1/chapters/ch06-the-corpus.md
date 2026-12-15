@@ -11,7 +11,8 @@
 - Scale and pipeline summary
 - Why 'not hand-verified' matters — and what the corpus is good for (NLP, history of medicine)
 - Access routes
- to every chapter: this volume teaches the domain; audit/benchmark material
+
+Guardrail that applies to every chapter: this volume teaches the domain; audit/benchmark material
 appears only where the source asset requires it, labeled as instrumentation.
 
 ## What one "statement" is
