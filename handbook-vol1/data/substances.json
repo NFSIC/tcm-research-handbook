@@ -1,11 +1,11 @@
 [
  {
   "item_zh": "生姜",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "fresh ginger",
+  "pinyin": "shengjiang",
   "tier": "A",
   "tier_txt_zh": "實證指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "evidenced fingerprint",
   "support_n": 190,
   "alias_names_zh": [
    "以干姜易生姜",
@@ -56,11 +56,11 @@
  },
  {
   "item_zh": "阿胶",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "donkey-hide gelatin",
+  "pinyin": "ejiao",
   "tier": "A",
   "tier_txt_zh": "實證指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "evidenced fingerprint",
   "support_n": 178,
   "alias_names_zh": [
    "上清阿胶",
@@ -115,11 +115,11 @@
  },
  {
   "item_zh": "干姜",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "dried ginger",
+  "pinyin": "ganjiang",
   "tier": "A",
   "tier_txt_zh": "實證指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "evidenced fingerprint",
   "support_n": 177,
   "alias_names_zh": [
    "干姜",
@@ -181,11 +181,11 @@
  },
  {
   "item_zh": "桃仁",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "peach kernel",
+  "pinyin": "taoren",
   "tier": "A",
   "tier_txt_zh": "實證指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "evidenced fingerprint",
   "support_n": 168,
   "alias_names_zh": [
    "单桃仁",
@@ -238,11 +238,11 @@
  },
  {
   "item_zh": "肉桂",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "cinnamon bark",
+  "pinyin": "rougui",
   "tier": "A",
   "tier_txt_zh": "實證指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "evidenced fingerprint",
   "support_n": 131,
   "alias_names_zh": [
    "上官桂",
@@ -302,11 +302,11 @@
  },
  {
   "item_zh": "木瓜",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "Chinese quince",
+  "pinyin": "mugua",
   "tier": "A",
   "tier_txt_zh": "實證指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "evidenced fingerprint",
   "support_n": 109,
   "alias_names_zh": [
    "宣州木瓜",
@@ -364,11 +364,11 @@
  },
  {
   "item_zh": "麦芽",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "malt",
+  "pinyin": "maiya",
   "tier": "A",
   "tier_txt_zh": "實證指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "evidenced fingerprint",
   "support_n": 103,
   "alias_names_zh": [
    "大麦芽",
@@ -422,11 +422,11 @@
  },
  {
   "item_zh": "玉竹",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "fragrant Solomon's seal rhizome",
+  "pinyin": "yuzhu",
   "tier": "A",
   "tier_txt_zh": "實證指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "evidenced fingerprint",
   "support_n": 88,
   "alias_names_zh": [
    "囫囵大葳蕤",
@@ -488,11 +488,11 @@
  },
  {
   "item_zh": "菊花",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "chrysanthemum flower",
+  "pinyin": "juhua",
   "tier": "A",
   "tier_txt_zh": "實證指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "evidenced fingerprint",
   "support_n": 87,
   "alias_names_zh": [
    "干菊花",
@@ -547,11 +547,11 @@
  },
  {
   "item_zh": "葛根",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "kudzu root",
+  "pinyin": "gegen",
   "tier": "A",
   "tier_txt_zh": "實證指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "evidenced fingerprint",
   "support_n": 85,
   "alias_names_zh": [
    "煨葛根",
@@ -606,11 +606,11 @@
  },
  {
   "item_zh": "天麻",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "gastrodia rhizome",
+  "pinyin": "tianma",
   "tier": "A",
   "tier_txt_zh": "實證指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "evidenced fingerprint",
   "support_n": 81,
   "alias_names_zh": [
    "天麻",
@@ -659,11 +659,11 @@
  },
  {
   "item_zh": "藿香",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "patchouli herb",
+  "pinyin": "huoxiang",
   "tier": "A",
   "tier_txt_zh": "實證指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "evidenced fingerprint",
   "support_n": 75,
   "alias_names_zh": [
    "广藿香",
@@ -718,11 +718,11 @@
  },
  {
   "item_zh": "白扁豆",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "white hyacinth bean",
+  "pinyin": "baibiandou",
   "tier": "A",
   "tier_txt_zh": "實證指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "evidenced fingerprint",
   "support_n": 74,
   "alias_names_zh": [
    "扁豆",
@@ -772,11 +772,11 @@
  },
  {
   "item_zh": "小茴香",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "fennel fruit",
+  "pinyin": "xiaohuixiang",
   "tier": "A",
   "tier_txt_zh": "實證指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "evidenced fingerprint",
   "support_n": 62,
   "alias_names_zh": [
    "大茴香",
@@ -835,11 +835,11 @@
  },
  {
   "item_zh": "莲子",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "lotus seed",
+  "pinyin": "lianzi",
   "tier": "A",
   "tier_txt_zh": "實證指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "evidenced fingerprint",
   "support_n": 62,
   "alias_names_zh": [
    "建莲子",
@@ -901,11 +901,11 @@
  },
  {
   "item_zh": "淡豆豉",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "fermented soybean",
+  "pinyin": "dandouchi",
   "tier": "A",
   "tier_txt_zh": "實證指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "evidenced fingerprint",
   "support_n": 59,
   "alias_names_zh": [
    "淡豆豉",
@@ -961,11 +961,11 @@
  },
  {
   "item_zh": "芡实",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "euryale seed",
+  "pinyin": "qianshi",
   "tier": "A",
   "tier_txt_zh": "實證指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "evidenced fingerprint",
   "support_n": 54,
   "alias_names_zh": [
    "剪芡实",
@@ -1014,11 +1014,11 @@
  },
  {
   "item_zh": "乌梅",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "smoked plum",
+  "pinyin": "wumei",
   "tier": "A",
   "tier_txt_zh": "實證指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "evidenced fingerprint",
   "support_n": 51,
   "alias_names_zh": [
    "乌梅",
@@ -1073,11 +1073,11 @@
  },
  {
   "item_zh": "火麻仁",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "hemp seed",
+  "pinyin": "huomaren",
   "tier": "A",
   "tier_txt_zh": "實證指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "evidenced fingerprint",
   "support_n": 50,
   "alias_names_zh": [
    "大麻仁",
@@ -1126,11 +1126,11 @@
  },
  {
   "item_zh": "益智仁",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "sharpleaf galangal fruit",
+  "pinyin": "yizhiren",
   "tier": "A",
   "tier_txt_zh": "實證指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "evidenced fingerprint",
   "support_n": 49,
   "alias_names_zh": [
    "煨益智仁",
@@ -1181,15 +1181,16 @@
   ],
   "caution_zh": "",
   "note_zh": "",
-  "source": "FMH Digital Identity Cards v1 embedded registry (site apps/idcards), extracted 2026-12-16"
+  "source": "FMH Digital Identity Cards v1 embedded registry (site apps/idcards), extracted 2026-12-16",
+  "confidence": "review"
  },
  {
   "item_zh": "丁香",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "clove",
+  "pinyin": "dingxiang",
   "tier": "A",
   "tier_txt_zh": "實證指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "evidenced fingerprint",
   "support_n": 34,
   "alias_names_zh": [
    "丁香",
@@ -1237,11 +1238,11 @@
  },
  {
   "item_zh": "茯苓",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "poria",
+  "pinyin": "fuling",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 947,
   "alias_names_zh": [
    "云白茯苓",
@@ -1282,11 +1283,11 @@
  },
  {
   "item_zh": "甘草",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "licorice root",
+  "pinyin": "gancao",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 912,
   "alias_names_zh": [
    "不去节甘草",
@@ -1327,11 +1328,11 @@
  },
  {
   "item_zh": "当归",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "Chinese angelica root",
+  "pinyin": "danggui",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 584,
   "alias_names_zh": [
    "全当归",
@@ -1372,11 +1373,11 @@
  },
  {
   "item_zh": "杏仁",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "apricot kernel",
+  "pinyin": "xingren",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 503,
   "alias_names_zh": [
    "不去皮尖杏仁",
@@ -1417,11 +1418,11 @@
  },
  {
   "item_zh": "橘皮",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "tangerine peel",
+  "pinyin": "jupi",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 402,
   "alias_names_zh": [
    "上陈皮",
@@ -1469,11 +1470,11 @@
  },
  {
   "item_zh": "桔梗",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "platycodon root",
+  "pinyin": "jiegeng",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 352,
   "alias_names_zh": [
    "桔梗",
@@ -1516,11 +1517,11 @@
  },
  {
   "item_zh": "薏苡仁",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "coix seed",
+  "pinyin": "yiyiren",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 333,
   "alias_names_zh": [
    "炒米仁",
@@ -1561,11 +1562,11 @@
  },
  {
   "item_zh": "橘红",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "red tangerine peel",
+  "pinyin": "juhong",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 315,
   "alias_names_zh": [
    "广橘红",
@@ -1609,15 +1610,16 @@
   ],
   "caution_zh": "",
   "note_zh": "",
-  "source": "FMH Digital Identity Cards v1 embedded registry (site apps/idcards), extracted 2026-12-16"
+  "source": "FMH Digital Identity Cards v1 embedded registry (site apps/idcards), extracted 2026-12-16",
+  "confidence": "review"
  },
  {
   "item_zh": "桑叶",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "mulberry leaf",
+  "pinyin": "sangye",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 276,
   "alias_names_zh": [
    "冬桑叶",
@@ -1658,11 +1660,11 @@
  },
  {
   "item_zh": "牡蛎",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "oyster shell",
+  "pinyin": "muli",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 267,
   "alias_names_zh": [
    "六味汤去萸加牡蛎",
@@ -1708,11 +1710,11 @@
  },
  {
   "item_zh": "铁皮石斛",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "Dendrobium stem",
+  "pinyin": "tiepishihu",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 226,
   "alias_names_zh": [
    "加细子芩北沙参金石斛",
@@ -1745,11 +1747,11 @@
  },
  {
   "item_zh": "酸枣仁",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "sour jujube seed",
+  "pinyin": "suanzaoren",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 169,
   "alias_names_zh": [
    "枣仁",
@@ -1796,11 +1798,11 @@
  },
  {
   "item_zh": "金银花",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "honeysuckle flower",
+  "pinyin": "jinyinhua",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 165,
   "alias_names_zh": [
    "净银花",
@@ -1831,11 +1833,11 @@
  },
  {
   "item_zh": "枸杞子",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "goji berry",
+  "pinyin": "gouqizi",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 151,
   "alias_names_zh": [
    "杞子",
@@ -1879,11 +1881,11 @@
  },
  {
   "item_zh": "薄荷",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "peppermint",
+  "pinyin": "bohe",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 137,
   "alias_names_zh": [
    "炒薄荷",
@@ -1917,11 +1919,11 @@
  },
  {
   "item_zh": "山药",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "Chinese yam",
+  "pinyin": "shanyao",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 134,
   "alias_names_zh": [
    "山药",
@@ -1952,11 +1954,11 @@
  },
  {
   "item_zh": "大枣",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "jujube",
+  "pinyin": "dazao",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 134,
   "alias_names_zh": [
    "大枣",
@@ -1999,11 +2001,11 @@
  },
  {
   "item_zh": "砂仁",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "villous amomum fruit",
+  "pinyin": "sharen",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 122,
   "alias_names_zh": [
    "原砂仁",
@@ -2044,11 +2046,11 @@
  },
  {
   "item_zh": "党参",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "codonopsis root",
+  "pinyin": "dangshen",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 113,
   "alias_names_zh": [
    "上党参",
@@ -2089,11 +2091,11 @@
  },
  {
   "item_zh": "鲜芦根",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "fresh reed rhizome",
+  "pinyin": "xianlugen",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 103,
   "alias_names_zh": [
    "姜汁拌芦根",
@@ -2140,11 +2142,11 @@
  },
  {
   "item_zh": "荷叶",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "lotus leaf",
+  "pinyin": "heye",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 68,
   "alias_names_zh": [
    "卷心荷叶",
@@ -2192,11 +2194,11 @@
  },
  {
   "item_zh": "山楂",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "hawthorn fruit",
+  "pinyin": "shanzha",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 67,
   "alias_names_zh": [
    "南山楂",
@@ -2238,11 +2240,11 @@
  },
  {
   "item_zh": "山茱萸",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "cornelian cherry fruit",
+  "pinyin": "shanzhuyu",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 67,
   "alias_names_zh": [
    "山茱萸",
@@ -2269,11 +2271,11 @@
  },
  {
   "item_zh": "栀子",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "gardenia fruit",
+  "pinyin": "zhizi",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 64,
   "alias_names_zh": [
    "姜汁炒栀子",
@@ -2316,11 +2318,11 @@
  },
  {
   "item_zh": "肉苁蓉",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "cistanche stem",
+  "pinyin": "roucongrong",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 54,
   "alias_names_zh": [
    "咸苁蓉",
@@ -2364,11 +2366,11 @@
  },
  {
   "item_zh": "白芷",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "Dahurian angelica root",
+  "pinyin": "baizhi",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 53,
   "alias_names_zh": [
    "白芷",
@@ -2408,11 +2410,11 @@
  },
  {
   "item_zh": "淡竹叶",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "lophatherum herb",
+  "pinyin": "danzhuye",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 43,
   "alias_names_zh": [
    "淡竹叶"
@@ -2436,11 +2438,11 @@
  },
  {
   "item_zh": "鲜白茅根",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "fresh cogongrass rhizome",
+  "pinyin": "xianbaimaogen",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 42,
   "alias_names_zh": [
    "加茅根",
@@ -2484,11 +2486,11 @@
  },
  {
   "item_zh": "西洋参",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "American ginseng",
+  "pinyin": "xiyangshen",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 41,
   "alias_names_zh": [
    "制西洋参",
@@ -2513,11 +2515,11 @@
  },
  {
   "item_zh": "草果",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "tsaoko fruit",
+  "pinyin": "caoguo",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 39,
   "alias_names_zh": [
    "煨草果",
@@ -2559,11 +2561,11 @@
  },
  {
   "item_zh": "花椒",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "Sichuan pepper",
+  "pinyin": "huajiao",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 38,
   "alias_names_zh": [
    "川椒",
@@ -2611,11 +2613,11 @@
  },
  {
   "item_zh": "黑芝麻",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "black sesame seed",
+  "pinyin": "heizhima",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 31,
   "alias_names_zh": [
    "三角胡麻",
@@ -2660,11 +2662,11 @@
  },
  {
   "item_zh": "紫苏",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "perilla leaf",
+  "pinyin": "zisu",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 29,
   "alias_names_zh": [
    "紫苏",
@@ -2705,11 +2707,11 @@
  },
  {
   "item_zh": "香薷",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "mosla herb",
+  "pinyin": "xiangru",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 28,
   "alias_names_zh": [
    "夏佐香薷",
@@ -2751,11 +2753,11 @@
  },
  {
   "item_zh": "鸡内金",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "chicken gizzard membrane",
+  "pinyin": "jineijin",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 22,
   "alias_names_zh": [
    "炒鸡内金",
@@ -2782,11 +2784,11 @@
  },
  {
   "item_zh": "百合",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "lily bulb",
+  "pinyin": "baihe",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 21,
   "alias_names_zh": [
    "川百合",
@@ -2813,11 +2815,11 @@
  },
  {
   "item_zh": "莱菔子",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "radish seed",
+  "pinyin": "laifuzi",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 20,
   "alias_names_zh": [
    "炒莱菔子",
@@ -2843,11 +2845,11 @@
  },
  {
   "item_zh": "高良姜",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "galangal rhizome",
+  "pinyin": "gaoliangjiang",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 20,
   "alias_names_zh": [
    "良姜",
@@ -2872,11 +2874,11 @@
  },
  {
   "item_zh": "龙眼肉",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "longan aril",
+  "pinyin": "longyanrou",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 19,
   "alias_names_zh": [
    "桂元肉",
@@ -2902,11 +2904,11 @@
  },
  {
   "item_zh": "薤白",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "longstamen onion bulb",
+  "pinyin": "xiebai",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 18,
   "alias_names_zh": [
    "薤白",
@@ -2928,15 +2930,16 @@
   ],
   "caution_zh": "",
   "note_zh": "",
-  "source": "FMH Digital Identity Cards v1 embedded registry (site apps/idcards), extracted 2026-12-16"
+  "source": "FMH Digital Identity Cards v1 embedded registry (site apps/idcards), extracted 2026-12-16",
+  "confidence": "review"
  },
  {
   "item_zh": "佛手",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "fingered citron",
+  "pinyin": "foshou",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 17,
   "alias_names_zh": [
    "佛手",
@@ -2971,11 +2974,11 @@
  },
  {
   "item_zh": "槐花",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "pagoda tree flower",
+  "pinyin": "huaihua",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 16,
   "alias_names_zh": [
    "槐花",
@@ -3001,11 +3004,11 @@
  },
  {
   "item_zh": "姜黄",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "turmeric",
+  "pinyin": "jianghuang",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 16,
   "alias_names_zh": [
    "姜黄"
@@ -3029,11 +3032,11 @@
  },
  {
   "item_zh": "香橼",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "citron",
+  "pinyin": "xiangyuan",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 15,
   "alias_names_zh": [
    "陈香橼",
@@ -3059,11 +3062,11 @@
  },
  {
   "item_zh": "赤小豆",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "rice bean",
+  "pinyin": "chixiaodou",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 14,
   "alias_names_zh": [
    "杜赤小豆",
@@ -3088,11 +3091,11 @@
  },
  {
   "item_zh": "郁李仁",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "Chinese dwarf cherry seed",
+  "pinyin": "yuliren",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 14,
   "alias_names_zh": [
    "郁李仁"
@@ -3116,11 +3119,11 @@
  },
  {
   "item_zh": "覆盆子",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "raspberry fruit",
+  "pinyin": "fupenzi",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 13,
   "alias_names_zh": [
    "覆盆子"
@@ -3142,11 +3145,11 @@
  },
  {
   "item_zh": "荜茇",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "long pepper fruit",
+  "pinyin": "biba",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 12,
   "alias_names_zh": [
    "荜茇"
@@ -3170,11 +3173,11 @@
  },
  {
   "item_zh": "小蓟",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "field thistle herb",
+  "pinyin": "xiaoji",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 11,
   "alias_names_zh": [
    "小蓟",
@@ -3196,11 +3199,11 @@
  },
  {
   "item_zh": "青果",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "Chinese olive",
+  "pinyin": "qingguo",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 10,
   "alias_names_zh": [
    "藏青果",
@@ -3241,11 +3244,11 @@
  },
  {
   "item_zh": "蒲公英",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "dandelion",
+  "pinyin": "pugongying",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
-  "tier_txt_en": null,
+  "tier_txt_en": "preliminary fingerprint",
   "support_n": 10,
   "alias_names_zh": [
    "蒲公英"
@@ -3269,11 +3272,11 @@
  },
  {
   "item_zh": "桑椹",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "mulberry fruit",
+  "pinyin": "sangshen",
   "tier": "C",
   "tier_txt_zh": "記錄稀缺",
-  "tier_txt_en": null,
+  "tier_txt_en": "scarce",
   "support_n": 9,
   "alias_names_zh": [
    "桑椹子"
@@ -3305,11 +3308,11 @@
  },
  {
   "item_zh": "决明子",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "cassia seed",
+  "pinyin": "juemingzi",
   "tier": "C",
   "tier_txt_zh": "記錄稀缺",
-  "tier_txt_en": null,
+  "tier_txt_en": "scarce",
   "support_n": 8,
   "alias_names_zh": [
    "决明子",
@@ -3332,11 +3335,11 @@
  },
  {
   "item_zh": "槐米",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "pagoda tree flower bud",
+  "pinyin": "huaimi",
   "tier": "C",
   "tier_txt_zh": "記錄稀缺",
-  "tier_txt_en": null,
+  "tier_txt_en": "scarce",
   "support_n": 7,
   "alias_names_zh": [
    "净槐米",
@@ -3362,11 +3365,11 @@
  },
  {
   "item_zh": "昆布",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "kelp",
+  "pinyin": "kunbu",
   "tier": "C",
   "tier_txt_zh": "記錄稀缺",
-  "tier_txt_en": null,
+  "tier_txt_en": "scarce",
   "support_n": 6,
   "alias_names_zh": [
    "昆布",
@@ -3389,11 +3392,11 @@
  },
  {
   "item_zh": "刀豆",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "sword bean",
+  "pinyin": "daodou",
   "tier": "C",
   "tier_txt_zh": "記錄稀缺",
-  "tier_txt_en": null,
+  "tier_txt_en": "scarce",
   "support_n": 5,
   "alias_names_zh": [
    "刀豆子",
@@ -3414,11 +3417,11 @@
  },
  {
   "item_zh": "肉豆蔻",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "nutmeg",
+  "pinyin": "roudoukou",
   "tier": "C",
   "tier_txt_zh": "記錄稀缺",
-  "tier_txt_en": null,
+  "tier_txt_en": "scarce",
   "support_n": 3,
   "alias_names_zh": [
    "肉豆蔻"
@@ -3438,11 +3441,11 @@
  },
  {
   "item_zh": "胖大海",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "boat-fruited sterculia seed",
+  "pinyin": "pangdahai",
   "tier": "C",
   "tier_txt_zh": "記錄稀缺",
-  "tier_txt_en": null,
+  "tier_txt_en": "scarce",
   "support_n": 3,
   "alias_names_zh": [
    "胖大海"
@@ -3460,11 +3463,11 @@
  },
  {
   "item_zh": "黄精",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "Siberian Solomon's seal rhizome",
+  "pinyin": "huangjing",
   "tier": "C",
   "tier_txt_zh": "記錄稀缺",
-  "tier_txt_en": null,
+  "tier_txt_en": "scarce",
   "support_n": 3,
   "alias_names_zh": [
    "制黄精",
@@ -3485,11 +3488,11 @@
  },
  {
   "item_zh": "黄芪",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "Astragalus root",
+  "pinyin": "huangqi",
   "tier": "C",
   "tier_txt_zh": "記錄稀缺",
-  "tier_txt_en": null,
+  "tier_txt_en": "scarce",
   "support_n": 3,
   "alias_names_zh": [
    "黄芪"
@@ -3511,11 +3514,11 @@
  },
  {
   "item_zh": "西红花",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "saffron",
+  "pinyin": "xihonghua",
   "tier": "C",
   "tier_txt_zh": "記錄稀缺",
-  "tier_txt_en": null,
+  "tier_txt_en": "scarce",
   "support_n": 3,
   "alias_names_zh": [
    "藏红花"
@@ -3536,11 +3539,11 @@
  },
  {
   "item_zh": "八角茴香",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "star anise",
+  "pinyin": "bajiaohuixiang",
   "tier": "C",
   "tier_txt_zh": "記錄稀缺",
-  "tier_txt_en": null,
+  "tier_txt_en": "scarce",
   "support_n": 2,
   "alias_names_zh": [
    "大茴香"
@@ -3557,11 +3560,11 @@
  },
  {
   "item_zh": "马齿苋",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "purslane herb",
+  "pinyin": "machixian",
   "tier": "C",
   "tier_txt_zh": "記錄稀缺",
-  "tier_txt_en": null,
+  "tier_txt_en": "scarce",
   "support_n": 2,
   "alias_names_zh": [
    "马齿苋"
@@ -3581,11 +3584,11 @@
  },
  {
   "item_zh": "黑胡椒",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "black pepper",
+  "pinyin": "heihujiao",
   "tier": "C",
   "tier_txt_zh": "記錄稀缺",
-  "tier_txt_en": null,
+  "tier_txt_en": "scarce",
   "support_n": 2,
   "alias_names_zh": [
    "白胡椒",
@@ -3603,11 +3606,11 @@
  },
  {
   "item_zh": "白果",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "ginkgo seed",
+  "pinyin": "baiguo",
   "tier": "C",
   "tier_txt_zh": "記錄稀缺",
-  "tier_txt_en": null,
+  "tier_txt_en": "scarce",
   "support_n": 1,
   "alias_names_zh": [
    "白果肉"
@@ -3621,11 +3624,11 @@
  },
  {
   "item_zh": "白扁豆花",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "white hyacinth bean flower",
+  "pinyin": "baibiandouhua",
   "tier": "C",
   "tier_txt_zh": "記錄稀缺",
-  "tier_txt_en": null,
+  "tier_txt_en": "scarce",
   "support_n": 1,
   "alias_names_zh": [
    "扁豆花"
@@ -3643,11 +3646,11 @@
  },
  {
   "item_zh": "蜂蜜",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "honey",
+  "pinyin": "fengmi",
   "tier": "C",
   "tier_txt_zh": "記錄稀缺",
-  "tier_txt_en": null,
+  "tier_txt_en": "scarce",
   "support_n": 1,
   "alias_names_zh": [
    "蜂蜜"
@@ -3665,11 +3668,11 @@
  },
  {
   "item_zh": "榧子",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "Torreya seed",
+  "pinyin": "feizi",
   "tier": "C",
   "tier_txt_zh": "記錄稀缺",
-  "tier_txt_en": null,
+  "tier_txt_en": "scarce",
   "support_n": 1,
   "alias_names_zh": [
    "榧子"
@@ -3683,11 +3686,11 @@
  },
  {
   "item_zh": "乌梢蛇",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "black-striped snake",
+  "pinyin": "wushaoshe",
   "tier": "D",
   "tier_txt_zh": "全庫無記錄",
-  "tier_txt_en": null,
+  "tier_txt_en": "no record in corpus",
   "support_n": 0,
   "alias_names_zh": [],
   "top_symptom_pairs": [],
@@ -3699,11 +3702,11 @@
  },
  {
   "item_zh": "代代花",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "bitter orange flower",
+  "pinyin": "daidaihua",
   "tier": "D",
   "tier_txt_zh": "全庫無記錄",
-  "tier_txt_en": null,
+  "tier_txt_en": "no record in corpus",
   "support_n": 0,
   "alias_names_zh": [],
   "top_symptom_pairs": [],
@@ -3711,15 +3714,16 @@
   "top_patterns_zh": [],
   "caution_zh": "",
   "note_zh": "",
-  "source": "FMH Digital Identity Cards v1 embedded registry (site apps/idcards), extracted 2026-12-16"
+  "source": "FMH Digital Identity Cards v1 embedded registry (site apps/idcards), extracted 2026-12-16",
+  "confidence": "review"
  },
  {
   "item_zh": "余甘子",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "emblic leafflower fruit",
+  "pinyin": "yuganzi",
   "tier": "D",
   "tier_txt_zh": "全庫無記錄",
-  "tier_txt_en": null,
+  "tier_txt_en": "no record in corpus",
   "support_n": 0,
   "alias_names_zh": [],
   "top_symptom_pairs": [],
@@ -3731,11 +3735,11 @@
  },
  {
   "item_zh": "沙棘",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "sea buckthorn",
+  "pinyin": "shaji",
   "tier": "D",
   "tier_txt_zh": "全庫無記錄",
-  "tier_txt_en": null,
+  "tier_txt_en": "no record in corpus",
   "support_n": 0,
   "alias_names_zh": [],
   "top_symptom_pairs": [],
@@ -3747,11 +3751,11 @@
  },
  {
   "item_zh": "罗汉果",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "monk fruit",
+  "pinyin": "luohanguo",
   "tier": "D",
   "tier_txt_zh": "全庫無記錄",
-  "tier_txt_en": null,
+  "tier_txt_en": "no record in corpus",
   "support_n": 0,
   "alias_names_zh": [],
   "top_symptom_pairs": [],
@@ -3763,11 +3767,11 @@
  },
  {
   "item_zh": "鱼腥草",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "houttuynia herb",
+  "pinyin": "yuxingcao",
   "tier": "D",
   "tier_txt_zh": "全庫無記錄",
-  "tier_txt_en": null,
+  "tier_txt_en": "no record in corpus",
   "support_n": 0,
   "alias_names_zh": [],
   "top_symptom_pairs": [],
@@ -3779,11 +3783,11 @@
  },
  {
   "item_zh": "枳椇子",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "raisin tree seed",
+  "pinyin": "zhijuzi",
   "tier": "D",
   "tier_txt_zh": "全庫無記錄",
-  "tier_txt_en": null,
+  "tier_txt_en": "no record in corpus",
   "support_n": 0,
   "alias_names_zh": [],
   "top_symptom_pairs": [],
@@ -3795,11 +3799,11 @@
  },
  {
   "item_zh": "菊苣",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "chicory",
+  "pinyin": "juju",
   "tier": "D",
   "tier_txt_zh": "全庫無記錄",
-  "tier_txt_en": null,
+  "tier_txt_en": "no record in corpus",
   "support_n": 0,
   "alias_names_zh": [],
   "top_symptom_pairs": [],
@@ -3811,11 +3815,11 @@
  },
  {
   "item_zh": "黄芥子",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "yellow mustard seed",
+  "pinyin": "huangjiezi",
   "tier": "D",
   "tier_txt_zh": "全庫無記錄",
-  "tier_txt_en": null,
+  "tier_txt_en": "no record in corpus",
   "support_n": 0,
   "alias_names_zh": [],
   "top_symptom_pairs": [],
@@ -3827,11 +3831,11 @@
  },
  {
   "item_zh": "蝮蛇",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "pit viper",
+  "pinyin": "fushe",
   "tier": "D",
   "tier_txt_zh": "全庫無記錄",
-  "tier_txt_en": null,
+  "tier_txt_en": "no record in corpus",
   "support_n": 0,
   "alias_names_zh": [],
   "top_symptom_pairs": [],
@@ -3843,11 +3847,11 @@
  },
  {
   "item_zh": "灵芝",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "reishi mushroom",
+  "pinyin": "lingzhi",
   "tier": "D",
   "tier_txt_zh": "全庫無記錄",
-  "tier_txt_en": null,
+  "tier_txt_en": "no record in corpus",
   "support_n": 0,
   "alias_names_zh": [],
   "top_symptom_pairs": [],
@@ -3859,11 +3863,11 @@
  },
  {
   "item_zh": "杜仲叶",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "Eucommia leaf",
+  "pinyin": "duzhongye",
   "tier": "D",
   "tier_txt_zh": "全庫無記錄",
-  "tier_txt_en": null,
+  "tier_txt_en": "no record in corpus",
   "support_n": 0,
   "alias_names_zh": [],
   "top_symptom_pairs": [],
@@ -3875,11 +3879,11 @@
  },
  {
   "item_zh": "山柰",
-  "name_en": null,
-  "pinyin": null,
+  "name_en": "sand ginger",
+  "pinyin": "shannai",
   "tier": "D",
   "tier_txt_zh": "全庫無記錄",
-  "tier_txt_en": null,
+  "tier_txt_en": "no record in corpus",
   "support_n": 0,
   "alias_names_zh": [],
   "top_symptom_pairs": [],
@@ -3887,6 +3891,7 @@
   "top_patterns_zh": [],
   "caution_zh": "",
   "note_zh": "2019 年公告新增",
-  "source": "FMH Digital Identity Cards v1 embedded registry (site apps/idcards), extracted 2026-12-16"
+  "source": "FMH Digital Identity Cards v1 embedded registry (site apps/idcards), extracted 2026-12-16",
+  "confidence": "review"
  }
 ]
