@@ -27,6 +27,7 @@ ORDER = [
     ("front", "00-about-this-volume.md", "", "About this volume"),
     ("front", "01-how-to-use-this-book.md", "", "How to use this book"),
     ("front", "02-pronunciation-and-names.md", "", "A short guide to pronunciation and names"),
+    ("front", "03-sources-and-citations.md", "", "Sources and citations: the five source documents"),
     ("chapter", "ch01-what-is-fmh.md", "1", "What is food–medicine homology?"),
     ("chapter", "ch00-how-to-read-the-numbers.md", "Guide", "How to read the numbers"),
     ("chapter", "ch05-how-evidence-is-graded.md", "2", "How evidence gets graded"),

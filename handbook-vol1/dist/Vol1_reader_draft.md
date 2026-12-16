@@ -11,6 +11,7 @@ Compiled 2026-12-16 from the chapter drafts in `handbook-vol1/`. Not reviewed by
 - About this volume
 - How to use this book
 - A short guide to pronunciation and names
+- Sources and citations: the five source documents
 - **1** What is food–medicine homology?
 - **Guide** How to read the numbers
 - **2** How evidence gets graded
@@ -180,6 +181,41 @@ Simplified characters are used in mainland China; traditional characters in Hong
 and most older texts. The substance names in this book are stored in simplified form (生姜);
 the registry's own tier descriptors and symptom terms are stored in traditional form (嘔吐,
 實證指紋). The book keeps each as stored. If a search fails in one script, try the other.
+
+
+---
+
+# Sources and citations: the five source documents
+
+Every statement in this volume is taken from one of the documents below. In the text they are
+cited by short codes. All are open documents by the same research group.
+
+| Code used in this book | Document | Identifier |
+|---|---|---|
+| **B2** | *Evidence Grading of 102 Food–Medicine Homology Substances From 4,259 Classical Cases: A Reproducible Registry With an Internally Locked, Untimestamped Uncertainty Audit* (preprint, posted 27 Nov 2026) | OSF Preprints, DOI 10.31219/osf.io/s5gj8_v1 |
+| **B8** | *Regulatory Alignment of Food-Medicine Homology Substances: Cross-Analysis of China's FMH Catalog with US Food Regulatory Status* (preprint, posted 27 Nov 2026) | OSF Preprints, DOI 10.31219/osf.io/yhvws_v1 |
+| **B1** | *ShiYao-Bench v2: A Rule-Ground-Truth Benchmark for Evaluating Large Language Models on Food–Medicine Homology Compliance, Contraindication Recognition, and Evidence Assessment* (preprint, posted 27 Nov 2026) | OSF Preprints, DOI 10.31219/osf.io/aks2h_v1 |
+| **P1** | *An Information-Theoretic Anatomy of the Formula–Syndrome Pattern System in the Shanghan Lun: Concept Lattice, Diagnostic Cascade, and Pairwise Separability Under a Specified Emission Model* (preprint) | Zenodo, DOI 10.5281/zenodo.24616353 |
+| **P3** | *Active Interrogation for Syndrome Differentiation: The Information-Theoretic Watershed of Negative Evidence* (preprint, posted 27 Nov 2026) | OSF Preprints, DOI 10.31219/osf.io/wje9r_v1 |
+| **Volume 2** | *TCM Research Handbook — Computational Approaches to Classical Chinese Medicine* (a living document, version 0.2.x) | Zenodo, DOI 10.5281/zenodo.25001320 (all versions); repository github.com/NFSIC/tcm-research-handbook |
+| **Data dictionary** | The project website's data dictionary (nfsic.org) | https://nfsic.org |
+| **Case corpus** | `v65_yian_alllib.csv`, the file of record for the 4,259 structured cases | packaged with B2's supplement |
+
+### How citations read
+
+- "B2 §2.4" means section 2.4 of document B2.
+- "Handbook §5.3" or "Volume 2, Chapter 5" means that chapter of the *TCM Research Handbook*.
+- "P1 §4.2" and "P3 §3.1" are sections of the two Shanghan Lun studies.
+
+### What the reader should know about these sources
+
+- They are **preprints**: they have been posted openly, and have not (except where a document
+  says otherwise) completed journal peer review.
+- They are by the **same group** as this volume. Where one is cited to support another, the
+  documents say so themselves and call it a self-citation risk.
+- Where the sources disagree with each other, this book says so rather than choosing silently
+  (for example, the website's data dictionary describes the case record's columns differently
+  from B2; see Appendix A).
 
 
 ---
@@ -1027,7 +1063,7 @@ revised after expert review.
   - `心悸` (palpitations)* — lift 4.29, n 12
   - `不得臥` (cannot lie down to sleep)* — lift 4.29, n 6
   - `不欲飲食` (poor appetite) — lift 3.58, n 5
-- **Top formulas (top_formulas_zh):** 方名或空; 桂苓五味甘草汤 (gui ling wu wei gan cao tang, "Cinnamon Twig, Poria, Five Flavors and Licorice Decoction"); 蚕矢汤 (can shi tang, "Silkworm Dung Decoction"); 人参 茯苓 木瓜 炒乌梅 赤石脂 余粮石
+- **Top formulas (top_formulas_zh):** 方名或空 (fang ming huo kong, "formula name, or left blank": a column-heading fragment from the registry, not a formula); 桂苓五味甘草汤 (gui ling wu wei gan cao tang, "Cinnamon Twig, Poria, Five Flavors and Licorice Decoction"); 蚕矢汤 (can shi tang, "Silkworm Dung Decoction"); 人参 茯苓 木瓜 炒乌梅 赤石脂 余粮石
 - **Top patterns (top_patterns_zh):** 证型 (zheng xing, "pattern type"); 少阴阳虚 (shao yin yang xu, "shaoyin yang deficiency"); 肝风胃虚 (gan feng wei xu, "liver wind and stomach deficiency"); 暑湿 (shu shi, "summer dampness")
 
 #### A07. germinated barley (麦芽, maiya)
@@ -1052,7 +1088,7 @@ revised after expert review.
   - `不欲飲食` (poor appetite) — lift 4.43, n 5
   - `心中煩` (inner vexation)* — lift 3.55, n 4
   - `咽乾` (dry throat)* — lift 3.55, n 4
-- **Top formulas (top_formulas_zh):** 真武丸 (zhen wu wan, "True Warrior Pill"); 真武汤 (zhen wu tang, "True Warrior Decoction"); 方名或空; 温胆汤 (wen dan tang, "Gallbladder-Warming Decoction")
+- **Top formulas (top_formulas_zh):** 真武丸 (zhen wu wan, "True Warrior Pill"); 真武汤 (zhen wu tang, "True Warrior Decoction"); 方名或空 (fang ming huo kong, "formula name, or left blank": a column-heading fragment from the registry, not a formula); 温胆汤 (wen dan tang, "Gallbladder-Warming Decoction")
 - **Top patterns (top_patterns_zh):** 证型 (zheng xing, "pattern type"); 阴亏 (yin kui, "yin depletion"); 阴液亏耗，虚火上炎 (yin ye kui hao xu huo shang yan, "yin fluids depleted, deficient fire flaming upward"); 寒邪 (han xie, "cold pathogen")
 
 #### A09. chrysanthemum flower (菊花, juhua)
@@ -1117,7 +1153,7 @@ revised after expert review.
   - `不欲飲食` (poor appetite) — lift 4.22, n 4
   - `嘔吐` (vomiting) — lift 4.22, n 4
   - `心中煩` (inner vexation)* — lift 3.16, n 3
-- **Top formulas (top_formulas_zh):** 六君子汤 (liu jun zi tang, "Six Gentlemen Decoction"); 方名或空; 人参 藿香 炒浓朴 木瓜 川连 茯苓 炒扁豆 泽泻 章; 紫雪丹 (zi xue dan, "Purple Snow Elixir")
+- **Top formulas (top_formulas_zh):** 六君子汤 (liu jun zi tang, "Six Gentlemen Decoction"); 方名或空 (fang ming huo kong, "formula name, or left blank": a column-heading fragment from the registry, not a formula); 人参 藿香 炒浓朴 木瓜 川连 茯苓 炒扁豆 泽泻 章; 紫雪丹 (zi xue dan, "Purple Snow Elixir")
 - **Top patterns (top_patterns_zh):** 证型 (zheng xing, "pattern type"); 疏补中焦 (shu bu zhong jiao, "soothe and supplement the middle jiao"); 三焦俱损 (san jiao ju sun, "damage to all three jiaos"); 暑厥 (shu jue, "summer collapse")
 
 #### A14. fennel fruit (小茴香, xiaohuixiang)
@@ -1144,7 +1180,7 @@ revised after expert review.
   - `腹痛` (abdominal pain) — lift 4.4, n 7
   - `不欲飲食` (poor appetite) — lift 3.77, n 3
   - `心悸` (palpitations)* — lift 3.15, n 5
-- **Top formulas (top_formulas_zh):** 补中益气汤 (bu zhong yi qi tang, "Center-Supplementing Qi-Boosting Decoction"); 人参、莲肉、炙甘草、枸杞、沙蒺藜、云茯苓、左牡蛎、麦冬、熟五味子、炒枣仁、海参、大淡菜; 方名或空; 鲜省头草 鲜莲子 茯神 大麦仁 川斛 炒知母
+- **Top formulas (top_formulas_zh):** 补中益气汤 (bu zhong yi qi tang, "Center-Supplementing Qi-Boosting Decoction"); 人参、莲肉、炙甘草、枸杞、沙蒺藜、云茯苓、左牡蛎、麦冬、熟五味子、炒枣仁、海参、大淡菜; 方名或空 (fang ming huo kong, "formula name, or left blank": a column-heading fragment from the registry, not a formula); 鲜省头草 鲜莲子 茯神 大麦仁 川斛 炒知母
 - **Top patterns (top_patterns_zh):** 疏补中焦 (shu bu zhong jiao, "soothe and supplement the middle jiao"); 证型 (zheng xing, "pattern type"); 三焦俱损 (san jiao ju sun, "damage to all three jiaos"); 湿热气虚下陷 (shi re qi xu xia xian, "damp-heat with qi deficiency and sinking")
 
 #### A16. fermented soybean (淡豆豉, dandouchi)
@@ -1339,7 +1375,7 @@ revised after expert review.
 - **support_n:** 226
 - **Aliases (alias_names_zh):** 加细子芩北沙参金石斛 (jia xi zi qin bei sha shen jin shi hu); 川石斛 (chuan shi hu); 川金石斛 (chuan jin shi hu); 整石斛 (zheng shi hu); 真石斛 (zhen shi hu); 石斛 (shi hu); 细川石斛 (xi chuan shi hu); 金石斛 (jin shi hu); 金钗川石斛 (jin chai chuan shi hu); 钗石斛 (chai shi hu)
 - **Top symptom pairs (top_symptom_pairs):** none recorded in the registry
-- **Top formulas (top_formulas_zh):** 桂七味丸 (gui qi wei wan, "Cinnamon Seven-Ingredient Pill; as recorded"); 茯苓桂枝五味甘草汤 (fu ling gui zhi wu wei gan cao tang, "Poria, Cinnamon Twig, Schisandra and Licorice Decoction"); 桂苓五味甘草汤 (gui ling wu wei gan cao tang, "Cinnamon Twig, Poria, Five Flavors and Licorice Decoction"); 方名或空
+- **Top formulas (top_formulas_zh):** 桂七味丸 (gui qi wei wan, "Cinnamon Seven-Ingredient Pill; as recorded"); 茯苓桂枝五味甘草汤 (fu ling gui zhi wu wei gan cao tang, "Poria, Cinnamon Twig, Schisandra and Licorice Decoction"); 桂苓五味甘草汤 (gui ling wu wei gan cao tang, "Cinnamon Twig, Poria, Five Flavors and Licorice Decoction"); 方名或空 (fang ming huo kong, "formula name, or left blank": a column-heading fragment from the registry, not a formula)
 - **Top patterns (top_patterns_zh):** 证型 (zheng xing, "pattern type"); 养肺阴，清阳明 (yang fei yin qing yang ming, "nourish lung yin, clear yangming"); 金水同治 (jin shui tong zhi, "metal and water treated together"); 阴液亏耗，血不养筋，血虚生热，筋热则酸，络热则痛 (yin ye kui hao xue bu yang jin xue xu sheng re jin re ze suan luo re ze tong, "yin fluids depleted, blood failing to nourish the sinews, blood deficiency generating heat, sinew heat causing soreness, collateral heat causing pain")
 - **Note (note_zh):** 庫內石斛屬統稱(川石斛/金石斛等),屬級合併 — English (draft translation, awaiting expert review): "In the database, Shi Hu is a genus-level generic term (Chuan Shi Hu / Jin Shi Hu, etc.); merged at the genus level"
 
