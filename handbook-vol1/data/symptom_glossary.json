@@ -38,7 +38,7 @@
   {
     "symptom_zh": "心悸",
     "n_entries": 10,
-    "en": "heart palpitations",
+    "en": "palpitations",
     "literal": "heart + thumping/palpitating",
     "source": "proposed - no published English rendering",
     "confidence": "review",
@@ -56,7 +56,7 @@
   {
     "symptom_zh": "不得臥",
     "n_entries": 6,
-    "en": "cannot lie down",
+    "en": "cannot lie down to sleep",
     "literal": "not + can + lie down",
     "source": "proposed - no published English rendering",
     "confidence": "review",
@@ -65,7 +65,7 @@
   {
     "symptom_zh": "頭眩",
     "n_entries": 5,
-    "en": "head dizziness",
+    "en": "dizziness or vertigo",
     "literal": "head + dizzy/vertigo",
     "source": "proposed - no published English rendering",
     "confidence": "review",
@@ -83,7 +83,7 @@
   {
     "symptom_zh": "心中煩",
     "n_entries": 2,
-    "en": "heart vexation",
+    "en": "inner vexation",
     "literal": "heart + within + vexed/irritable",
     "source": "proposed - no published English rendering",
     "confidence": "review",
@@ -101,7 +101,7 @@
   {
     "symptom_zh": "心下痞",
     "n_entries": 2,
-    "en": "stuffiness below the heart",
+    "en": "epigastric stuffiness",
     "literal": "heart + below + stuffiness/blockage",
     "source": "proposed - no published English rendering",
     "confidence": "review",
@@ -110,7 +110,7 @@
   {
     "symptom_zh": "四肢厥冷",
     "n_entries": 1,
-    "en": "coldness of the four limbs",
+    "en": "cold extremities",
     "literal": "four + limbs + cold/coldness",
     "source": "proposed - no published English rendering",
     "confidence": "review",
@@ -137,7 +137,7 @@
   {
     "symptom_zh": "咽痛",
     "n_entries": 1,
-    "en": "throat pain",
+    "en": "sore throat",
     "literal": "throat + pain",
     "source": "proposed - no published English rendering",
     "confidence": "review",

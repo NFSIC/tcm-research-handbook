@@ -302,7 +302,7 @@
  },
  {
   "item_zh": "木瓜",
-  "name_en": "Chinese quince",
+  "name_en": "Chinese flowering quince fruit",
   "pinyin": "mugua",
   "tier": "A",
   "tier_txt_zh": "實證指紋",
@@ -360,11 +360,12 @@
   ],
   "caution_zh": "",
   "note_zh": "",
-  "source": "FMH Digital Identity Cards v1 embedded registry (site apps/idcards), extracted 2026-12-16"
+  "source": "FMH Digital Identity Cards v1 embedded registry (site apps/idcards), extracted 2026-12-16",
+  "confidence": "review"
  },
  {
   "item_zh": "麦芽",
-  "name_en": "malt",
+  "name_en": "germinated barley",
   "pinyin": "maiya",
   "tier": "A",
   "tier_txt_zh": "實證指紋",
@@ -714,7 +715,8 @@
   ],
   "caution_zh": "",
   "note_zh": "",
-  "source": "FMH Digital Identity Cards v1 embedded registry (site apps/idcards), extracted 2026-12-16"
+  "source": "FMH Digital Identity Cards v1 embedded registry (site apps/idcards), extracted 2026-12-16",
+  "confidence": "review"
  },
  {
   "item_zh": "白扁豆",
@@ -1710,7 +1712,7 @@
  },
  {
   "item_zh": "铁皮石斛",
-  "name_en": "Dendrobium stem",
+  "name_en": "Dendrobium officinale stem",
   "pinyin": "tiepishihu",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
@@ -1881,7 +1883,7 @@
  },
  {
   "item_zh": "薄荷",
-  "name_en": "peppermint",
+  "name_en": "mint herb",
   "pinyin": "bohe",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
@@ -2366,7 +2368,7 @@
  },
  {
   "item_zh": "白芷",
-  "name_en": "Dahurian angelica root",
+  "name_en": "dahurian angelica root",
   "pinyin": "baizhi",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
@@ -3119,7 +3121,7 @@
  },
  {
   "item_zh": "覆盆子",
-  "name_en": "raspberry fruit",
+  "name_en": "Chinese raspberry fruit",
   "pinyin": "fupenzi",
   "tier": "B",
   "tier_txt_zh": "初步指紋",
@@ -3488,7 +3490,7 @@
  },
  {
   "item_zh": "黄芪",
-  "name_en": "Astragalus root",
+  "name_en": "astragalus root",
   "pinyin": "huangqi",
   "tier": "C",
   "tier_txt_zh": "記錄稀缺",
@@ -3668,7 +3670,7 @@
  },
  {
   "item_zh": "榧子",
-  "name_en": "Torreya seed",
+  "name_en": "torreya seed",
   "pinyin": "feizi",
   "tier": "C",
   "tier_txt_zh": "記錄稀缺",
@@ -3863,7 +3865,7 @@
  },
  {
   "item_zh": "杜仲叶",
-  "name_en": "Eucommia leaf",
+  "name_en": "eucommia leaf",
   "pinyin": "duzhongye",
   "tier": "D",
   "tier_txt_zh": "全庫無記錄",
@@ -3879,7 +3881,7 @@
  },
  {
   "item_zh": "山柰",
-  "name_en": "sand ginger",
+  "name_en": "sand ginger rhizome",
   "pinyin": "shannai",
   "tier": "D",
   "tier_txt_zh": "全庫無記錄",

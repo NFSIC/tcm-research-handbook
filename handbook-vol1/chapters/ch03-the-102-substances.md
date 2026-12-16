@@ -40,18 +40,18 @@ monographs below can be read without Chinese; the same gloss is shown in parenth
 | 腹痛 | abdominal pain | 22 | preprint B2 (published) |
 | 頭痛 | headache | 22 | preprint B2 (published) |
 | 不欲飲食 | poor appetite | 13 | preprint B2 (published) |
-| 心悸 | heart palpitations | 10 | proposed \* (awaiting expert sign-off) |
+| 心悸 | palpitations | 10 | proposed \* (awaiting expert sign-off) |
 | 口燥渴 | dry-mouth-thirst | 10 | preprint B2 (published) |
-| 不得臥 | cannot lie down | 6 | proposed \* (awaiting expert sign-off) |
-| 頭眩 | head dizziness | 5 | proposed \* (awaiting expert sign-off) |
+| 不得臥 | cannot lie down to sleep | 6 | proposed \* (awaiting expert sign-off) |
+| 頭眩 | dizziness or vertigo | 5 | proposed \* (awaiting expert sign-off) |
 | 煩躁 | irritability and restlessness | 4 | proposed \* (awaiting expert sign-off) |
-| 心中煩 | heart vexation | 2 | proposed \* (awaiting expert sign-off) |
+| 心中煩 | inner vexation | 2 | proposed \* (awaiting expert sign-off) |
 | 咽乾 | dry throat | 2 | proposed \* (awaiting expert sign-off) |
-| 心下痞 | stuffiness below the heart | 2 | proposed \* (awaiting expert sign-off) |
-| 四肢厥冷 | coldness of the four limbs | 1 | proposed \* (awaiting expert sign-off) |
+| 心下痞 | epigastric stuffiness | 2 | proposed \* (awaiting expert sign-off) |
+| 四肢厥冷 | cold extremities | 1 | proposed \* (awaiting expert sign-off) |
 | 便秘 | constipation | 1 | proposed \* (awaiting expert sign-off) |
 | 脈微 | faint pulse | 1 | proposed \* (awaiting expert sign-off) |
-| 咽痛 | throat pain | 1 | proposed \* (awaiting expert sign-off) |
+| 咽痛 | sore throat | 1 | proposed \* (awaiting expert sign-off) |
 
 \* Proposed translations: no published English rendering exists for these eleven terms. They are a
 reading aid for this registry's vocabulary, not clinically validated terminology, and they may be
@@ -79,7 +79,7 @@ revised after expert review.
 - **Top symptom pairs (top_symptom_pairs):**
   - `頭痛` (headache) — lift 3.94, n 18; formula `无`; basis: "阿胶在伤寒论中主要用于治疗血虚，如血虚发热、血虚腹痛等，与头痛症状无直接对应关系。"
   - `嘔吐` (vomiting) — lift 3.07, n 7
-  - `不得臥` (cannot lie down)* — lift 3.07, n 7; formula `无`; basis: "无"
+  - `不得臥` (cannot lie down to sleep)* — lift 3.07, n 7; formula `无`; basis: "无"
 - **Top formulas (top_formulas_zh):** 紫雪丹; 小半夏汤; 桂苓五味甘草汤; 黄连阿胶汤
 - **Top patterns (top_patterns_zh):** 证型; 肝风; 肝郁脾虚; 阴液亏耗，血不养筋，血虚生热，筋热则酸，络热则痛
 
@@ -91,7 +91,7 @@ revised after expert review.
 - **Top symptom pairs (top_symptom_pairs):**
   - `嘔吐` (vomiting) — lift 8.37, n 19; formula `理中丸`; basis: "理中丸中干姜能温中散寒，止呕止泻，用于治疗呕吐。"
   - `腹痛` (abdominal pain) — lift 5.51, n 25; formula `四逆汤`; basis: "四逆汤中干姜温中散寒，以治腹痛"
-  - `不得臥` (cannot lie down)* — lift 3.97, n 9; formula `干姜人参汤`; basis: "干姜味辛，性温，能温中止呕，散寒止痛，故可用于治疗不得卧。"
+  - `不得臥` (cannot lie down to sleep)* — lift 3.97, n 9; formula `干姜人参汤`; basis: "干姜味辛，性温，能温中止呕，散寒止痛，故可用于治疗不得卧。"
   - `不欲飲食` (poor appetite) — lift 3.08, n 7
 - **Top formulas (top_formulas_zh):** 生姜泻心汤; 温胆汤; 都气丸; 香砂枳术丸
 - **Top patterns (top_patterns_zh):** 证型; 痰饮内阻; 阳气欲尽，浊阴冲逆; 肝胃同治
@@ -118,26 +118,28 @@ revised after expert review.
 - **Top symptom pairs (top_symptom_pairs):**
   - `腹痛` (abdominal pain) — lift 6.85, n 23
   - `不欲飲食` (poor appetite) — lift 3.57, n 6
-  - `不得臥` (cannot lie down)* — lift 3.57, n 6
+  - `不得臥` (cannot lie down to sleep)* — lift 3.57, n 6
   - `嘔吐` (vomiting) — lift 3.57, n 6
 - **Top formulas (top_formulas_zh):** 真武汤; 生鹿角; 川芎 当归 肉桂 生艾 小茴 茯苓 生香附 南山楂 益母膏丸; 八味丸
 - **Top patterns (top_patterns_zh):** 证型; 气虚; 虚寒; 证型未提及
 - **Caution (caution_zh):** 孕婦慎用
 
-### A06. Chinese quince (木瓜, mugua)
+### A06. Chinese flowering quince fruit (木瓜, mugua) ⚠
+
+- ⚠ **Confidence: review** — English common name flagged for expert review (`confidence: "review"`).
 
 - **Tier:** A — evidenced fingerprint (實證指紋)
 - **support_n:** 109
 - **Aliases (alias_names_zh):** 宣州木瓜; 宣木瓜; 木瓜; 炒宣木瓜; 炒木瓜; 陈木瓜
 - **Top symptom pairs (top_symptom_pairs):**
   - `腹痛` (abdominal pain) — lift 6.44, n 18
-  - `心悸` (heart palpitations)* — lift 4.29, n 12
-  - `不得臥` (cannot lie down)* — lift 4.29, n 6
+  - `心悸` (palpitations)* — lift 4.29, n 12
+  - `不得臥` (cannot lie down to sleep)* — lift 4.29, n 6
   - `不欲飲食` (poor appetite) — lift 3.58, n 5
 - **Top formulas (top_formulas_zh):** 方名或空; 桂苓五味甘草汤; 蚕矢汤; 人参 茯苓 木瓜 炒乌梅 赤石脂 余粮石
 - **Top patterns (top_patterns_zh):** 证型; 少阴阳虚; 肝风胃虚; 暑湿
 
-### A07. malt (麦芽, maiya)
+### A07. germinated barley (麦芽, maiya)
 
 - **Tier:** A — evidenced fingerprint (實證指紋)
 - **support_n:** 103
@@ -155,9 +157,9 @@ revised after expert review.
 - **support_n:** 88
 - **Aliases (alias_names_zh):** 囫囵大葳蕤; 壮玉竹; 整玉竹; 桂枝汤加玉竹; 炒玉竹; 炒香玉竹; 玉竹; 生玉竹; 肥玉竹; 葳蕤
 - **Top symptom pairs (top_symptom_pairs):**
-  - `心悸` (heart palpitations)* — lift 5.76, n 13
+  - `心悸` (palpitations)* — lift 5.76, n 13
   - `不欲飲食` (poor appetite) — lift 4.43, n 5
-  - `心中煩` (heart vexation)* — lift 3.55, n 4
+  - `心中煩` (inner vexation)* — lift 3.55, n 4
   - `咽乾` (dry throat)* — lift 3.55, n 4
 - **Top formulas (top_formulas_zh):** 真武丸; 真武汤; 方名或空; 温胆汤
 - **Top patterns (top_patterns_zh):** 证型; 阴亏; 阴液亏耗，虚火上炎; 寒邪
@@ -169,7 +171,7 @@ revised after expert review.
 - **Aliases (alias_names_zh):** 干菊花; 杭菊花; 池菊花; 浙菊花; 滁菊花; 炒菊花; 甘菊花; 白菊花; 茶菊花; 菊花
 - **Top symptom pairs (top_symptom_pairs):**
   - `頭痛` (headache) — lift 9.41, n 21
-  - `頭眩` (head dizziness)* — lift 3.59, n 4
+  - `頭眩` (dizziness or vertigo)* — lift 3.59, n 4
   - `嘔吐` (vomiting) — lift 3.59, n 4
 - **Top formulas (top_formulas_zh):** 辛以散之，凉以清之; 辛凉解散，清泄厥少; 壮水柔肝，以熄风火; 天麻 钩藤 菊花 橘红 半夏曲 茯苓 山栀 花粉
 - **Top patterns (top_patterns_zh):** 肝风; 风邪客于阳明之经; 阴分本亏，风邪化热; 肝阳化火，上扰清空
@@ -195,12 +197,14 @@ revised after expert review.
 - **Aliases (alias_names_zh):** 天麻; 明天麻; 煨天麻; 煨明天麻
 - **Top symptom pairs (top_symptom_pairs):**
   - `嘔吐` (vomiting) — lift 6.74, n 7
-  - `頭眩` (head dizziness)* — lift 5.78, n 6
+  - `頭眩` (dizziness or vertigo)* — lift 5.78, n 6
   - `頭痛` (headache) — lift 4.81, n 10
 - **Top formulas (top_formulas_zh):** 柔肝潜阳， 和胃化痰; 天麻 钩藤 菊花 橘红 半夏曲 茯苓 山栀 花粉; 二陈加术白蒺藜钩藤天麻; 明天麻 白蒺藜 桂枝木 半夏 橘红 茯苓 苡仁 炙草
 - **Top patterns (top_patterns_zh):** 阴虚风热; 风热之邪，干于上焦气分; （肝肾虚内风动）; 痰火风在上
 
-### A12. patchouli herb (藿香, huoxiang)
+### A12. patchouli herb (藿香, huoxiang) ⚠
+
+- ⚠ **Confidence: review** — English common name flagged for expert review (`confidence: "review"`).
 
 - **Tier:** A — evidenced fingerprint (實證指紋)
 - **support_n:** 75
@@ -209,7 +213,7 @@ revised after expert review.
   - `不欲飲食` (poor appetite) — lift 7.28, n 7
   - `腹痛` (abdominal pain) — lift 5.2, n 10
   - `頭痛` (headache) — lift 5.2, n 10
-  - `四肢厥冷` (coldness of the four limbs)* — lift 3.12, n 3
+  - `四肢厥冷` (cold extremities)* — lift 3.12, n 3
 - **Top formulas (top_formulas_zh):** 藿香正气散; 苦辛寒法; 六君子汤; 人参 藿香 炒浓朴 木瓜 川连 茯苓 炒扁豆 泽泻 章
 - **Top patterns (top_patterns_zh):** 证型; 湿热; 暑湿; 湿温
 
@@ -221,7 +225,7 @@ revised after expert review.
 - **Top symptom pairs (top_symptom_pairs):**
   - `不欲飲食` (poor appetite) — lift 4.22, n 4
   - `嘔吐` (vomiting) — lift 4.22, n 4
-  - `心中煩` (heart vexation)* — lift 3.16, n 3
+  - `心中煩` (inner vexation)* — lift 3.16, n 3
 - **Top formulas (top_formulas_zh):** 六君子汤; 方名或空; 人参 藿香 炒浓朴 木瓜 川连 茯苓 炒扁豆 泽泻 章; 紫雪丹
 - **Top patterns (top_patterns_zh):** 证型; 疏补中焦; 三焦俱损; 暑厥
 
@@ -233,8 +237,8 @@ revised after expert review.
 - **Top symptom pairs (top_symptom_pairs):**
   - `嘔吐` (vomiting) — lift 6.29, n 5
   - `腹痛` (abdominal pain) — lift 4.4, n 7
-  - `不得臥` (cannot lie down)* — lift 3.77, n 3
-  - `心悸` (heart palpitations)* — lift 3.15, n 5
+  - `不得臥` (cannot lie down to sleep)* — lift 3.77, n 3
+  - `心悸` (palpitations)* — lift 3.15, n 5
 - **Top formulas (top_formulas_zh):** 真武丸; 补中益气汤; 苦辛通法; 和阳明兼驱浊阴法
 - **Top patterns (top_patterns_zh):** 证型未提及; 证型; 疏补中焦; 冲脉袭受寒邪
 - **Note (note_zh):** 「茴香」7 案未細分者歸小茴香
@@ -248,7 +252,7 @@ revised after expert review.
   - `咽乾` (dry throat)* — lift 5.03, n 4
   - `腹痛` (abdominal pain) — lift 4.4, n 7
   - `不欲飲食` (poor appetite) — lift 3.77, n 3
-  - `心悸` (heart palpitations)* — lift 3.15, n 5
+  - `心悸` (palpitations)* — lift 3.15, n 5
 - **Top formulas (top_formulas_zh):** 补中益气汤; 人参、莲肉、炙甘草、枸杞、沙蒺藜、云茯苓、左牡蛎、麦冬、熟五味子、炒枣仁、海参、大淡菜; 方名或空; 鲜省头草 鲜莲子 茯神 大麦仁 川斛 炒知母
 - **Top patterns (top_patterns_zh):** 疏补中焦; 证型; 三焦俱损; 湿热气虚下陷
 
@@ -261,7 +265,7 @@ revised after expert review.
   - `頭痛` (headache) — lift 6.61, n 10
   - `煩躁` (irritability and restlessness)* — lift 6.61, n 5
   - `口燥渴` (dry-mouth-thirst) — lift 5.29, n 4
-  - `心下痞` (stuffiness below the heart)* — lift 3.08, n 7
+  - `心下痞` (epigastric stuffiness)* — lift 3.08, n 7
 - **Top formulas (top_formulas_zh):** 化邪法; 苓桂术姜汤; 汗解化滞方; 疏达伏邪，化痰滞
 - **Top patterns (top_patterns_zh):** 风伤卫; 寒邪兼湿; 风温; 阳证阴脉
 
@@ -272,7 +276,7 @@ revised after expert review.
 - **Aliases (alias_names_zh):** 剪芡实; 杜芡实; 芡实; 鲜芡实
 - **Top symptom pairs (top_symptom_pairs):**
   - `腹痛` (abdominal pain) — lift 3.61, n 5
-  - `心悸` (heart palpitations)* — lift 3.61, n 5
+  - `心悸` (palpitations)* — lift 3.61, n 5
   - `頭痛` (headache) — lift 3.61, n 5
 - **Top formulas (top_formulas_zh):** 六味丸; 仿金实无声议治; 温胆汤; 当归桂枝汤去芍加茯苓
 - **Top patterns (top_patterns_zh):** 三焦俱损; 心肾不交; 阴虚; 阴虚阳动
@@ -310,8 +314,8 @@ revised after expert review.
 - **Aliases (alias_names_zh):** 煨益智仁; 生益智仁; 益智仁
 - **Top symptom pairs (top_symptom_pairs):**
   - `腹痛` (abdominal pain) — lift 6.37, n 8
-  - `不得臥` (cannot lie down)* — lift 6.37, n 4
-  - `心悸` (heart palpitations)* — lift 4.78, n 6
+  - `不得臥` (cannot lie down to sleep)* — lift 6.37, n 4
+  - `心悸` (palpitations)* — lift 4.78, n 6
   - `嘔吐` (vomiting) — lift 4.78, n 3
 - **Top formulas (top_formulas_zh):** 既济丹; 通补脏腑之阳法; 黄土汤; 汤药
 - **Top patterns (top_patterns_zh):** 证型; 脾胃虚腑气不和; 阳虚损症; 小肠寒湿
@@ -413,7 +417,7 @@ revised after expert review.
 - **Aliases (alias_names_zh):** 广橘红; 橘红; 浓橘红; 炙橘红; 盐水炒橘红; 盐水炙橘红; 薄橘红; 蜜水炒橘红; 蜜炒橘红; 蜜炙橘红
 - **Top symptom pairs (top_symptom_pairs):**
   - `嘔吐` (vomiting) — lift 3.47, n 14
-  - `心悸` (heart palpitations)* — lift 3.22, n 26
+  - `心悸` (palpitations)* — lift 3.22, n 26
 - **Top formulas (top_formulas_zh):** 都气丸; 真武汤; 二诊方; 温胆汤
 - **Top patterns (top_patterns_zh):** 证型; 风邪犯肺; 痰火; 积痰郁滞于肺
 
@@ -433,12 +437,12 @@ revised after expert review.
 - **support_n:** 267
 - **Aliases (alias_names_zh):** 六味汤去萸加牡蛎; 左牡蛎; 左顾牡蛎; 牡蛎; 生左牡蛎; 生牡蛎; 盐水炒牡蛎; 醋牡蛎
 - **Top symptom pairs (top_symptom_pairs):**
-  - `心悸` (heart palpitations)* — lift 3.65, n 25; formula `桂枝甘草龙骨牡蛎汤`; basis: "桂枝甘草龙骨牡蛎汤中牡蛎可镇惊安神，治疗心悸"
+  - `心悸` (palpitations)* — lift 3.65, n 25; formula `桂枝甘草龙骨牡蛎汤`; basis: "桂枝甘草龙骨牡蛎汤中牡蛎可镇惊安神，治疗心悸"
   - `頭痛` (headache) — lift 3.21, n 22; formula `牡蛎散`; basis: "牡蛎为君药，重镇安神，头痛为肝阳上亢所致，牡蛎能平肝潜阳止痛。"
 - **Top formulas (top_formulas_zh):** 桂苓五味甘草汤; 玉女煎; 人参、莲肉、炙甘草、枸杞、沙蒺藜、云茯苓、左牡蛎、麦冬、熟五味子、炒枣仁、海参、大淡菜; 紫雪丹
 - **Top patterns (top_patterns_zh):** 证型; 防血溢; 甘苦合化阴气法; 肝风
 
-### B11. Dendrobium stem (铁皮石斛, tiepishihu)
+### B11. Dendrobium officinale stem (铁皮石斛, tiepishihu)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 226
@@ -454,7 +458,7 @@ revised after expert review.
 - **support_n:** 169
 - **Aliases (alias_names_zh):** 枣仁; 炒枣仁; 炒酸枣仁; 炙枣仁; 猪胆汁炒酸枣仁; 生枣仁; 红枣仁; 胆汁炒枣仁; 酸枣仁
 - **Top symptom pairs (top_symptom_pairs):**
-  - `心悸` (heart palpitations)* — lift 6.69, n 29; formula `酸枣仁汤`; basis: "酸枣仁汤中酸枣仁养心宁神，以治心悸"
+  - `心悸` (palpitations)* — lift 6.69, n 29; formula `酸枣仁汤`; basis: "酸枣仁汤中酸枣仁养心宁神，以治心悸"
   - `不欲飲食` (poor appetite) — lift 3.23, n 7
 - **Top formulas (top_formulas_zh):** 人参、莲肉、炙甘草、枸杞、沙蒺藜、云茯苓、左牡蛎、麦冬、熟五味子、炒枣仁、海参、大淡菜; 真武丸; 桂苓五味甘草汤; 六君子汤
 - **Top patterns (top_patterns_zh):** 证型; 心脾二经不足; 养血柔肝，而潜厥阳; 滋肾水以柔肝木，潜浮阳而安 心神
@@ -474,12 +478,12 @@ revised after expert review.
 - **support_n:** 151
 - **Aliases (alias_names_zh):** 杞子; 枸杞; 枸杞子; 炒杞子; 炒甘杞子; 甘杞子
 - **Top symptom pairs (top_symptom_pairs):**
-  - `頭眩` (head dizziness)* — lift 3.62, n 7
+  - `頭眩` (dizziness or vertigo)* — lift 3.62, n 7
   - `嘔吐` (vomiting) — lift 3.62, n 7
 - **Top formulas (top_formulas_zh):** 人参、莲肉、炙甘草、枸杞、沙蒺藜、云茯苓、左牡蛎、麦冬、熟五味子、炒枣仁、海参、大淡菜; 桂七味丸; 真武汤; 炒生地 蔓荆子 黄甘菊 茯苓 炒杞子 冬桑叶 炒丹皮 川斛
 - **Top patterns (top_patterns_zh):** 证型; 心脾二经不足; （肝肾虚内风动）; 肝阴虚
 
-### B15. peppermint (薄荷, bohe)
+### B15. mint herb (薄荷, bohe)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 137
@@ -589,12 +593,12 @@ revised after expert review.
 - **support_n:** 54
 - **Aliases (alias_names_zh):** 咸苁蓉; 干苁蓉; 淡苁蓉; 肉苁蓉; 苁蓉; 鲜苁蓉
 - **Top symptom pairs (top_symptom_pairs):**
-  - `頭眩` (head dizziness)* — lift 5.78, n 4
+  - `頭眩` (dizziness or vertigo)* — lift 5.78, n 4
   - `腹痛` (abdominal pain) — lift 3.61, n 5
 - **Top formulas (top_formulas_zh):** 温胆汤; 小温中丸; 真武汤; 茯苓桂枝五味甘草汤加胡桃肉
 - **Top patterns (top_patterns_zh):** 证型; 中厥; 下焦痿; 心肾不交
 
-### B26. Dahurian angelica root (白芷, baizhi)
+### B26. dahurian angelica root (白芷, baizhi)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 53
@@ -642,7 +646,7 @@ revised after expert review.
 - **Aliases (alias_names_zh):** 煨草果; 生草果; 草果; 草果仁
 - **Top symptom pairs (top_symptom_pairs):**
   - `腹痛` (abdominal pain) — lift 4.0, n 4
-  - `心下痞` (stuffiness below the heart)* — lift 3.33, n 5
+  - `心下痞` (epigastric stuffiness)* — lift 3.33, n 5
 - **Top formulas (top_formulas_zh):** 五积散; 劫法; 四苓加椒目 浓朴 益智 广皮白 三疟劫截; 真武汤
 - **Top patterns (top_patterns_zh):** 湿疟; 证型未提及; 证型; 脾寒厥
 - **Note (note_zh):** 2019 年公告新增
@@ -665,7 +669,7 @@ revised after expert review.
 - **Aliases (alias_names_zh):** 三角胡麻; 大胡麻; 小胡麻; 炒小胡麻; 碧胡麻; 胡麻; 黑芝麻
 - **Top symptom pairs (top_symptom_pairs):**
   - `頭痛` (headache) — lift 6.29, n 5
-  - `心悸` (heart palpitations)* — lift 3.77, n 3
+  - `心悸` (palpitations)* — lift 3.77, n 3
 - **Top formulas (top_formulas_zh):** 壮水柔肝，以熄风火; 定风珠; 大补阴汤; 盐水煮石决明三钱，经霜桑叶二钱，丹皮一钱，黑栀一钱，三角黑胡麻二钱，细生地三钱
 - **Top patterns (top_patterns_zh):** 麻风; 肝阳化火，上扰清空; 养血柔肝，而潜厥阳; 滋肾水以柔肝木，潜浮阳而安 心神
 
@@ -802,7 +806,7 @@ revised after expert review.
 - **Top formulas (top_formulas_zh):** 二陈汤加芩、连、白术、桃仁、郁李仁、泽泻; 小温中丸; 大黄酒浸九蒸九晒二两，木耳二两，槐花三两，郁李仁、皂角子、象牙屑、条芩各一两，血余灰、升麻、荆芥各五钱，为末，炼蜜丸，外以四物汤加蒲黄各一两为衣; 生津清热，下则存阴
 - **Top patterns (top_patterns_zh):** 胃气不降，肠中不通，腑失传导变化之司; 胃寒肠热; 证型未提及; 湿热
 
-### B47. raspberry fruit (覆盆子, fupenzi)
+### B47. Chinese raspberry fruit (覆盆子, fupenzi)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 13
@@ -837,7 +841,7 @@ revised after expert review.
 - **Aliases (alias_names_zh):** 藏青果; 青果; 鲜青果
 - **Top symptom pairs (top_symptom_pairs):**
   - `頭痛` (headache) — lift 11.7, n 3
-  - `咽痛` (throat pain)* — lift 7.8, n 4
+  - `咽痛` (sore throat)* — lift 7.8, n 4
 - **Top formulas (top_formulas_zh):** 活水芦根，生冬瓜子，生苡仁杵，川贝母杵，南花粉，花麦冬，姜炒枯芩，旋复花绢包，连皮荸荠，连皮北梨，鲜青果，连核杵，生蛤壳，海浮石; 整肃肺胃方，凉肾舒肝法; 当归龙荟丸; 西洋参 麦冬 甘草 青果 六味丸
 - **Top patterns (top_patterns_zh):** 培土生金，养肺化痰; 阴虚肝阳偏盛; 痰湿为窠巢，阴亏阳扰; 热伏厥阴，误治而肺亦壅塞
 
@@ -858,7 +862,7 @@ revised after expert review.
 - **support_n:** 9
 - **Aliases (alias_names_zh):** 桑椹子
 - **Top symptom pairs (top_symptom_pairs):**
-  - `頭眩` (head dizziness)* — lift 26.0, n 3
+  - `頭眩` (dizziness or vertigo)* — lift 26.0, n 3
 - **Top formulas (top_formulas_zh):** 真元饮; 栝蒌桂枝汤; 旋复花汤; 宜通补阳明，舒筋养血
 - **Top patterns (top_patterns_zh):** 下焦痿; 肾阴亏虚，心肾不交; 肝气失疏; 湿痰素盛
 
@@ -927,7 +931,7 @@ revised after expert review.
 - **Top formulas (top_formulas_zh):** 若内伤累及于肺而致咳者; 甘缓益虚
 - **Top patterns (top_patterns_zh):** 证型; 阴液亏耗，虚火上炎
 
-### C09. Astragalus root (黄芪, huangqi)
+### C09. astragalus root (黄芪, huangqi)
 
 - **Tier:** C — scarce (記錄稀缺)
 - **support_n:** 3
@@ -1002,7 +1006,7 @@ revised after expert review.
 - **Top patterns (top_patterns_zh):** 积痰郁滞于肺
 - **Caution (caution_zh):** 嬰兒禁用;糖尿病控制攝入
 
-### C17. Torreya seed (榧子, feizi)
+### C17. torreya seed (榧子, feizi)
 
 - **Tier:** C — scarce (記錄稀缺)
 - **support_n:** 1
@@ -1114,7 +1118,7 @@ revised after expert review.
 - **Top formulas (top_formulas_zh):** none recorded in the registry
 - **Top patterns (top_patterns_zh):** none recorded in the registry
 
-### D12. Eucommia leaf (杜仲叶, duzhongye)
+### D12. eucommia leaf (杜仲叶, duzhongye)
 
 - **Tier:** D — no record in corpus (全庫無記錄)
 - **support_n:** 0
@@ -1124,7 +1128,7 @@ revised after expert review.
 - **Top patterns (top_patterns_zh):** none recorded in the registry
 - **Note (note_zh):** 目錄品為葉;庫內「杜仲」為樹皮入藥約 128 案,屬藥材,未計入
 
-### D13. sand ginger (山柰, shannai) ⚠
+### D13. sand ginger rhizome (山柰, shannai) ⚠
 
 - ⚠ **Confidence: review** — English common name flagged for expert review (`confidence: "review"`).
 - **Tier:** D — no record in corpus (全庫無記錄)

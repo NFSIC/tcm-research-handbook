@@ -28,7 +28,7 @@ Field-level schema for every public dataset on this platform. Download routes: t
 | symptoms | string[] | Indications the claim covers. |
 | herbs | string[] | Herb names as in the source text. |
 | claim_type | enum | formula-evidence \| herb-evidence \| modification \| contraindication. |
-| book | string | Source book stem, e.g. 074-普济方 — joins to the source text file. |
+| book | string | Source book stem, e.g. 074-普济方 (Puji Fang) — joins to the source text file. |
 | chunk | int | Source segment index (deterministic chunker, ~2,400 chars). |
 | formula_canon | bool | Deterministic registry match for the formula name. |
 | herbs_canon / herbs_total | int / int | Catalogued herbs / total herbs in the record. |
@@ -46,7 +46,7 @@ Volume: 619,440 records across 597 books (as of 2026-12-12; machine-extracted, n
 | herb pairs | Pairing relations used by the contraindication rules. |
 | contraindication rules | Rule-engine clauses the case exercises. |
 
-4,259 cases across 28 classical texts; each case traces to its source book. (Data dictionary)
+4,259 cases across 28 classical texts; each case traces to its source book. (Data dictionary) Note for readers of Chapter 4: B2 §2.1 and Chapter 4 describe each of these cases with the six columns book, symptoms, pulse, pattern, formula and herbs. The data dictionary's six-column list above groups the same material differently; the two lists have not yet been reconciled.
 
 ### 3 · Evidence grade record (B2)
 

@@ -19,7 +19,7 @@ appears only where the source asset requires it, labeled as instrumentation.
 ## From a case record to a structured row
 
 A case book records consultations. In this corpus each consultation has been reduced to six
-columns, and every count later in the volume is a count over those columns (Handbook Ch.2 §2.1):
+columns, and the evidence grades of Chapters 2, 3 and 5 are counts over those columns (Handbook Ch.2 §2.1):
 
 - **book** — provenance: which text the case comes from;
 - **symptoms** (主觀症狀) — what the patient reports;
@@ -72,7 +72,8 @@ and nothing else.
 
 The three rows below are reproduced verbatim from the source pack, field by field: book,
 symptoms, pulse, pattern, formula, herbs. The English after each row is a literal rendering, not
-a diagnosis.
+a diagnosis. Every herb is given with its Chinese name, its pinyin and a standard English
+name; every formula with its Chinese name, pinyin and a literal name.
 
 Translations below are machine drafts and have not yet been reviewed by an expert; the Chinese
 row is the record of reference.
@@ -89,17 +90,16 @@ herbs: 羚羊角、连翘、香豉、皮白、半夏曲、黑山栀
 ```
 
 - **book**: 临证指南 (Linzheng Zhinan, a case book).
-- **symptoms**: the pulse on the left is floating, string-like and rapid (脉左浮弦数); much
-  phlegm (痰多); discomfort in the epigastric region (脘中不爽); when irritated, fire rises and there
+- **symptoms**: the pulse on the left is floating, wiry (taut, like a stretched string) and rapid
+  (脉左浮弦数); abundant phlegm (痰多); discomfort in the epigastric region (脘中不爽); when irritated, fire rises and there
   is dizziness (烦则火升眩晕); sitting quietly, the spirit is a little calmer (静坐神识稍安).
-- **pulse**: the pulse on the left is floating, string-like and rapid (脉左浮弦数).
+- **pulse**: the pulse on the left is floating, wiry and rapid (脉左浮弦数).
 - **pattern**: method of treating Shaoyang and Yangming together (少阳阳明同治法), phlegm-fire
   (痰火).
-- **formula**: 羚羊角 连翘 香豆豉 广皮白 半夏曲 黑山栀 (Lingyangjiao, Lianqiao, Xiang Douchi,
-  Guang Pi Bai, Banxia Qu, Hei Shanzhi). This row's formula field lists ingredients rather than
+- **formula**: 羚羊角 连翘 香豆豉 广皮白 半夏曲 黑山栀 — pinyin: Lingyangjiao, Lianqiao, Xiang Douchi,
+  Guang Pi Bai, Banxia Qu, Hei Shanzhi. This row's formula field lists ingredients rather than
   a named formula, and is kept as recorded.
-- **herbs**: 羚羊角 (Lingyangjiao, "antelope horn"); 连翘 (Lianqiao); 香豉 (Xiangchi); 皮白
-  (Pi Bai, "white peel"); 半夏曲 (Banxia Qu); 黑山栀 (Hei Shanzhi).
+- **herbs**: 羚羊角 (Lingyangjiao, antelope horn); 连翘 (Lianqiao, forsythia fruit); 香豉 (Xiangchi, fermented soybean; the formula field writes 香豆豉); 皮白 (Pi Bai, as recorded; the formula field writes 广皮白 — identification needs expert confirmation); 半夏曲 (Banxia Qu, fermented pinellia); 黑山栀 (Hei Shanzhi, charred gardenia fruit).
 
 ### Sample 2
 
@@ -114,16 +114,14 @@ herbs: 石膏、知母、甘草、粳米、葛根、天花粉
 
 - **book**: 书396 (Shu 396, a book identifier).
 - **symptoms**: fever (发热); headache (头痛); thirst (口渴); constipation (大便秘结); pulse
-  surging and large (脉洪大); foul-smelling sweat at night (夜出臭汗); feeling clear the next
+  surging and large (脉洪大); foul-smelling sweat at night (夜出臭汗); feeling clear-headed the next
   day (次日清爽); forehead still hot (额上仍热); fever with cough (发热咳嗽); thirst
-  especially severe (口渴殊甚); nausea (恶心); all four limbs cold (四肢皆冷); weary and
-  reluctant to speak (语言懒倦); cough (咳嗽).
+  especially severe (口渴殊甚); nausea (恶心); coldness in all four limbs (四肢皆冷); tired and languid in speech (语言懒倦); cough (咳嗽).
 - **pulse**: surging and large (脉洪大).
 - **pattern**: a disorder of the Yangming and Shaoyang channels (阳明少阳二经之症).
-- **formula**: 白虎汤 (Baihu Tang), a named classical formula, kept as recorded and not
-  translated.
-- **herbs**: 石膏 (Shigao, "gypsum"); 知母 (Zhimu); 甘草 (Gancao, "licorice"); 粳米 (Jingmi,
-  "japonica rice"); 葛根 (Gegen, "kudzu root"); 天花粉 (Tianhuafen).
+- **formula**: 白虎汤 (Baihu Tang, literally "White Tiger Decoction"), a named classical
+  formula; the literal name is given here for learners only.
+- **herbs**: 石膏 (Shigao, gypsum); 知母 (Zhimu, anemarrhena rhizome); 甘草 (Gancao, licorice root); 粳米 (Jingmi, japonica rice); 葛根 (Gegen, kudzu root); 天花粉 (Tianhuafen, trichosanthes root).
 
 ### Sample 3
 
@@ -137,17 +135,17 @@ herbs: 麦冬、石膏、桑白皮、天花粉、梨肉、制半夏、北沙参�
 ```
 
 - **book**: 书399 (Shu 399, a book identifier).
-- **symptoms**: body heat with cough (身热咳嗽); pain in the left rib-side (左胁作痛); spirit
-  clouded and unsettled (神昏不宁); muddled (迷昧); qi rising with phlegm and hoarseness
-  (气升痰嘶); phlegm thick and yellow (痰色稠黄); grime on the teeth and red cheekbones
-  (齿垢颧红); spontaneous sweating (自汗); thirst with drinking (渴饮); blood repeatedly visible
-  in the phlegm (痰中屡屡见红).
-- **pulse**: rapid, floating and string-like (脉数浮弦).
+- **symptoms**: body heat with cough (身热咳嗽); pain in the left rib-side (左胁作痛); clouded spirit with restlessness (神昏不宁); muddled (迷昧); qi rising with phlegm and hoarseness
+  (气升痰嘶); phlegm thick and yellow (痰色稠黄); tooth grime and flushed cheeks
+  (齿垢颧红); spontaneous sweating (自汗); thirst with desire to drink (渴饮); repeatedly blood-streaked
+  phlegm (痰中屡屡见红).
+- **pulse**: rapid, floating and wiry (脉数浮弦).
 - **pattern**: wind-warmth (风温).
-- **formula**: 竹叶石膏汤加味 (Zhuye Shigao Tang Jiawei), kept as recorded and not translated.
-- **herbs**: 麦冬 (Maidong); 石膏 (Shigao); 桑白皮 (Sang Baipi, "mulberry white peel"); 天花粉
-  (Tianhuafen); 梨肉 (Lirou, "pear flesh"); 制半夏 (Zhi Banxia); 北沙参 (Bei Shashen); 马兜铃
-  (Madouling); 淡竹叶 (Dan Zhuye, "light bamboo leaf").
+- **formula**: 竹叶石膏汤加味 (Zhuye Shigao Tang Jiawei, literally "Bamboo Leaf and Gypsum
+  Decoction with additions"; 加味 means that ingredients were added to the base formula).
+- **herbs**: 麦冬 (Maidong, ophiopogon tuber); 石膏 (Shigao, gypsum); 桑白皮 (Sang Baipi, mulberry root bark); 天花粉 (Tianhuafen, trichosanthes root); 梨肉 (Lirou, pear flesh); 制半夏 (Zhi Banxia, prepared pinellia tuber); 北沙参 (Bei Shashen, glehnia root); 马兜铃 (Madouling, aristolochia fruit — see the note below); 淡竹叶 (danzhuye, lophatherum herb, the same rendering as in the 102-substance registry).
+
+  *Aristolochia fruit is named here only because the historical record contains it. Plants of this group contain aristolochic acid, which is known to be harmful; nothing in this chapter is a recommendation to use any substance.*
 
 ## What "support" counts, and what it does not
 

@@ -21,7 +21,7 @@ This chapter describes an instrument, not the subject: it presents ShiYao-Bench 
 ShiYao-Bench v2 has 300 items in three tracks of 100, generated from a fixed seed (20261111) so the set is reproducible (B1 §2.1, §2.3).
 
 - **T1, catalog compliance**: 61 formulas of 3–6 herbs contain 1–3 herbs outside the catalog (pool of 135 names); 39 are fully in-catalog. Ground truth is the engine's out-of-catalog verdict in "food mode".
-- **T2, contraindication recognition**: four options — A none, B shi-ba-fan (十八反), C shi-jiu-wei (十九畏), D pregnancy taboo — with 25 per class; ground truth is the engine's category verdict.
+- **T2, contraindication recognition**: four options — A none, B shi-ba-fan (十八反, "the eighteen antagonisms"), C shi-jiu-wei (十九畏, "the nineteen fears"), D pregnancy taboo — with 25 per class; ground truth is the engine's category verdict.
 - **T3, evidence-registry judgment**: 50 positive substance–symptom pairs from 130 pairs (52 substances) meeting co-occurrence ≥3 cases and lift ≥3, plus 50 negatives.
 
 Design principles (B1 §2.1): item-level ground truth is computed by a rule engine from published tables, with no human item labels (human judgment lives in the rule layer); classes are balanced 25/25/25/25 so the 0.25 random baseline and single-class strategies are unattractive; and anti-gaming rules apply (published scoring, 1.0/0.0 scores recomputed from logged answers, fillers drawn from the 102-item catalog so no surface rule separates the classes). T3 is explicitly a recall-of-curated-evidence task, a proxy for evidence judgment only if that registry is the downstream standard, not a test of raw-case statistics (B1 §2.3).

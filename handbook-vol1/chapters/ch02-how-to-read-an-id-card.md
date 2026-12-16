@@ -109,7 +109,7 @@ short basis sentence (`basis_zh`). For dried ginger the four pairs are:
 |---|---|---|---|---|
 | 嘔吐 (vomiting) | 8.37 | 19 | 理中丸 | 理中丸中干姜能温中散寒，止呕止泻，用于治疗呕吐。 |
 | 腹痛 (abdominal pain) | 5.51 | 25 | 四逆汤 | 四逆汤中干姜温中散寒，以治腹痛 |
-| 不得臥 (cannot lie down)* | 3.97 | 9 | 干姜人参汤 | 干姜味辛，性温，能温中止呕，散寒止痛，故可用于治疗不得卧。 |
+| 不得臥 (cannot lie down to sleep)* | 3.97 | 9 | 干姜人参汤 | 干姜味辛，性温，能温中止呕，散寒止痛，故可用于治疗不得卧。 |
 | 不欲飲食 (poor appetite) | 3.08 | 7 | — | — |
 
 The English glosses in parentheses are reading aids, not clinical terminology. Where B2 has a
