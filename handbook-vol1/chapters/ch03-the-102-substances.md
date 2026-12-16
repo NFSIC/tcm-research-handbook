@@ -35,10 +35,12 @@ Three limits of the card data, stated once here:
 - **At most four symptom pairs per substance.** The ID-card registry stores the top four pairs at
   most, so a card cannot show how many pairs a substance has in total. Where preprint B2 lists
   more (for example five for kudzu root, 葛根, in its Table 2), the card shows only four.
-- **Formula names, patterns, aliases, notes and cautions are given in Chinese only.** They are
-  reproduced as the registry stores them and have not been translated; the caution strings
-  (`caution_zh`) in particular are safety-relevant and should be read with Chinese help or with
-  the registry app. Symptom terms are glossed in the table below.
+- **Formula names, patterns, aliases, cautions, notes and the short "basis" sentences are
+  machine-drafted renderings.** Each is shown as stored (Chinese) followed by a pinyin and an
+  English draft from a free-tier model; none has been reviewed by an expert. Caution strings
+  are translated literally and marked ⚠. "Basis" sentences are quoted registry statements
+  about historical use, reproduced as data; they are not advice. Where the registry stored an
+  ingredient list or a fragment instead of a formula name, the string is reproduced as recorded.
 - **Two Chinese scripts appear.** Headwords and most fields are in simplified characters; the
   registry's own descriptors and the symptom terms are in traditional characters. Both are kept
   as stored.
@@ -77,66 +79,66 @@ revised after expert review.
 
 - **Tier:** A — evidenced fingerprint (實證指紋)
 - **support_n:** 190
-- **Aliases (alias_names_zh):** 以干姜易生姜; 煨生姜; 生姜; 老生姜; 连皮生姜; 鲜生姜
+- **Aliases (alias_names_zh):** 以干姜易生姜 (yi gan jiang yi sheng jiang); 煨生姜 (wei sheng jiang); 生姜 (sheng jiang); 老生姜 (lao sheng jiang); 连皮生姜 (lian pi sheng jiang); 鲜生姜 (xian sheng jiang)
 - **Top symptom pairs (top_symptom_pairs):**
-  - `腹痛` (abdominal pain) — lift 3.9, n 19; formula `桂枝汤`; basis: "桂枝汤中生姜可温中止呕，适用于腹痛症状。"
+  - `腹痛` (abdominal pain) — lift 3.9, n 19; formula `桂枝汤` (gui zhi tang, "Cinnamon Twig Decoction"); basis: "桂枝汤中生姜可温中止呕，适用于腹痛症状。" — English (draft translation of the registry sentence, not advice): "In Gui Zhi Tang, Sheng Jiang can warm the middle and stop vomiting, and is suitable for symptoms of abdominal pain."
   - `嘔吐` (vomiting) — lift 3.69, n 9
-  - `頭痛` (headache) — lift 3.08, n 15; formula `桂枝汤`; basis: "桂枝汤方中生姜温中止呕，散寒解表，头痛为外感风寒所致，生姜可解头痛"
-- **Top formulas (top_formulas_zh):** 小建中汤; 小柴胡汤; 桂枝汤; 温胆汤
-- **Top patterns (top_patterns_zh):** 证型未提及; 证型; 痰饮内阻; 积痰郁滞于肺
+  - `頭痛` (headache) — lift 3.08, n 15; formula `桂枝汤` (gui zhi tang, "Cinnamon Twig Decoction"); basis: "桂枝汤方中生姜温中止呕，散寒解表，头痛为外感风寒所致，生姜可解头痛" — English (draft translation of the registry sentence, not advice): "In the formula Gui Zhi Tang, Sheng Jiang warms the middle and stops vomiting, disperses cold and releases the exterior; headache is caused by externally contracted wind-cold; Sheng Jiang can relieve headache"
+- **Top formulas (top_formulas_zh):** 小建中汤 (xiao jian zhong tang, "Minor Construct the Middle Decoction"); 小柴胡汤 (xiao chai hu tang, "Minor Bupleurum Decoction"); 桂枝汤 (gui zhi tang, "Cinnamon Twig Decoction"); 温胆汤 (wen dan tang, "Gallbladder-Warming Decoction")
+- **Top patterns (top_patterns_zh):** 证型未提及 (zheng xing wei ti ji, "pattern type not mentioned"); 证型 (zheng xing, "pattern type"); 痰饮内阻 (tan yin nei zu, "internal obstruction of phlegm-rheum"); 积痰郁滞于肺 (ji tan yu zhi yu fei, "accumulated phlegm stagnating in the lung")
 
 ### A02. donkey-hide gelatin (阿胶, ejiao)
 
 - **Tier:** A — evidenced fingerprint (實證指紋)
 - **support_n:** 178
-- **Aliases (alias_names_zh):** 上清阿胶; 清阿胶; 炒阿胶; 生阿胶; 盐水炒阿胶; 真二泉阿胶; 真阿胶; 蛤粉拌炒真阿胶; 蛤粉炒阿胶; 阿胶
+- **Aliases (alias_names_zh):** 上清阿胶 (shang qing e jiao); 清阿胶 (qing e jiao); 炒阿胶 (chao e jiao); 生阿胶 (sheng e jiao); 盐水炒阿胶 (yan shui chao e jiao); 真二泉阿胶 (zhen er quan e jiao); 真阿胶 (zhen e jiao); 蛤粉拌炒真阿胶 (ge fen ban chao zhen e jiao); 蛤粉炒阿胶 (ge fen chao e jiao); 阿胶 (e jiao)
 - **Top symptom pairs (top_symptom_pairs):**
-  - `頭痛` (headache) — lift 3.94, n 18; formula `无`; basis: "阿胶在伤寒论中主要用于治疗血虚，如血虚发热、血虚腹痛等，与头痛症状无直接对应关系。"
+  - `頭痛` (headache) — lift 3.94, n 18; formula `无`; basis: "阿胶在伤寒论中主要用于治疗血虚，如血虚发热、血虚腹痛等，与头痛症状无直接对应关系。" — English (draft translation of the registry sentence, not advice): "In the Shang Han Lun, E Jiao is mainly used to treat blood deficiency, such as blood-deficiency fever and blood-deficiency abdominal pain; it has no direct correspondence with symptoms of headache."
   - `嘔吐` (vomiting) — lift 3.07, n 7
-  - `不得臥` (cannot lie down to sleep)* — lift 3.07, n 7; formula `无`; basis: "无"
-- **Top formulas (top_formulas_zh):** 紫雪丹; 小半夏汤; 桂苓五味甘草汤; 黄连阿胶汤
-- **Top patterns (top_patterns_zh):** 证型; 肝风; 肝郁脾虚; 阴液亏耗，血不养筋，血虚生热，筋热则酸，络热则痛
+  - `不得臥` (cannot lie down to sleep)* — lift 3.07, n 7; formula `无`; basis: "无" — English (draft translation of the registry sentence, not advice): "None"
+- **Top formulas (top_formulas_zh):** 紫雪丹 (zi xue dan, "Purple Snow Elixir"); 小半夏汤 (xiao ban xia tang, "Minor Pinellia Decoction"); 桂苓五味甘草汤 (gui ling wu wei gan cao tang, "Cinnamon Twig, Poria, Five Flavors and Licorice Decoction"); 黄连阿胶汤 (huang lian e jiao tang, "Coptis and Donkey-Hide Gelatin Decoction")
+- **Top patterns (top_patterns_zh):** 证型 (zheng xing, "pattern type"); 肝风 (gan feng, "liver wind"); 肝郁脾虚 (gan yu pi xu, "liver stagnation and spleen deficiency"); 阴液亏耗，血不养筋，血虚生热，筋热则酸，络热则痛 (yin ye kui hao xue bu yang jin xue xu sheng re jin re ze suan luo re ze tong, "yin fluids depleted, blood failing to nourish the sinews, blood deficiency generating heat, sinew heat causing soreness, collateral heat causing pain")
 
 ### A03. dried ginger (干姜, ganjiang)
 
 - **Tier:** A — evidenced fingerprint (實證指紋)
 - **support_n:** 177
-- **Aliases (alias_names_zh):** 干姜; 泡淡生干姜; 淡干姜; 炒干姜; 炒淡干姜; 炒黄干姜; 炮干姜; 生干姜; 生淡干姜; 蜜炙干姜
+- **Aliases (alias_names_zh):** 干姜 (gan jiang); 泡淡生干姜 (pao dan sheng gan jiang); 淡干姜 (dan gan jiang); 炒干姜 (chao gan jiang); 炒淡干姜 (chao dan gan jiang); 炒黄干姜 (chao huang gan jiang); 炮干姜 (pao gan jiang); 生干姜 (sheng gan jiang); 生淡干姜 (sheng dan gan jiang); 蜜炙干姜 (mi zhi gan jiang)
 - **Top symptom pairs (top_symptom_pairs):**
-  - `嘔吐` (vomiting) — lift 8.37, n 19; formula `理中丸`; basis: "理中丸中干姜能温中散寒，止呕止泻，用于治疗呕吐。"
-  - `腹痛` (abdominal pain) — lift 5.51, n 25; formula `四逆汤`; basis: "四逆汤中干姜温中散寒，以治腹痛"
-  - `不得臥` (cannot lie down to sleep)* — lift 3.97, n 9; formula `干姜人参汤`; basis: "干姜味辛，性温，能温中止呕，散寒止痛，故可用于治疗不得卧。"
+  - `嘔吐` (vomiting) — lift 8.37, n 19; formula `理中丸` (li zhong wan, "Center-Regulating Pill"); basis: "理中丸中干姜能温中散寒，止呕止泻，用于治疗呕吐。" — English (draft translation of the registry sentence, not advice): "In Li Zhong Wan, Gan Jiang can warm the middle and disperse cold, stop vomiting and stop diarrhea, and is used to treat vomiting."
+  - `腹痛` (abdominal pain) — lift 5.51, n 25; formula `四逆汤` (si ni tang, "Four Reversal Decoction"); basis: "四逆汤中干姜温中散寒，以治腹痛" — English (draft translation of the registry sentence, not advice): "In Si Ni Tang, Gan Jiang warms the middle and disperses cold, to treat abdominal pain"
+  - `不得臥` (cannot lie down to sleep)* — lift 3.97, n 9; formula `干姜人参汤` (gan jiang ren shen tang, "Dried Ginger and Ginseng Decoction"); basis: "干姜味辛，性温，能温中止呕，散寒止痛，故可用于治疗不得卧。" — English (draft translation of the registry sentence, not advice): "Gan Jiang is pungent in flavor and warm in nature, can warm the middle and stop vomiting, disperse cold and stop pain; therefore it can be used to treat inability to lie down."
   - `不欲飲食` (poor appetite) — lift 3.08, n 7
-- **Top formulas (top_formulas_zh):** 生姜泻心汤; 温胆汤; 都气丸; 香砂枳术丸
-- **Top patterns (top_patterns_zh):** 证型; 痰饮内阻; 阳气欲尽，浊阴冲逆; 肝胃同治
-- **Note (note_zh):** 2002 目錄「生薑（或乾薑）」之乾薑分列;炮薑/薑炭未併入
+- **Top formulas (top_formulas_zh):** 生姜泻心汤 (sheng jiang xie xin tang, "Fresh Ginger Heart-Draining Decoction"); 温胆汤 (wen dan tang, "Gallbladder-Warming Decoction"); 都气丸 (du qi wan, "Qi-Holding Pill"); 香砂枳术丸 (xiang sha zhi zhu wan, "Costusroot, Amomum, Immature Orange and Atractylodes Pill")
+- **Top patterns (top_patterns_zh):** 证型 (zheng xing, "pattern type"); 痰饮内阻 (tan yin nei zu, "internal obstruction of phlegm-rheum"); 阳气欲尽，浊阴冲逆 (yang qi yu jin zhuo yin chong ni, "yang qi about to be exhausted, turbid yin rushing upward"); 肝胃同治 (gan wei tong zhi, "liver and stomach treated together")
+- **Note (note_zh):** 2002 目錄「生薑（或乾薑）」之乾薑分列;炮薑/薑炭未併入 — English (draft translation, awaiting expert review): "In the 2002 base list, 'Sheng Jiang (or Gan Jiang)' lists Gan Jiang separately; Pao Jiang / Jiang Tan were not merged in"
 
 ### A04. peach kernel (桃仁, taoren)
 
 - **Tier:** A — evidenced fingerprint (實證指紋)
 - **support_n:** 168
-- **Aliases (alias_names_zh):** 单桃仁; 杏桃仁; 桃仁; 炒桃仁; 熟桃仁; 生桃仁; 研桃仁; 胡桃仁
+- **Aliases (alias_names_zh):** 单桃仁 (dan tao ren); 杏桃仁 (xing tao ren); 桃仁 (tao ren); 炒桃仁 (chao tao ren); 熟桃仁 (shu tao ren); 生桃仁 (sheng tao ren); 研桃仁 (yan tao ren); 胡桃仁 (hu tao ren)
 - **Top symptom pairs (top_symptom_pairs):**
-  - `腹痛` (abdominal pain) — lift 3.71, n 16; formula `桃核承气汤`; basis: "桃仁苦甘平，破血行瘀，腹痛因瘀血所致，桃仁可活血化瘀"
-  - `不欲飲食` (poor appetite) — lift 3.25, n 7; formula `桃核承气汤`; basis: "桃仁苦甘平，破血行瘀，不欲饮食因瘀血所致，桃仁可活血化瘀"
+  - `腹痛` (abdominal pain) — lift 3.71, n 16; formula `桃核承气汤` (tao he cheng qi tang, "Peach Kernel Purgative Decoction"); basis: "桃仁苦甘平，破血行瘀，腹痛因瘀血所致，桃仁可活血化瘀" — English (draft translation of the registry sentence, not advice): "Tao Ren is bitter, sweet and neutral, breaks blood and moves stasis; abdominal pain is due to blood stasis; Tao Ren can invigorate blood and transform stasis"
+  - `不欲飲食` (poor appetite) — lift 3.25, n 7; formula `桃核承气汤` (tao he cheng qi tang, "Peach Kernel Purgative Decoction"); basis: "桃仁苦甘平，破血行瘀，不欲饮食因瘀血所致，桃仁可活血化瘀" — English (draft translation of the registry sentence, not advice): "Tao Ren is bitter, sweet and neutral, breaks blood and moves stasis; lack of desire to eat is due to blood stasis; Tao Ren can invigorate blood and transform stasis"
   - `嘔吐` (vomiting) — lift 3.25, n 7
-- **Top formulas (top_formulas_zh):** 千金苇茎汤; 栀子豉汤; 真武汤; 二陈汤加芩、连、白术、桃仁、郁李仁、泽泻
-- **Top patterns (top_patterns_zh):** 证型未提及; 肺痈; 证型; 瘀血
-- **Caution (caution_zh):** 孕婦禁用(活血逐瘀)
+- **Top formulas (top_formulas_zh):** 千金苇茎汤 (qian jin wei jing tang, "Reed Rhizome Decoction from the Thousand Golden [Prescriptions]"); 栀子豉汤 (zhi zi chi tang, "Gardenia and Fermented Soybean Decoction"); 真武汤 (zhen wu tang, "True Warrior Decoction"); 二陈汤加芩、连、白术、桃仁、郁李仁、泽泻 (er chen tang jia qin, lian, bai zhu, tao ren, yu li ren, ze xie, "Two Aged [Herbs] Decoction with scutellaria, coptis, atractylodes, peach kernel, Chinese dwarf cherry seed and alisma")
+- **Top patterns (top_patterns_zh):** 证型未提及 (zheng xing wei ti ji, "pattern type not mentioned"); 肺痈 (fei yong, "lung abscess"); 证型 (zheng xing, "pattern type"); 瘀血 (yu xue, "blood stasis")
+- **Caution (caution_zh):** 孕婦禁用(活血逐瘀) — ⚠ English (draft translation, awaiting expert review): "prohibited in pregnancy (invigorates blood and expels stasis)"
 
 ### A05. cinnamon bark (肉桂, rougui)
 
 - **Tier:** A — evidenced fingerprint (實證指紋)
 - **support_n:** 131
-- **Aliases (alias_names_zh):** 上官桂; 上桂心; 上肉桂; 去皮浓肉桂; 官桂; 桂心; 肉桂; 肉桂心
+- **Aliases (alias_names_zh):** 上官桂 (shang guan gui); 上桂心 (shang gui xin); 上肉桂 (shang rou gui); 去皮浓肉桂 (qu pi nong rou gui); 官桂 (guan gui); 桂心 (gui xin); 肉桂 (rou gui); 肉桂心 (rou gui xin)
 - **Top symptom pairs (top_symptom_pairs):**
   - `腹痛` (abdominal pain) — lift 6.85, n 23
   - `不欲飲食` (poor appetite) — lift 3.57, n 6
   - `不得臥` (cannot lie down to sleep)* — lift 3.57, n 6
   - `嘔吐` (vomiting) — lift 3.57, n 6
-- **Top formulas (top_formulas_zh):** 真武汤; 生鹿角; 川芎 当归 肉桂 生艾 小茴 茯苓 生香附 南山楂 益母膏丸; 八味丸
-- **Top patterns (top_patterns_zh):** 证型; 气虚; 虚寒; 证型未提及
-- **Caution (caution_zh):** 孕婦慎用
+- **Top formulas (top_formulas_zh):** 真武汤 (zhen wu tang, "True Warrior Decoction"); 生鹿角; 川芎 当归 肉桂 生艾 小茴 茯苓 生香附 南山楂 益母膏丸; 八味丸 (ba wei wan, "Eight-Ingredient Pill")
+- **Top patterns (top_patterns_zh):** 证型 (zheng xing, "pattern type"); 气虚 (qi xu, "qi deficiency"); 虚寒 (xu han, "deficiency cold"); 证型未提及 (zheng xing wei ti ji, "pattern type not mentioned")
+- **Caution (caution_zh):** 孕婦慎用 — ⚠ English (draft translation, awaiting expert review): "use with caution in pregnancy"
 
 ### A06. Chinese flowering quince fruit (木瓜, mugua) ⚠
 
@@ -144,77 +146,77 @@ revised after expert review.
 
 - **Tier:** A — evidenced fingerprint (實證指紋)
 - **support_n:** 109
-- **Aliases (alias_names_zh):** 宣州木瓜; 宣木瓜; 木瓜; 炒宣木瓜; 炒木瓜; 陈木瓜
+- **Aliases (alias_names_zh):** 宣州木瓜 (xuan zhou mu gua); 宣木瓜 (xuan mu gua); 木瓜 (mu gua); 炒宣木瓜 (chao xuan mu gua); 炒木瓜 (chao mu gua); 陈木瓜 (chen mu gua)
 - **Top symptom pairs (top_symptom_pairs):**
   - `腹痛` (abdominal pain) — lift 6.44, n 18
   - `心悸` (palpitations)* — lift 4.29, n 12
   - `不得臥` (cannot lie down to sleep)* — lift 4.29, n 6
   - `不欲飲食` (poor appetite) — lift 3.58, n 5
-- **Top formulas (top_formulas_zh):** 方名或空; 桂苓五味甘草汤; 蚕矢汤; 人参 茯苓 木瓜 炒乌梅 赤石脂 余粮石
-- **Top patterns (top_patterns_zh):** 证型; 少阴阳虚; 肝风胃虚; 暑湿
+- **Top formulas (top_formulas_zh):** 方名或空; 桂苓五味甘草汤 (gui ling wu wei gan cao tang, "Cinnamon Twig, Poria, Five Flavors and Licorice Decoction"); 蚕矢汤 (can shi tang, "Silkworm Dung Decoction"); 人参 茯苓 木瓜 炒乌梅 赤石脂 余粮石
+- **Top patterns (top_patterns_zh):** 证型 (zheng xing, "pattern type"); 少阴阳虚 (shao yin yang xu, "shaoyin yang deficiency"); 肝风胃虚 (gan feng wei xu, "liver wind and stomach deficiency"); 暑湿 (shu shi, "summer dampness")
 
 ### A07. germinated barley (麦芽, maiya)
 
 - **Tier:** A — evidenced fingerprint (實證指紋)
 - **support_n:** 103
-- **Aliases (alias_names_zh):** 大麦芽; 淮麦芽; 炒熟麦芽; 炒谷麦芽; 炒麦芽; 焦谷麦芽; 焦麦芽; 谷麦芽; 麦芽
+- **Aliases (alias_names_zh):** 大麦芽 (da mai ya); 淮麦芽 (huai mai ya); 炒熟麦芽 (chao shu mai ya); 炒谷麦芽 (chao gu mai ya); 炒麦芽 (chao mai ya); 焦谷麦芽 (jiao gu mai ya); 焦麦芽 (jiao mai ya); 谷麦芽 (gu mai ya); 麦芽 (mai ya)
 - **Top symptom pairs (top_symptom_pairs):**
   - `不欲飲食` (poor appetite) — lift 6.06, n 8
   - `腹痛` (abdominal pain) — lift 4.54, n 12
   - `嘔吐` (vomiting) — lift 3.79, n 5
-- **Top formulas (top_formulas_zh):** 六君子汤; 桂七味丸; 二陈汤; 六味去萸加 豆皮
-- **Top patterns (top_patterns_zh):** 证型; 心肾不交; 肝胃同治; 督脉空虚
+- **Top formulas (top_formulas_zh):** 六君子汤 (liu jun zi tang, "Six Gentlemen Decoction"); 桂七味丸 (gui qi wei wan, "Cinnamon Seven-Ingredient Pill; as recorded"); 二陈汤 (er chen tang, "Two Aged [Herbs] Decoction"); 六味去萸加 豆皮 (liu wei qu yu jia dou pi, "Six-Ingredient [Pill] without cornus, with bean bark; as recorded")
+- **Top patterns (top_patterns_zh):** 证型 (zheng xing, "pattern type"); 心肾不交 (xin shen bu jiao, "heart-kidney non-interaction"); 肝胃同治 (gan wei tong zhi, "liver and stomach treated together"); 督脉空虚 (du mai kong xu, "governing vessel emptiness")
 
 ### A08. fragrant Solomon's seal rhizome (玉竹, yuzhu)
 
 - **Tier:** A — evidenced fingerprint (實證指紋)
 - **support_n:** 88
-- **Aliases (alias_names_zh):** 囫囵大葳蕤; 壮玉竹; 整玉竹; 桂枝汤加玉竹; 炒玉竹; 炒香玉竹; 玉竹; 生玉竹; 肥玉竹; 葳蕤
+- **Aliases (alias_names_zh):** 囫囵大葳蕤 (hu lun da wei rui); 壮玉竹 (zhuang yu zhu); 整玉竹 (zheng yu zhu); 桂枝汤加玉竹 (gui zhi tang jia yu zhu); 炒玉竹 (chao yu zhu); 炒香玉竹 (chao xiang yu zhu); 玉竹 (yu zhu); 生玉竹 (sheng yu zhu); 肥玉竹 (fei yu zhu); 葳蕤 (wei rui)
 - **Top symptom pairs (top_symptom_pairs):**
   - `心悸` (palpitations)* — lift 5.76, n 13
   - `不欲飲食` (poor appetite) — lift 4.43, n 5
   - `心中煩` (inner vexation)* — lift 3.55, n 4
   - `咽乾` (dry throat)* — lift 3.55, n 4
-- **Top formulas (top_formulas_zh):** 真武丸; 真武汤; 方名或空; 温胆汤
-- **Top patterns (top_patterns_zh):** 证型; 阴亏; 阴液亏耗，虚火上炎; 寒邪
+- **Top formulas (top_formulas_zh):** 真武丸 (zhen wu wan, "True Warrior Pill"); 真武汤 (zhen wu tang, "True Warrior Decoction"); 方名或空; 温胆汤 (wen dan tang, "Gallbladder-Warming Decoction")
+- **Top patterns (top_patterns_zh):** 证型 (zheng xing, "pattern type"); 阴亏 (yin kui, "yin depletion"); 阴液亏耗，虚火上炎 (yin ye kui hao xu huo shang yan, "yin fluids depleted, deficient fire flaming upward"); 寒邪 (han xie, "cold pathogen")
 
 ### A09. chrysanthemum flower (菊花, juhua)
 
 - **Tier:** A — evidenced fingerprint (實證指紋)
 - **support_n:** 87
-- **Aliases (alias_names_zh):** 干菊花; 杭菊花; 池菊花; 浙菊花; 滁菊花; 炒菊花; 甘菊花; 白菊花; 茶菊花; 菊花
+- **Aliases (alias_names_zh):** 干菊花 (gan ju hua); 杭菊花 (hang ju hua); 池菊花 (chi ju hua); 浙菊花 (zhe ju hua); 滁菊花 (chu ju hua); 炒菊花 (chao ju hua); 甘菊花 (gan ju hua); 白菊花 (bai ju hua); 茶菊花 (cha ju hua); 菊花 (ju hua)
 - **Top symptom pairs (top_symptom_pairs):**
   - `頭痛` (headache) — lift 9.41, n 21
   - `頭眩` (dizziness or vertigo)* — lift 3.59, n 4
   - `嘔吐` (vomiting) — lift 3.59, n 4
 - **Top formulas (top_formulas_zh):** 辛以散之，凉以清之; 辛凉解散，清泄厥少; 壮水柔肝，以熄风火; 天麻 钩藤 菊花 橘红 半夏曲 茯苓 山栀 花粉
-- **Top patterns (top_patterns_zh):** 肝风; 风邪客于阳明之经; 阴分本亏，风邪化热; 肝阳化火，上扰清空
-- **Note (note_zh):** 杭菊/甘菊/黃甘菊屬級合併
+- **Top patterns (top_patterns_zh):** 肝风 (gan feng, "liver wind"); 风邪客于阳明之经 (feng xie ke yu yang ming zhi jing, "wind pathogen lodging in the yangming meridian"); 阴分本亏，风邪化热 (yin fen ben kui feng xie hua re, "yin level originally deficient, wind pathogen transforming into heat"); 肝阳化火，上扰清空 (gan yang hua huo shang rao qing kong, "liver yang transforming into fire, harassing the upper clear region")
+- **Note (note_zh):** 杭菊/甘菊/黃甘菊屬級合併 — English (draft translation, awaiting expert review): "Hang Ju / Gan Ju / Huang Gan Ju were merged at the genus level"
 
 ### A10. kudzu root (葛根, gegen)
 
 - **Tier:** A — evidenced fingerprint (實證指紋)
 - **support_n:** 85
-- **Aliases (alias_names_zh):** 煨葛根; 粉葛根; 葛根
+- **Aliases (alias_names_zh):** 煨葛根 (wei ge gen); 粉葛根 (fen ge gen); 葛根 (ge gen)
 - **Top symptom pairs (top_symptom_pairs):**
-  - `口燥渴` (dry-mouth-thirst) — lift 22.02, n 24; formula `葛根汤`; basis: "葛根味甘辛平，主消渴，止呕吐，利小便，故能解肌发表，升津液而止口燥渴。"
-  - `嘔吐` (vomiting) — lift 7.34, n 8; formula `葛根汤`; basis: "葛根甘辛，能解肌发表，升阳止泻，故用葛根以止吐。"
-  - `頭痛` (headache) — lift 5.51, n 12; formula `葛根汤`; basis: "葛根汤中葛根解肌发表，以治头痛"
-  - `不欲飲食` (poor appetite) — lift 5.51, n 6; formula `葛根汤`; basis: "葛根甘辛，能解肌发表，升阳止泻，故用葛根以治不欲饮食。"
-- **Top formulas (top_formulas_zh):** 小柴胡汤; 端本丸; 辛以散之，凉以清之; 二陈汤
-- **Top patterns (top_patterns_zh):** 三阳合病; 桂枝羚羊; 风邪客于阳明之经; 脾气弱，饮食不消
+  - `口燥渴` (dry-mouth-thirst) — lift 22.02, n 24; formula `葛根汤` (ge gen tang, "Kudzu Decoction"); basis: "葛根味甘辛平，主消渴，止呕吐，利小便，故能解肌发表，升津液而止口燥渴。" — English (draft translation of the registry sentence, not advice): "Ge Gen is sweet, pungent and neutral, mainly treats wasting-thirst, stops vomiting and promotes urination; therefore it can release the flesh and the exterior, raise fluids and stop dry mouth and thirst."
+  - `嘔吐` (vomiting) — lift 7.34, n 8; formula `葛根汤` (ge gen tang, "Kudzu Decoction"); basis: "葛根甘辛，能解肌发表，升阳止泻，故用葛根以止吐。" — English (draft translation of the registry sentence, not advice): "Ge Gen is sweet and pungent, can release the flesh and the exterior, raise yang and stop diarrhea; therefore Ge Gen is used to stop vomiting."
+  - `頭痛` (headache) — lift 5.51, n 12; formula `葛根汤` (ge gen tang, "Kudzu Decoction"); basis: "葛根汤中葛根解肌发表，以治头痛" — English (draft translation of the registry sentence, not advice): "In Ge Gen Tang, Ge Gen releases the flesh and the exterior, to treat headache"
+  - `不欲飲食` (poor appetite) — lift 5.51, n 6; formula `葛根汤` (ge gen tang, "Kudzu Decoction"); basis: "葛根甘辛，能解肌发表，升阳止泻，故用葛根以治不欲饮食。" — English (draft translation of the registry sentence, not advice): "Ge Gen is sweet and pungent, can release the flesh and the exterior, raise yang and stop diarrhea; therefore Ge Gen is used to treat lack of desire to eat."
+- **Top formulas (top_formulas_zh):** 小柴胡汤 (xiao chai hu tang, "Minor Bupleurum Decoction"); 端本丸 (duan ben wan, "Root-Rectifying Pill"); 辛以散之，凉以清之; 二陈汤 (er chen tang, "Two Aged [Herbs] Decoction")
+- **Top patterns (top_patterns_zh):** 三阳合病 (san yang he bing, "concurrent disease of the three yang"); 桂枝羚羊 (gui zhi ling yang, "cinnamon twig and antelope horn"); 风邪客于阳明之经 (feng xie ke yu yang ming zhi jing, "wind pathogen lodging in the yangming meridian"); 脾气弱，饮食不消 (pi qi ruo yin shi bu xiao, "spleen qi weak, food not digested")
 
 ### A11. gastrodia rhizome (天麻, tianma)
 
 - **Tier:** A — evidenced fingerprint (實證指紋)
 - **support_n:** 81
-- **Aliases (alias_names_zh):** 天麻; 明天麻; 煨天麻; 煨明天麻
+- **Aliases (alias_names_zh):** 天麻 (tian ma); 明天麻 (ming tian ma); 煨天麻 (wei tian ma); 煨明天麻 (wei ming tian ma)
 - **Top symptom pairs (top_symptom_pairs):**
   - `嘔吐` (vomiting) — lift 6.74, n 7
   - `頭眩` (dizziness or vertigo)* — lift 5.78, n 6
   - `頭痛` (headache) — lift 4.81, n 10
-- **Top formulas (top_formulas_zh):** 柔肝潜阳， 和胃化痰; 天麻 钩藤 菊花 橘红 半夏曲 茯苓 山栀 花粉; 二陈加术白蒺藜钩藤天麻; 明天麻 白蒺藜 桂枝木 半夏 橘红 茯苓 苡仁 炙草
-- **Top patterns (top_patterns_zh):** 阴虚风热; 风热之邪，干于上焦气分; （肝肾虚内风动）; 痰火风在上
+- **Top formulas (top_formulas_zh):** 柔肝潜阳， 和胃化痰; 天麻 钩藤 菊花 橘红 半夏曲 茯苓 山栀 花粉; 二陈加术白蒺藜钩藤天麻 (er chen jia zhu bai ji li gou teng tian ma, "Two Aged [Herbs] Decoction with atractylodes, tribulus, uncaria and gastrodia"); 明天麻 白蒺藜 桂枝木 半夏 橘红 茯苓 苡仁 炙草
+- **Top patterns (top_patterns_zh):** 阴虚风热 (yin xu feng re, "yin deficiency with wind-heat"); 风热之邪，干于上焦气分 (feng re zhi xie gan yu shang jiao qi fen, "wind-heat pathogen assailing the upper jiao qi level"); （肝肾虚内风动） (gan shen xu nei feng dong, "(liver and kidney deficiency with internal wind stirring)"); 痰火风在上 (tan huo feng zai shang, "phlegm, fire and wind in the upper part")
 
 ### A12. patchouli herb (藿香, huoxiang) ⚠
 
@@ -222,129 +224,129 @@ revised after expert review.
 
 - **Tier:** A — evidenced fingerprint (實證指紋)
 - **support_n:** 75
-- **Aliases (alias_names_zh):** 广藿香; 藿香; 鲜藿香
+- **Aliases (alias_names_zh):** 广藿香 (guang huo xiang); 藿香 (huo xiang); 鲜藿香 (xian huo xiang)
 - **Top symptom pairs (top_symptom_pairs):**
   - `不欲飲食` (poor appetite) — lift 7.28, n 7
   - `腹痛` (abdominal pain) — lift 5.2, n 10
   - `頭痛` (headache) — lift 5.2, n 10
   - `四肢厥冷` (cold extremities)* — lift 3.12, n 3
-- **Top formulas (top_formulas_zh):** 藿香正气散; 苦辛寒法; 六君子汤; 人参 藿香 炒浓朴 木瓜 川连 茯苓 炒扁豆 泽泻 章
-- **Top patterns (top_patterns_zh):** 证型; 湿热; 暑湿; 湿温
+- **Top formulas (top_formulas_zh):** 藿香正气散 (huo xiang zheng qi san, "Patchouli Qi-Rectifying Powder"); 苦辛寒法; 六君子汤 (liu jun zi tang, "Six Gentlemen Decoction"); 人参 藿香 炒浓朴 木瓜 川连 茯苓 炒扁豆 泽泻 章
+- **Top patterns (top_patterns_zh):** 证型 (zheng xing, "pattern type"); 湿热 (shi re, "damp-heat"); 暑湿 (shu shi, "summer dampness"); 湿温 (shi wen, "damp-warmth")
 
 ### A13. white hyacinth bean (白扁豆, baibiandou)
 
 - **Tier:** A — evidenced fingerprint (實證指紋)
 - **support_n:** 74
-- **Aliases (alias_names_zh):** 扁豆; 炒扁豆; 生扁豆; 生白扁豆; 白扁豆
+- **Aliases (alias_names_zh):** 扁豆 (bian dou); 炒扁豆 (chao bian dou); 生扁豆 (sheng bian dou); 生白扁豆 (sheng bai bian dou); 白扁豆 (bai bian dou)
 - **Top symptom pairs (top_symptom_pairs):**
   - `不欲飲食` (poor appetite) — lift 4.22, n 4
   - `嘔吐` (vomiting) — lift 4.22, n 4
   - `心中煩` (inner vexation)* — lift 3.16, n 3
-- **Top formulas (top_formulas_zh):** 六君子汤; 方名或空; 人参 藿香 炒浓朴 木瓜 川连 茯苓 炒扁豆 泽泻 章; 紫雪丹
-- **Top patterns (top_patterns_zh):** 证型; 疏补中焦; 三焦俱损; 暑厥
+- **Top formulas (top_formulas_zh):** 六君子汤 (liu jun zi tang, "Six Gentlemen Decoction"); 方名或空; 人参 藿香 炒浓朴 木瓜 川连 茯苓 炒扁豆 泽泻 章; 紫雪丹 (zi xue dan, "Purple Snow Elixir")
+- **Top patterns (top_patterns_zh):** 证型 (zheng xing, "pattern type"); 疏补中焦 (shu bu zhong jiao, "soothe and supplement the middle jiao"); 三焦俱损 (san jiao ju sun, "damage to all three jiaos"); 暑厥 (shu jue, "summer collapse")
 
 ### A14. fennel fruit (小茴香, xiaohuixiang)
 
 - **Tier:** A — evidenced fingerprint (實證指紋)
 - **support_n:** 62
-- **Aliases (alias_names_zh):** 大茴香; 小茴香; 炒小茴香; 炒焦小茴香; 炒黑小茴香; 舶茴香; 茴香
+- **Aliases (alias_names_zh):** 大茴香 (da hui xiang); 小茴香 (xiao hui xiang); 炒小茴香 (chao xiao hui xiang); 炒焦小茴香 (chao jiao xiao hui xiang); 炒黑小茴香 (chao hei xiao hui xiang); 舶茴香 (bo hui xiang); 茴香 (hui xiang)
 - **Top symptom pairs (top_symptom_pairs):**
   - `嘔吐` (vomiting) — lift 6.29, n 5
   - `腹痛` (abdominal pain) — lift 4.4, n 7
   - `不得臥` (cannot lie down to sleep)* — lift 3.77, n 3
   - `心悸` (palpitations)* — lift 3.15, n 5
-- **Top formulas (top_formulas_zh):** 真武丸; 补中益气汤; 苦辛通法; 和阳明兼驱浊阴法
-- **Top patterns (top_patterns_zh):** 证型未提及; 证型; 疏补中焦; 冲脉袭受寒邪
-- **Note (note_zh):** 「茴香」7 案未細分者歸小茴香
+- **Top formulas (top_formulas_zh):** 真武丸 (zhen wu wan, "True Warrior Pill"); 补中益气汤 (bu zhong yi qi tang, "Center-Supplementing Qi-Boosting Decoction"); 苦辛通法; 和阳明兼驱浊阴法
+- **Top patterns (top_patterns_zh):** 证型未提及 (zheng xing wei ti ji, "pattern type not mentioned"); 证型 (zheng xing, "pattern type"); 疏补中焦 (shu bu zhong jiao, "soothe and supplement the middle jiao"); 冲脉袭受寒邪 (chong mai xi shou han xie, "chong meridian assailed by cold pathogen")
+- **Note (note_zh):** 「茴香」7 案未細分者歸小茴香 — English (draft translation, awaiting expert review): "For 'Hui Xiang', the 7 cases not further differentiated are assigned to Xiao Hui Xiang"
 
 ### A15. lotus seed (莲子, lianzi)
 
 - **Tier:** A — evidenced fingerprint (實證指紋)
 - **support_n:** 62
-- **Aliases (alias_names_zh):** 建莲子; 建莲肉; 新鲜粗莲子; 旱莲子; 湘莲子; 湘莲肉; 石壳莲肉; 石莲子; 石莲肉; 莲子
+- **Aliases (alias_names_zh):** 建莲子 (jian lian zi); 建莲肉 (jian lian rou); 新鲜粗莲子 (xin xian cu lian zi); 旱莲子 (han lian zi); 湘莲子 (xiang lian zi); 湘莲肉 (xiang lian rou); 石壳莲肉 (shi ke lian rou); 石莲子 (shi lian zi); 石莲肉 (shi lian rou); 莲子 (lian zi)
 - **Top symptom pairs (top_symptom_pairs):**
   - `咽乾` (dry throat)* — lift 5.03, n 4
   - `腹痛` (abdominal pain) — lift 4.4, n 7
   - `不欲飲食` (poor appetite) — lift 3.77, n 3
   - `心悸` (palpitations)* — lift 3.15, n 5
-- **Top formulas (top_formulas_zh):** 补中益气汤; 人参、莲肉、炙甘草、枸杞、沙蒺藜、云茯苓、左牡蛎、麦冬、熟五味子、炒枣仁、海参、大淡菜; 方名或空; 鲜省头草 鲜莲子 茯神 大麦仁 川斛 炒知母
-- **Top patterns (top_patterns_zh):** 疏补中焦; 证型; 三焦俱损; 湿热气虚下陷
+- **Top formulas (top_formulas_zh):** 补中益气汤 (bu zhong yi qi tang, "Center-Supplementing Qi-Boosting Decoction"); 人参、莲肉、炙甘草、枸杞、沙蒺藜、云茯苓、左牡蛎、麦冬、熟五味子、炒枣仁、海参、大淡菜; 方名或空; 鲜省头草 鲜莲子 茯神 大麦仁 川斛 炒知母
+- **Top patterns (top_patterns_zh):** 疏补中焦 (shu bu zhong jiao, "soothe and supplement the middle jiao"); 证型 (zheng xing, "pattern type"); 三焦俱损 (san jiao ju sun, "damage to all three jiaos"); 湿热气虚下陷 (shi re qi xu xia xian, "damp-heat with qi deficiency and sinking")
 
 ### A16. fermented soybean (淡豆豉, dandouchi)
 
 - **Tier:** A — evidenced fingerprint (實證指紋)
 - **support_n:** 59
-- **Aliases (alias_names_zh):** 淡豆豉; 炒豆豉; 豆豉; 香豆豉
+- **Aliases (alias_names_zh):** 淡豆豉 (dan dou chi); 炒豆豉 (chao dou chi); 豆豉 (dou chi); 香豆豉 (xiang dou chi)
 - **Top symptom pairs (top_symptom_pairs):**
   - `頭痛` (headache) — lift 6.61, n 10
   - `煩躁` (irritability and restlessness)* — lift 6.61, n 5
   - `口燥渴` (dry-mouth-thirst) — lift 5.29, n 4
   - `心下痞` (epigastric stuffiness)* — lift 3.08, n 7
-- **Top formulas (top_formulas_zh):** 化邪法; 苓桂术姜汤; 汗解化滞方; 疏达伏邪，化痰滞
-- **Top patterns (top_patterns_zh):** 风伤卫; 寒邪兼湿; 风温; 阳证阴脉
+- **Top formulas (top_formulas_zh):** 化邪法; 苓桂术姜汤 (ling gui zhu jiang tang, "Poria, Cinnamon Twig, Atractylodes and Ginger Decoction"); 汗解化滞方 (han jie hua zhi fang, "Sweat-Releasing and Stagnation-Transforming Formula"); 疏达伏邪，化痰滞
+- **Top patterns (top_patterns_zh):** 风伤卫 (feng shang wei, "wind damaging the defensive layer"); 寒邪兼湿 (han xie jian shi, "cold pathogen combined with dampness"); 风温 (feng wen, "wind-warmth"); 阳证阴脉 (yang zheng yin mai, "yang pattern with yin pulse")
 
 ### A17. euryale seed (芡实, qianshi)
 
 - **Tier:** A — evidenced fingerprint (實證指紋)
 - **support_n:** 54
-- **Aliases (alias_names_zh):** 剪芡实; 杜芡实; 芡实; 鲜芡实
+- **Aliases (alias_names_zh):** 剪芡实 (jian qian shi); 杜芡实 (du qian shi); 芡实 (qian shi); 鲜芡实 (xian qian shi)
 - **Top symptom pairs (top_symptom_pairs):**
   - `腹痛` (abdominal pain) — lift 3.61, n 5
   - `心悸` (palpitations)* — lift 3.61, n 5
   - `頭痛` (headache) — lift 3.61, n 5
-- **Top formulas (top_formulas_zh):** 六味丸; 仿金实无声议治; 温胆汤; 当归桂枝汤去芍加茯苓
-- **Top patterns (top_patterns_zh):** 三焦俱损; 心肾不交; 阴虚; 阴虚阳动
+- **Top formulas (top_formulas_zh):** 六味丸 (liu wei wan, "Six-Ingredient Pill"); 仿金实无声议治; 温胆汤 (wen dan tang, "Gallbladder-Warming Decoction"); 当归桂枝汤去芍加茯苓 (dang gui gui zhi tang qu shao jia fu ling, "Angelica and Cinnamon Twig Decoction without peony, with poria")
+- **Top patterns (top_patterns_zh):** 三焦俱损 (san jiao ju sun, "damage to all three jiaos"); 心肾不交 (xin shen bu jiao, "heart-kidney non-interaction"); 阴虚 (yin xu, "yin deficiency"); 阴虚阳动 (yin xu yang dong, "yin deficiency with yang stirring")
 
 ### A18. smoked plum (乌梅, wumei)
 
 - **Tier:** A — evidenced fingerprint (實證指紋)
 - **support_n:** 51
-- **Aliases (alias_names_zh):** 乌梅; 炒乌梅; 炙乌梅
+- **Aliases (alias_names_zh):** 乌梅 (wu mei); 炒乌梅 (chao wu mei); 炙乌梅 (zhi wu mei)
 - **Top symptom pairs (top_symptom_pairs):**
-  - `嘔吐` (vomiting) — lift 7.65, n 5; formula `乌梅丸`; basis: "乌梅味酸，能安蛔，又能止吐，故用乌梅以止吐逆。"
+  - `嘔吐` (vomiting) — lift 7.65, n 5; formula `乌梅丸` (wu mei wan, "Mume Pill"); basis: "乌梅味酸，能安蛔，又能止吐，故用乌梅以止吐逆。" — English (draft translation of the registry sentence, not advice): "Wu Mei is sour in flavor, can quiet roundworms, and can also stop vomiting; therefore Wu Mei is used to stop vomiting and counterflow."
   - `口燥渴` (dry-mouth-thirst) — lift 6.12, n 4
-  - `腹痛` (abdominal pain) — lift 5.35, n 7; formula `乌梅丸`; basis: "乌梅酸涩收敛，可安蛔止痛，适用于腹痛、呕吐等症状。"
+  - `腹痛` (abdominal pain) — lift 5.35, n 7; formula `乌梅丸` (wu mei wan, "Mume Pill"); basis: "乌梅酸涩收敛，可安蛔止痛，适用于腹痛、呕吐等症状。" — English (draft translation of the registry sentence, not advice): "Wu Mei is sour and astringent, can quiet roundworms and stop pain, and is suitable for symptoms such as abdominal pain and vomiting."
   - `不欲飲食` (poor appetite) — lift 4.59, n 3
-- **Top formulas (top_formulas_zh):** 补中益气汤; 六君子汤; 人参 茯苓 木瓜 炒乌梅 赤石脂 余粮石; 人参 川连 黄芩 藿香梗 广皮 生白芍 乌梅
-- **Top patterns (top_patterns_zh):** 证型; 三阴疟; 湿热气虚下陷; 气虚下陷
+- **Top formulas (top_formulas_zh):** 补中益气汤 (bu zhong yi qi tang, "Center-Supplementing Qi-Boosting Decoction"); 六君子汤 (liu jun zi tang, "Six Gentlemen Decoction"); 人参 茯苓 木瓜 炒乌梅 赤石脂 余粮石; 人参 川连 黄芩 藿香梗 广皮 生白芍 乌梅
+- **Top patterns (top_patterns_zh):** 证型 (zheng xing, "pattern type"); 三阴疟 (san yin nüe, "three-yin malaria"); 湿热气虚下陷 (shi re qi xu xia xian, "damp-heat with qi deficiency and sinking"); 气虚下陷 (qi xu xia xian, "qi deficiency with sinking")
 
 ### A19. hemp seed (火麻仁, huomaren)
 
 - **Tier:** A — evidenced fingerprint (實證指紋)
 - **support_n:** 50
-- **Aliases (alias_names_zh):** 大麻仁; 火麻仁; 麻仁; 麻子仁
+- **Aliases (alias_names_zh):** 大麻仁 (da ma ren); 火麻仁 (huo ma ren); 麻仁 (ma ren); 麻子仁 (ma zi ren)
 - **Top symptom pairs (top_symptom_pairs):**
   - `頭痛` (headache) — lift 6.24, n 8
   - `便秘` (constipation)* — lift 5.46, n 7
   - `嘔吐` (vomiting) — lift 4.68, n 3
-- **Top formulas (top_formulas_zh):** 紫雪丹; 鲜生地 麦冬 知母 竹叶心 火麻仁 银花; 复脉法; 定风珠
-- **Top patterns (top_patterns_zh):** 邪少虚多; 邪毒深居血分; 厥阴头痛; 肝风鸱张，阳盛并于上，阳火有余，小肠火腑，痰亦因之而降，会厌庶可得利，阳升阴络，机不灵，颊肿，客气，心体之虚，心用之强，间日举发，卯中乙木盛时，风木司天，木火相煽，咳嗽痰块，形貌怯弱，色白而嫩，脉亦不壮
+- **Top formulas (top_formulas_zh):** 紫雪丹 (zi xue dan, "Purple Snow Elixir"); 鲜生地 麦冬 知母 竹叶心 火麻仁 银花; 复脉法; 定风珠 (ding feng zhu, "Wind-Settling Pearl")
+- **Top patterns (top_patterns_zh):** 邪少虚多 (xie shao xu duo, "pathogen scant, deficiency abundant"); 邪毒深居血分 (xie du shen ju xue fen, "pathogenic toxin deeply lodged in the blood level"); 厥阴头痛 (jue yin tou tong, "jue yin headache"); 肝风鸱张，阳盛并于上，阳火有余，小肠火腑，痰亦因之而降，会厌庶可得利，阳升阴络，机不灵，颊肿，客气，心体之虚，心用之强，间日举发，卯中乙木盛时，风木司天，木火相煽，咳嗽痰块，形貌怯弱，色白而嫩，脉亦不壮 (gan feng chi zhang yang sheng bing yu shang yang huo you yu xiao chang huo fu tan yi yin zhi er jiang hui yan shu ke de li yang sheng yin luo ji bu ling jia zhong ke qi xin ti zhi xu xin yong zhi qiang jian ri ju fa mao zhong yi mu sheng shi feng mu si tian mu huo xiang shan ke sou tan kuai xing mao qie ruo se bai er nen mai yi bu zhuang, "liver wind spreading fiercely, yang exuberance converging above, yang fire in excess, the small intestine as a fire fu, phlegm also descending because of this, the epiglottis perhaps may be relieved, yang rising in the yin collaterals, the mechanism not nimble, cheek swelling, guest qi, deficiency of the heart substance, strength of heart function, attacks every other day, at the mao hour when yi wood is flourishing, wind wood presiding over heaven, wood and fire fanning each other, coughing with phlegm clumps, a timid and weak appearance, a pale and tender complexion, the pulse also not robust")
 
 ### A20. sharpleaf galangal fruit (益智仁, yizhiren) ⚠
 
 - ⚠ **Confidence: review** — English common name flagged for expert review (`confidence: "review"`).
 - **Tier:** A — evidenced fingerprint (實證指紋)
 - **support_n:** 49
-- **Aliases (alias_names_zh):** 煨益智仁; 生益智仁; 益智仁
+- **Aliases (alias_names_zh):** 煨益智仁 (wei yi zhi ren); 生益智仁 (sheng yi zhi ren); 益智仁 (yi zhi ren)
 - **Top symptom pairs (top_symptom_pairs):**
   - `腹痛` (abdominal pain) — lift 6.37, n 8
   - `不得臥` (cannot lie down to sleep)* — lift 6.37, n 4
   - `心悸` (palpitations)* — lift 4.78, n 6
   - `嘔吐` (vomiting) — lift 4.78, n 3
-- **Top formulas (top_formulas_zh):** 既济丹; 通补脏腑之阳法; 黄土汤; 汤药
-- **Top patterns (top_patterns_zh):** 证型; 脾胃虚腑气不和; 阳虚损症; 小肠寒湿
+- **Top formulas (top_formulas_zh):** 既济丹 (ji ji dan, "Already-Interchanging Elixir"); 通补脏腑之阳法; 黄土汤 (huang tu tang, "Yellow Earth Decoction"); 汤药
+- **Top patterns (top_patterns_zh):** 证型 (zheng xing, "pattern type"); 脾胃虚腑气不和 (pi wei xu fu qi bu he, "spleen and stomach deficiency with fu qi not harmonized"); 阳虚损症 (yang xu sun zheng, "yang-deficiency damage pattern"); 小肠寒湿 (xiao chang han shi, "small intestine cold-damp")
 
 ### A21. clove (丁香, dingxiang)
 
 - **Tier:** A — evidenced fingerprint (實證指紋)
 - **support_n:** 34
-- **Aliases (alias_names_zh):** 丁香; 公丁香; 母丁香
+- **Aliases (alias_names_zh):** 丁香 (ding xiang); 公丁香 (gong ding xiang); 母丁香 (mu ding xiang)
 - **Top symptom pairs (top_symptom_pairs):**
   - `嘔吐` (vomiting) — lift 9.18, n 4
   - `腹痛` (abdominal pain) — lift 4.59, n 4
   - `脈微` (faint pulse)* — lift 3.44, n 3
-- **Top formulas (top_formulas_zh):** 通补脏腑之阳法; 温络法; 桂苓五味甘草汤加胡桃肉; 小半夏汤
-- **Top patterns (top_patterns_zh):** 阳虚损症; 宜急温之，兼与行太阴之湿; 燥金感后，所伤者阳气; 金来克木，木受病，未有不克土者
+- **Top formulas (top_formulas_zh):** 通补脏腑之阳法; 温络法; 桂苓五味甘草汤加胡桃肉 (gui ling wu wei gan cao tang jia hu tao rou, "Cinnamon Twig, Poria, Five Flavors and Licorice Decoction with Walnut"); 小半夏汤 (xiao ban xia tang, "Minor Pinellia Decoction")
+- **Top patterns (top_patterns_zh):** 阳虚损症 (yang xu sun zheng, "yang-deficiency damage pattern"); 宜急温之，兼与行太阴之湿 (yi ji wen zhi jian yu xing tai yin zhi shi, "warm it urgently, and also dispel the dampness of taiyin"); 燥金感后，所伤者阳气 (zao jin gan hou suo shang zhe yang qi, "after contracting dry metal, what is harmed is the yang qi"); 金来克木，木受病，未有不克土者 (jin lai ke mu mu shou bing wei you bu ke tu zhe, "metal coming to overcome wood; when wood is diseased, there is none that does not overcome earth")
 
 ## Tier B — preliminary fingerprint (初步指紋) — 51 substances
 
@@ -352,521 +354,521 @@ revised after expert review.
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 947
-- **Aliases (alias_names_zh):** 云白茯苓; 云苓; 云茯苓; 土茯苓; 块茯苓; 大茯苓; 小建中汤去姜.加茯苓; 带皮茯苓; 朱茯苓; 浙茯苓
+- **Aliases (alias_names_zh):** 云白茯苓 (yun bai fu ling); 云苓 (yun ling); 云茯苓 (yun fu ling); 土茯苓 (tu fu ling); 块茯苓 (kuai fu ling); 大茯苓 (da fu ling); 小建中汤去姜.加茯苓 (xiao jian zhong tang qu jiang. jia fu ling); 带皮茯苓 (dai pi fu ling); 朱茯苓 (zhu fu ling); 浙茯苓 (zhe fu ling)
 - **Top symptom pairs (top_symptom_pairs):**
-  - `嘔吐` (vomiting) — lift 3.62, n 44; formula `无`; basis: "茯苓在伤寒论中主要用于治疗太阳病，如太阳中风、太阳伤寒等，与呕吐症状无直接对应关系。"
-- **Top formulas (top_formulas_zh):** 小建中汤; 六君子汤; 真武汤; 补中益气汤
-- **Top patterns (top_patterns_zh):** 证型; 证型未提及; 疏补中焦; 湿热
+  - `嘔吐` (vomiting) — lift 3.62, n 44; formula `无`; basis: "茯苓在伤寒论中主要用于治疗太阳病，如太阳中风、太阳伤寒等，与呕吐症状无直接对应关系。" — English (draft translation of the registry sentence, not advice): "In the Shang Han Lun, Fu Ling is mainly used to treat Tai Yang disease, such as Tai Yang wind stroke and Tai Yang cold damage; it has no direct correspondence with symptoms of vomiting."
+- **Top formulas (top_formulas_zh):** 小建中汤 (xiao jian zhong tang, "Minor Construct the Middle Decoction"); 六君子汤 (liu jun zi tang, "Six Gentlemen Decoction"); 真武汤 (zhen wu tang, "True Warrior Decoction"); 补中益气汤 (bu zhong yi qi tang, "Center-Supplementing Qi-Boosting Decoction")
+- **Top patterns (top_patterns_zh):** 证型 (zheng xing, "pattern type"); 证型未提及 (zheng xing wei ti ji, "pattern type not mentioned"); 疏补中焦 (shu bu zhong jiao, "soothe and supplement the middle jiao"); 湿热 (shi re, "damp-heat")
 
 ### B02. licorice root (甘草, gancao)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 912
-- **Aliases (alias_names_zh):** 不去节甘草; 土炒粉草; 大甘草; 水炙黑小甘草; 清炙甘草; 清炙草; 炙甘草; 炙草; 炙黑甘草; 甘草
+- **Aliases (alias_names_zh):** 不去节甘草 (bu qu jie gan cao); 土炒粉草 (tu chao fen cao); 大甘草 (da gan cao); 水炙黑小甘草 (shui zhi hei xiao gan cao); 清炙甘草 (qing zhi gan cao); 清炙草 (qing zhi cao); 炙甘草 (zhi gan cao); 炙草 (zhi cao); 炙黑甘草 (zhi hei gan cao); 甘草 (gan cao)
 - **Top symptom pairs (top_symptom_pairs):**
-  - `口燥渴` (dry-mouth-thirst) — lift 3.25, n 38; formula `甘草汤`; basis: "甘草甘平，能生津止渴，适用于口燥渴等症。"
-- **Top formulas (top_formulas_zh):** 小建中汤; 玉女煎; 补中益气汤; 羚羊角散
-- **Top patterns (top_patterns_zh):** 证型; 证型未提及; 肺痈; 风温
+  - `口燥渴` (dry-mouth-thirst) — lift 3.25, n 38; formula `甘草汤` (gan cao tang, "Licorice Decoction"); basis: "甘草甘平，能生津止渴，适用于口燥渴等症。" — English (draft translation of the registry sentence, not advice): "Gan Cao is sweet and neutral, can generate fluids and stop thirst, and is suitable for conditions such as dry mouth and thirst."
+- **Top formulas (top_formulas_zh):** 小建中汤 (xiao jian zhong tang, "Minor Construct the Middle Decoction"); 玉女煎 (yu nv jian, "Jade Maiden Decoction"); 补中益气汤 (bu zhong yi qi tang, "Center-Supplementing Qi-Boosting Decoction"); 羚羊角散 (ling yang jiao san, "Antelope Horn Powder")
+- **Top patterns (top_patterns_zh):** 证型 (zheng xing, "pattern type"); 证型未提及 (zheng xing wei ti ji, "pattern type not mentioned"); 肺痈 (fei yong, "lung abscess"); 风温 (feng wen, "wind-warmth")
 
 ### B03. Chinese angelica root (当归, danggui)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 584
-- **Aliases (alias_names_zh):** 全当归; 净归身; 土炒当归; 小茴香拌炒当归; 归身; 当归; 当归尾; 当归身; 炒全当归; 炒归身
+- **Aliases (alias_names_zh):** 全当归 (quan dang gui); 净归身 (jing gui shen); 土炒当归 (tu chao dang gui); 小茴香拌炒当归 (xiao hui xiang ban chao dang gui); 归身 (gui shen); 当归 (dang gui); 当归尾 (dang gui wei); 当归身 (dang gui shen); 炒全当归 (chao quan dang gui); 炒归身 (chao gui shen)
 - **Top symptom pairs (top_symptom_pairs):**
-  - `腹痛` (abdominal pain) — lift 3.87, n 58; formula `当归芍药散`; basis: "当归养血调经，腹痛为血虚所致"
-- **Top formulas (top_formulas_zh):** 六君子汤; 小续命汤加减; 二陈汤; 补中益气汤
-- **Top patterns (top_patterns_zh):** 证型; 证型未提及; 乳岩; 阳虚痰阻
-- **Note (note_zh):** 2019 年公告新增;歸身/歸尾同基原併入
+  - `腹痛` (abdominal pain) — lift 3.87, n 58; formula `当归芍药散` (dang gui shao yao san, "Angelica and Peony Powder"); basis: "当归养血调经，腹痛为血虚所致" — English (draft translation of the registry sentence, not advice): "Dang Gui nourishes the blood and regulates menstruation; abdominal pain is caused by blood deficiency"
+- **Top formulas (top_formulas_zh):** 六君子汤 (liu jun zi tang, "Six Gentlemen Decoction"); 小续命汤加减 (xiao xu ming tang jia jian, "Minor Life-Prolonging Decoction, modified"); 二陈汤 (er chen tang, "Two Aged [Herbs] Decoction"); 补中益气汤 (bu zhong yi qi tang, "Center-Supplementing Qi-Boosting Decoction")
+- **Top patterns (top_patterns_zh):** 证型 (zheng xing, "pattern type"); 证型未提及 (zheng xing wei ti ji, "pattern type not mentioned"); 乳岩 (ru yan, "breast rock"); 阳虚痰阻 (yang xu tan zu, "yang deficiency with phlegm obstruction")
+- **Note (note_zh):** 2019 年公告新增;歸身/歸尾同基原併入 — English (draft translation, awaiting expert review): "New addition in the 2019 announcement; Gui Shen / Gui Wei, being of the same botanical origin, were merged in"
 
 ### B04. apricot kernel (杏仁, xingren)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 503
-- **Aliases (alias_names_zh):** 不去皮尖杏仁; 光杏仁; 叭哒杏仁; 大杏仁; 带皮杏仁; 扁杏仁; 杏仁; 泡白杏仁; 炒杏仁; 甜杏仁
+- **Aliases (alias_names_zh):** 不去皮尖杏仁 (bu qu pi jian xing ren); 光杏仁 (guang xing ren); 叭哒杏仁 (ba da xing ren); 大杏仁 (da xing ren); 带皮杏仁 (dai pi xing ren); 扁杏仁 (bian xing ren); 杏仁 (xing ren); 泡白杏仁 (pao bai xing ren); 炒杏仁 (chao xing ren); 甜杏仁 (tian xing ren)
 - **Top symptom pairs (top_symptom_pairs):**
-  - `頭痛` (headache) — lift 3.41, n 44; formula `麻黄汤`; basis: "杏仁与麻黄同用，杏仁可降气平喘，头痛因肺气不宣所致，杏仁主之。"
-- **Top formulas (top_formulas_zh):** 都气丸; 温胆汤; 栀子豉汤; 未提及
-- **Top patterns (top_patterns_zh):** 证型; 风温; 温邪; 风温外袭肺卫
-- **Caution (caution_zh):** 嬰幼兒及苦杏仁苷敏感者遵醫囑
+  - `頭痛` (headache) — lift 3.41, n 44; formula `麻黄汤` (ma huang tang, "Ephedra Decoction"); basis: "杏仁与麻黄同用，杏仁可降气平喘，头痛因肺气不宣所致，杏仁主之。" — English (draft translation of the registry sentence, not advice): "Xing Ren is used together with Ma Huang; Xing Ren can descend qi and calm wheezing; headache is due to lung qi not being dispersed; Xing Ren is the principal for it."
+- **Top formulas (top_formulas_zh):** 都气丸 (du qi wan, "Qi-Holding Pill"); 温胆汤 (wen dan tang, "Gallbladder-Warming Decoction"); 栀子豉汤 (zhi zi chi tang, "Gardenia and Fermented Soybean Decoction"); 未提及
+- **Top patterns (top_patterns_zh):** 证型 (zheng xing, "pattern type"); 风温 (feng wen, "wind-warmth"); 温邪 (wen xie, "warm pathogen"); 风温外袭肺卫 (feng wen wai xi fei wei, "wind-warmth externally attacking the lung defensive level")
+- **Caution (caution_zh):** 嬰幼兒及苦杏仁苷敏感者遵醫囑 — ⚠ English (draft translation, awaiting expert review): "follow medical advice in infants and young children and in those sensitive to amygdalin"
 
 ### B05. tangerine peel (橘皮, jupi)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 402
-- **Aliases (alias_names_zh):** 上陈皮; 加陈皮; 参贝陈皮; 土炒陈皮; 带白陈皮; 广橘皮; 广陈皮; 梨汁制陈皮; 橘皮; 炒陈皮
+- **Aliases (alias_names_zh):** 上陈皮 (shang chen pi); 加陈皮 (jia chen pi); 参贝陈皮 (shen bei chen pi); 土炒陈皮 (tu chao chen pi); 带白陈皮 (dai bai chen pi); 广橘皮 (guang ju pi); 广陈皮 (guang chen pi); 梨汁制陈皮 (li zhi zhi chen pi); 橘皮 (ju pi); 炒陈皮 (chao chen pi)
 - **Top symptom pairs (top_symptom_pairs):**
   - `腹痛` (abdominal pain) — lift 4.75, n 49
   - `嘔吐` (vomiting) — lift 4.27, n 22
-- **Top formulas (top_formulas_zh):** 六君子汤; 黄土汤; 补中益气汤; 清暑益气汤例而增减之，以人参二钱或三钱，白术、白芍、麦门冬、茯苓各一钱，生地、当归身各八分，黄柏、知母、陈皮、神曲各七分，甘草五分
-- **Top patterns (top_patterns_zh):** 证型未提及; 证型; 脾气弱，饮食不消; 气虚
+- **Top formulas (top_formulas_zh):** 六君子汤 (liu jun zi tang, "Six Gentlemen Decoction"); 黄土汤 (huang tu tang, "Yellow Earth Decoction"); 补中益气汤 (bu zhong yi qi tang, "Center-Supplementing Qi-Boosting Decoction"); 清暑益气汤例而增减之，以人参二钱或三钱，白术、白芍、麦门冬、茯苓各一钱，生地、当归身各八分，黄柏、知母、陈皮、神曲各七分，甘草五分
+- **Top patterns (top_patterns_zh):** 证型未提及 (zheng xing wei ti ji, "pattern type not mentioned"); 证型 (zheng xing, "pattern type"); 脾气弱，饮食不消 (pi qi ruo yin shi bu xiao, "spleen qi weak, food not digested"); 气虚 (qi xu, "qi deficiency")
 
 ### B06. platycodon root (桔梗, jiegeng)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 352
-- **Aliases (alias_names_zh):** 桔梗; 甜桔梗; 白桔梗; 苦桔梗; 草桔梗
+- **Aliases (alias_names_zh):** 桔梗 (jie geng); 甜桔梗 (tian jie geng); 白桔梗 (bai jie geng); 苦桔梗 (ku jie geng); 草桔梗 (cao jie geng)
 - **Top symptom pairs (top_symptom_pairs):**
-  - `頭痛` (headache) — lift 3.66, n 33; formula `桔梗汤`; basis: "桔梗汤中桔梗可宣肺利咽，治疗头痛"
-  - `口燥渴` (dry-mouth-thirst) — lift 3.55, n 16; formula `桔梗汤`; basis: "桔梗汤中桔梗开肺气，肺气开则津液上承，口燥渴自愈。"
-- **Top formulas (top_formulas_zh):** 代赈普济散; 羚羊角散; 千金苇茎汤; 二陈汤
-- **Top patterns (top_patterns_zh):** 证型; 肺痈; 风温; 少阳阳明之热毒
+  - `頭痛` (headache) — lift 3.66, n 33; formula `桔梗汤` (jie geng tang, "Platycodon Decoction"); basis: "桔梗汤中桔梗可宣肺利咽，治疗头痛" — English (draft translation of the registry sentence, not advice): "In Jie Geng Tang, Jie Geng can diffuse the lung and benefit the throat, treating headache"
+  - `口燥渴` (dry-mouth-thirst) — lift 3.55, n 16; formula `桔梗汤` (jie geng tang, "Platycodon Decoction"); basis: "桔梗汤中桔梗开肺气，肺气开则津液上承，口燥渴自愈。" — English (draft translation of the registry sentence, not advice): "In Jie Geng Tang, Jie Geng opens the lung qi; when the lung qi is opened, fluids ascend, and dry mouth and thirst heal by themselves."
+- **Top formulas (top_formulas_zh):** 代赈普济散 (dai zhen pu ji san, "Universal Relief Powder for Relief of the Poor"); 羚羊角散 (ling yang jiao san, "Antelope Horn Powder"); 千金苇茎汤 (qian jin wei jing tang, "Reed Rhizome Decoction from the Thousand Golden [Prescriptions]"); 二陈汤 (er chen tang, "Two Aged [Herbs] Decoction")
+- **Top patterns (top_patterns_zh):** 证型 (zheng xing, "pattern type"); 肺痈 (fei yong, "lung abscess"); 风温 (feng wen, "wind-warmth"); 少阳阳明之热毒 (shao yang yang ming zhi re du, "heat toxin of shaoyang and yangming")
 
 ### B07. coix seed (薏苡仁, yiyiren)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 333
-- **Aliases (alias_names_zh):** 炒米仁; 炒苡仁; 焦苡仁; 生熟米仁; 生熟苡仁; 生米仁; 生苡仁; 米仁; 苡仁; 苡米仁
+- **Aliases (alias_names_zh):** 炒米仁 (chao mi ren); 炒苡仁 (chao yi ren); 焦苡仁 (jiao yi ren); 生熟米仁 (sheng shu mi ren); 生熟苡仁 (sheng shu yi ren); 生米仁 (sheng mi ren); 生苡仁 (sheng yi ren); 米仁 (mi ren); 苡仁 (yi ren); 苡米仁 (yi mi ren)
 - **Top symptom pairs (top_symptom_pairs):**
   - `不欲飲食` (poor appetite) — lift 3.05, n 13
-- **Top formulas (top_formulas_zh):** 六君子汤; 千金苇茎汤; 未提及; 苦辛通法
-- **Top patterns (top_patterns_zh):** 证型; 肺痈; 疏补中焦; 肺痿
-- **Caution (caution_zh):** 孕婦慎用
+- **Top formulas (top_formulas_zh):** 六君子汤 (liu jun zi tang, "Six Gentlemen Decoction"); 千金苇茎汤 (qian jin wei jing tang, "Reed Rhizome Decoction from the Thousand Golden [Prescriptions]"); 未提及; 苦辛通法
+- **Top patterns (top_patterns_zh):** 证型 (zheng xing, "pattern type"); 肺痈 (fei yong, "lung abscess"); 疏补中焦 (shu bu zhong jiao, "soothe and supplement the middle jiao"); 肺痿 (fei wei, "lung atrophy")
+- **Caution (caution_zh):** 孕婦慎用 — ⚠ English (draft translation, awaiting expert review): "use with caution in pregnancy"
 
 ### B08. red tangerine peel (橘红, juhong) ⚠
 
 - ⚠ **Confidence: review** — English common name flagged for expert review (`confidence: "review"`).
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 315
-- **Aliases (alias_names_zh):** 广橘红; 橘红; 浓橘红; 炙橘红; 盐水炒橘红; 盐水炙橘红; 薄橘红; 蜜水炒橘红; 蜜炒橘红; 蜜炙橘红
+- **Aliases (alias_names_zh):** 广橘红 (guang ju hong); 橘红 (ju hong); 浓橘红 (nong ju hong); 炙橘红 (zhi ju hong); 盐水炒橘红 (yan shui chao ju hong); 盐水炙橘红 (yan shui zhi ju hong); 薄橘红 (bo ju hong); 蜜水炒橘红 (mi shui chao ju hong); 蜜炒橘红 (mi chao ju hong); 蜜炙橘红 (mi zhi ju hong)
 - **Top symptom pairs (top_symptom_pairs):**
   - `嘔吐` (vomiting) — lift 3.47, n 14
   - `心悸` (palpitations)* — lift 3.22, n 26
-- **Top formulas (top_formulas_zh):** 都气丸; 真武汤; 二诊方; 温胆汤
-- **Top patterns (top_patterns_zh):** 证型; 风邪犯肺; 痰火; 积痰郁滞于肺
+- **Top formulas (top_formulas_zh):** 都气丸 (du qi wan, "Qi-Holding Pill"); 真武汤 (zhen wu tang, "True Warrior Decoction"); 二诊方; 温胆汤 (wen dan tang, "Gallbladder-Warming Decoction")
+- **Top patterns (top_patterns_zh):** 证型 (zheng xing, "pattern type"); 风邪犯肺 (feng xie fan fei, "wind pathogen attacking the lung"); 痰火 (tan huo, "phlegm fire"); 积痰郁滞于肺 (ji tan yu zhi yu fei, "accumulated phlegm stagnating in the lung")
 
 ### B09. mulberry leaf (桑叶, sangye)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 276
-- **Aliases (alias_names_zh):** 冬桑叶; 干桑叶; 桑叶; 水炙桑叶; 炙桑叶; 经霜桑叶; 老桑叶; 蜜炙桑叶; 霜桑叶; 鲜桑叶
+- **Aliases (alias_names_zh):** 冬桑叶 (dong sang ye); 干桑叶 (gan sang ye); 桑叶 (sang ye); 水炙桑叶 (shui zhi sang ye); 炙桑叶 (zhi sang ye); 经霜桑叶 (jing shuang sang ye); 老桑叶 (lao sang ye); 蜜炙桑叶 (mi zhi sang ye); 霜桑叶 (shuang sang ye); 鲜桑叶 (xian sang ye)
 - **Top symptom pairs (top_symptom_pairs):**
   - `頭痛` (headache) — lift 4.8, n 34
-- **Top formulas (top_formulas_zh):** 羚羊角散; 玉女煎; 代赈普济散; 真武丸
-- **Top patterns (top_patterns_zh):** 风温; 证型; 风温外袭肺卫; 风邪犯肺
+- **Top formulas (top_formulas_zh):** 羚羊角散 (ling yang jiao san, "Antelope Horn Powder"); 玉女煎 (yu nv jian, "Jade Maiden Decoction"); 代赈普济散 (dai zhen pu ji san, "Universal Relief Powder for Relief of the Poor"); 真武丸 (zhen wu wan, "True Warrior Pill")
+- **Top patterns (top_patterns_zh):** 风温 (feng wen, "wind-warmth"); 证型 (zheng xing, "pattern type"); 风温外袭肺卫 (feng wen wai xi fei wei, "wind-warmth externally attacking the lung defensive level"); 风邪犯肺 (feng xie fan fei, "wind pathogen attacking the lung")
 
 ### B10. oyster shell (牡蛎, muli)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 267
-- **Aliases (alias_names_zh):** 六味汤去萸加牡蛎; 左牡蛎; 左顾牡蛎; 牡蛎; 生左牡蛎; 生牡蛎; 盐水炒牡蛎; 醋牡蛎
+- **Aliases (alias_names_zh):** 六味汤去萸加牡蛎 (liu wei tang qu yu jia mu li); 左牡蛎 (zuo mu li); 左顾牡蛎 (zuo gu mu li); 牡蛎 (mu li); 生左牡蛎 (sheng zuo mu li); 生牡蛎 (sheng mu li); 盐水炒牡蛎 (yan shui chao mu li); 醋牡蛎 (cu mu li)
 - **Top symptom pairs (top_symptom_pairs):**
-  - `心悸` (palpitations)* — lift 3.65, n 25; formula `桂枝甘草龙骨牡蛎汤`; basis: "桂枝甘草龙骨牡蛎汤中牡蛎可镇惊安神，治疗心悸"
-  - `頭痛` (headache) — lift 3.21, n 22; formula `牡蛎散`; basis: "牡蛎为君药，重镇安神，头痛为肝阳上亢所致，牡蛎能平肝潜阳止痛。"
-- **Top formulas (top_formulas_zh):** 桂苓五味甘草汤; 玉女煎; 人参、莲肉、炙甘草、枸杞、沙蒺藜、云茯苓、左牡蛎、麦冬、熟五味子、炒枣仁、海参、大淡菜; 紫雪丹
-- **Top patterns (top_patterns_zh):** 证型; 防血溢; 甘苦合化阴气法; 肝风
+  - `心悸` (palpitations)* — lift 3.65, n 25; formula `桂枝甘草龙骨牡蛎汤` (gui zhi gan cao long gu mu li tang, "Cinnamon Twig, Licorice, Dragon Bone and Oyster Shell Decoction"); basis: "桂枝甘草龙骨牡蛎汤中牡蛎可镇惊安神，治疗心悸" — English (draft translation of the registry sentence, not advice): "In Gui Zhi Gan Cao Long Gu Mu Li Tang, Mu Li can calm fright and quiet the spirit, treating palpitations"
+  - `頭痛` (headache) — lift 3.21, n 22; formula `牡蛎散` (mu li san, "Oyster Shell Powder"); basis: "牡蛎为君药，重镇安神，头痛为肝阳上亢所致，牡蛎能平肝潜阳止痛。" — English (draft translation of the registry sentence, not advice): "Mu Li is the sovereign drug, heavily settling and quieting the spirit; headache is caused by liver yang rising; Mu Li can calm the liver, subdue yang and stop pain."
+- **Top formulas (top_formulas_zh):** 桂苓五味甘草汤 (gui ling wu wei gan cao tang, "Cinnamon Twig, Poria, Five Flavors and Licorice Decoction"); 玉女煎 (yu nv jian, "Jade Maiden Decoction"); 人参、莲肉、炙甘草、枸杞、沙蒺藜、云茯苓、左牡蛎、麦冬、熟五味子、炒枣仁、海参、大淡菜; 紫雪丹 (zi xue dan, "Purple Snow Elixir")
+- **Top patterns (top_patterns_zh):** 证型 (zheng xing, "pattern type"); 防血溢 (fang xue yi, "guard against blood overflow"); 甘苦合化阴气法 (gan ku he hua yin qi fa, "sweet and bitter combined transformation of yin qi method"); 肝风 (gan feng, "liver wind")
 
 ### B11. Dendrobium officinale stem (铁皮石斛, tiepishihu)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 226
-- **Aliases (alias_names_zh):** 加细子芩北沙参金石斛; 川石斛; 川金石斛; 整石斛; 真石斛; 石斛; 细川石斛; 金石斛; 金钗川石斛; 钗石斛
+- **Aliases (alias_names_zh):** 加细子芩北沙参金石斛 (jia xi zi qin bei sha shen jin shi hu); 川石斛 (chuan shi hu); 川金石斛 (chuan jin shi hu); 整石斛 (zheng shi hu); 真石斛 (zhen shi hu); 石斛 (shi hu); 细川石斛 (xi chuan shi hu); 金石斛 (jin shi hu); 金钗川石斛 (jin chai chuan shi hu); 钗石斛 (chai shi hu)
 - **Top symptom pairs (top_symptom_pairs):** none recorded in the registry
-- **Top formulas (top_formulas_zh):** 桂七味丸; 茯苓桂枝五味甘草汤; 桂苓五味甘草汤; 方名或空
-- **Top patterns (top_patterns_zh):** 证型; 养肺阴，清阳明; 金水同治; 阴液亏耗，血不养筋，血虚生热，筋热则酸，络热则痛
-- **Note (note_zh):** 庫內石斛屬統稱(川石斛/金石斛等),屬級合併
+- **Top formulas (top_formulas_zh):** 桂七味丸 (gui qi wei wan, "Cinnamon Seven-Ingredient Pill; as recorded"); 茯苓桂枝五味甘草汤 (fu ling gui zhi wu wei gan cao tang, "Poria, Cinnamon Twig, Schisandra and Licorice Decoction"); 桂苓五味甘草汤 (gui ling wu wei gan cao tang, "Cinnamon Twig, Poria, Five Flavors and Licorice Decoction"); 方名或空
+- **Top patterns (top_patterns_zh):** 证型 (zheng xing, "pattern type"); 养肺阴，清阳明 (yang fei yin qing yang ming, "nourish lung yin, clear yangming"); 金水同治 (jin shui tong zhi, "metal and water treated together"); 阴液亏耗，血不养筋，血虚生热，筋热则酸，络热则痛 (yin ye kui hao xue bu yang jin xue xu sheng re jin re ze suan luo re ze tong, "yin fluids depleted, blood failing to nourish the sinews, blood deficiency generating heat, sinew heat causing soreness, collateral heat causing pain")
+- **Note (note_zh):** 庫內石斛屬統稱(川石斛/金石斛等),屬級合併 — English (draft translation, awaiting expert review): "In the database, Shi Hu is a genus-level generic term (Chuan Shi Hu / Jin Shi Hu, etc.); merged at the genus level"
 
 ### B12. sour jujube seed (酸枣仁, suanzaoren)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 169
-- **Aliases (alias_names_zh):** 枣仁; 炒枣仁; 炒酸枣仁; 炙枣仁; 猪胆汁炒酸枣仁; 生枣仁; 红枣仁; 胆汁炒枣仁; 酸枣仁
+- **Aliases (alias_names_zh):** 枣仁 (zao ren); 炒枣仁 (chao zao ren); 炒酸枣仁 (chao suan zao ren); 炙枣仁 (zhi zao ren); 猪胆汁炒酸枣仁 (zhu dan zhi chao suan zao ren); 生枣仁 (sheng zao ren); 红枣仁 (hong zao ren); 胆汁炒枣仁 (dan zhi chao zao ren); 酸枣仁 (suan zao ren)
 - **Top symptom pairs (top_symptom_pairs):**
-  - `心悸` (palpitations)* — lift 6.69, n 29; formula `酸枣仁汤`; basis: "酸枣仁汤中酸枣仁养心宁神，以治心悸"
+  - `心悸` (palpitations)* — lift 6.69, n 29; formula `酸枣仁汤` (suan zao ren tang, "Jujube Seed Decoction"); basis: "酸枣仁汤中酸枣仁养心宁神，以治心悸" — English (draft translation of the registry sentence, not advice): "In Suan Zao Ren Tang, Suan Zao Ren nourishes the heart and calms the spirit, to treat palpitations"
   - `不欲飲食` (poor appetite) — lift 3.23, n 7
-- **Top formulas (top_formulas_zh):** 人参、莲肉、炙甘草、枸杞、沙蒺藜、云茯苓、左牡蛎、麦冬、熟五味子、炒枣仁、海参、大淡菜; 真武丸; 桂苓五味甘草汤; 六君子汤
-- **Top patterns (top_patterns_zh):** 证型; 心脾二经不足; 养血柔肝，而潜厥阳; 滋肾水以柔肝木，潜浮阳而安 心神
+- **Top formulas (top_formulas_zh):** 人参、莲肉、炙甘草、枸杞、沙蒺藜、云茯苓、左牡蛎、麦冬、熟五味子、炒枣仁、海参、大淡菜; 真武丸 (zhen wu wan, "True Warrior Pill"); 桂苓五味甘草汤 (gui ling wu wei gan cao tang, "Cinnamon Twig, Poria, Five Flavors and Licorice Decoction"); 六君子汤 (liu jun zi tang, "Six Gentlemen Decoction")
+- **Top patterns (top_patterns_zh):** 证型 (zheng xing, "pattern type"); 心脾二经不足 (xin pi er jing bu zu, "insufficiency of the heart and spleen meridians"); 养血柔肝，而潜厥阳 (yang xue rou gan er qian jue yang, "nourish blood and soften the liver, and subdue jue yang"); 滋肾水以柔肝木，潜浮阳而安 心神 (zi shen shui yi rou gan mu qian fu yang er an xin shen, "enrich kidney water to soften liver wood, subdue floating yang and calm the heart and spirit")
 
 ### B13. honeysuckle flower (金银花, jinyinhua)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 165
-- **Aliases (alias_names_zh):** 净银花; 剂银花; 济银花; 炒金银花; 炒银花; 蜜银花; 金银花; 银花
+- **Aliases (alias_names_zh):** 净银花 (jing yin hua); 剂银花 (ji yin hua); 济银花 (ji yin hua); 炒金银花 (chao jin yin hua); 炒银花 (chao yin hua); 蜜银花 (mi yin hua); 金银花 (jin yin hua); 银花 (yin hua)
 - **Top symptom pairs (top_symptom_pairs):** none recorded in the registry
-- **Top formulas (top_formulas_zh):** 代赈普济散; 羚羊角散; 玉女煎; 鲜生地 麦冬 知母 竹叶心 火麻仁 银花
-- **Top patterns (top_patterns_zh):** 证型; 少阳阳明之热毒; 风温; 气血两燔
+- **Top formulas (top_formulas_zh):** 代赈普济散 (dai zhen pu ji san, "Universal Relief Powder for Relief of the Poor"); 羚羊角散 (ling yang jiao san, "Antelope Horn Powder"); 玉女煎 (yu nv jian, "Jade Maiden Decoction"); 鲜生地 麦冬 知母 竹叶心 火麻仁 银花
+- **Top patterns (top_patterns_zh):** 证型 (zheng xing, "pattern type"); 少阳阳明之热毒 (shao yang yang ming zhi re du, "heat toxin of shaoyang and yangming"); 风温 (feng wen, "wind-warmth"); 气血两燔 (qi xue liang fan, "qi and blood both blazing")
 
 ### B14. goji berry (枸杞子, gouqizi)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 151
-- **Aliases (alias_names_zh):** 杞子; 枸杞; 枸杞子; 炒杞子; 炒甘杞子; 甘杞子
+- **Aliases (alias_names_zh):** 杞子 (qi zi); 枸杞 (gou qi); 枸杞子 (gou qi zi); 炒杞子 (chao qi zi); 炒甘杞子 (chao gan qi zi); 甘杞子 (gan qi zi)
 - **Top symptom pairs (top_symptom_pairs):**
   - `頭眩` (dizziness or vertigo)* — lift 3.62, n 7
   - `嘔吐` (vomiting) — lift 3.62, n 7
-- **Top formulas (top_formulas_zh):** 人参、莲肉、炙甘草、枸杞、沙蒺藜、云茯苓、左牡蛎、麦冬、熟五味子、炒枣仁、海参、大淡菜; 桂七味丸; 真武汤; 炒生地 蔓荆子 黄甘菊 茯苓 炒杞子 冬桑叶 炒丹皮 川斛
-- **Top patterns (top_patterns_zh):** 证型; 心脾二经不足; （肝肾虚内风动）; 肝阴虚
+- **Top formulas (top_formulas_zh):** 人参、莲肉、炙甘草、枸杞、沙蒺藜、云茯苓、左牡蛎、麦冬、熟五味子、炒枣仁、海参、大淡菜; 桂七味丸 (gui qi wei wan, "Cinnamon Seven-Ingredient Pill; as recorded"); 真武汤 (zhen wu tang, "True Warrior Decoction"); 炒生地 蔓荆子 黄甘菊 茯苓 炒杞子 冬桑叶 炒丹皮 川斛
+- **Top patterns (top_patterns_zh):** 证型 (zheng xing, "pattern type"); 心脾二经不足 (xin pi er jing bu zu, "insufficiency of the heart and spleen meridians"); （肝肾虚内风动） (gan shen xu nei feng dong, "(liver and kidney deficiency with internal wind stirring)"); 肝阴虚 (gan yin xu, "liver yin deficiency")
 
 ### B15. mint herb (薄荷, bohe)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 137
-- **Aliases (alias_names_zh):** 炒薄荷; 苏薄荷; 薄荷
+- **Aliases (alias_names_zh):** 炒薄荷 (chao bo he); 苏薄荷 (su bo he); 薄荷 (bo he)
 - **Top symptom pairs (top_symptom_pairs):**
   - `頭痛` (headache) — lift 4.27, n 15
-- **Top formulas (top_formulas_zh):** 代赈普济散; 羚羊角散; 辛温解散; 柴胡 薄荷 丹皮 郁金 山栀 神曲 广皮 茯苓 生姜
-- **Top patterns (top_patterns_zh):** 风温; 证型; 阳证阴脉; 风邪客于阳位
+- **Top formulas (top_formulas_zh):** 代赈普济散 (dai zhen pu ji san, "Universal Relief Powder for Relief of the Poor"); 羚羊角散 (ling yang jiao san, "Antelope Horn Powder"); 辛温解散; 柴胡 薄荷 丹皮 郁金 山栀 神曲 广皮 茯苓 生姜
+- **Top patterns (top_patterns_zh):** 风温 (feng wen, "wind-warmth"); 证型 (zheng xing, "pattern type"); 阳证阴脉 (yang zheng yin mai, "yang pattern with yin pulse"); 风邪客于阳位 (feng xie ke yu yang wei, "wind pathogen lodging in the yang position")
 
 ### B16. Chinese yam (山药, shanyao)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 134
-- **Aliases (alias_names_zh):** 山药; 干山药; 怀山药; 杯山药; 淮山药; 炒山药; 炒黄山药; 生山药
+- **Aliases (alias_names_zh):** 山药 (shan yao); 干山药 (gan shan yao); 怀山药 (huai shan yao); 杯山药 (bei shan yao); 淮山药 (huai shan yao); 炒山药 (chao shan yao); 炒黄山药 (chao huang shan yao); 生山药 (sheng shan yao)
 - **Top symptom pairs (top_symptom_pairs):** none recorded in the registry
-- **Top formulas (top_formulas_zh):** 六君子汤; 既济丹; 通补奇经丸; 仿金实无声议治
-- **Top patterns (top_patterns_zh):** 证型; 肺肾二经之不足; 养肺阴，清阳明; 证型未提及
+- **Top formulas (top_formulas_zh):** 六君子汤 (liu jun zi tang, "Six Gentlemen Decoction"); 既济丹 (ji ji dan, "Already-Interchanging Elixir"); 通补奇经丸 (tong bu qi jing wan, "Extraordinary-Vessel Unblocking and Tonifying Pill"); 仿金实无声议治
+- **Top patterns (top_patterns_zh):** 证型 (zheng xing, "pattern type"); 肺肾二经之不足 (fei shen er jing zhi bu zu, "insufficiency of the lung and kidney meridians"); 养肺阴，清阳明 (yang fei yin qing yang ming, "nourish lung yin, clear yangming"); 证型未提及 (zheng xing wei ti ji, "pattern type not mentioned")
 
 ### B17. jujube (大枣, dazao)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 134
-- **Aliases (alias_names_zh):** 大枣; 大红枣; 红枣; 肥大枣; 黑大枣
+- **Aliases (alias_names_zh):** 大枣 (da zao); 大红枣 (da hong zao); 红枣 (hong zao); 肥大枣 (fei da zao); 黑大枣 (hei da zao)
 - **Top symptom pairs (top_symptom_pairs):**
-  - `腹痛` (abdominal pain) — lift 4.07, n 14; formula `小建中汤`; basis: "小建中汤中大枣补中益气，以治腹痛"
+  - `腹痛` (abdominal pain) — lift 4.07, n 14; formula `小建中汤` (xiao jian zhong tang, "Minor Construct the Middle Decoction"); basis: "小建中汤中大枣补中益气，以治腹痛" — English (draft translation of the registry sentence, not advice): "In Xiao Jian Zhong Tang, Da Zao supplements the middle and boosts qi, to treat abdominal pain"
   - `嘔吐` (vomiting) — lift 3.49, n 6
-- **Top formulas (top_formulas_zh):** 小建中汤; 小柴胡汤; 桂枝汤; 桂枝加附子汤
-- **Top patterns (top_patterns_zh):** 证型未提及; 痰饮内阻; 太阳阳明为病; 气血两虚
+- **Top formulas (top_formulas_zh):** 小建中汤 (xiao jian zhong tang, "Minor Construct the Middle Decoction"); 小柴胡汤 (xiao chai hu tang, "Minor Bupleurum Decoction"); 桂枝汤 (gui zhi tang, "Cinnamon Twig Decoction"); 桂枝加附子汤 (gui zhi jia fu zi tang, "Cinnamon Twig Decoction plus Aconite")
+- **Top patterns (top_patterns_zh):** 证型未提及 (zheng xing wei ti ji, "pattern type not mentioned"); 痰饮内阻 (tan yin nei zu, "internal obstruction of phlegm-rheum"); 太阳阳明为病 (tai yang yang ming wei bing, "taiyang and yangming disease"); 气血两虚 (qi xue liang xu, "qi and blood both deficient")
 
 ### B18. villous amomum fruit (砂仁, sharen)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 122
-- **Aliases (alias_names_zh):** 原砂仁; 原粒砂仁; 大砂仁; 带壳砂仁; 整砂仁; 春砂仁; 炒砂仁; 砂仁; 缩砂仁; 除砂仁
+- **Aliases (alias_names_zh):** 原砂仁 (yuan sha ren); 原粒砂仁 (yuan li sha ren); 大砂仁 (da sha ren); 带壳砂仁 (dai ke sha ren); 整砂仁 (zheng sha ren); 春砂仁 (chun sha ren); 炒砂仁 (chao sha ren); 砂仁 (sha ren); 缩砂仁 (suo sha ren); 除砂仁 (chu sha ren)
 - **Top symptom pairs (top_symptom_pairs):**
   - `腹痛` (abdominal pain) — lift 6.39, n 20
-- **Top formulas (top_formulas_zh):** 六君子汤; 二陈汤; 细子芩 知母 苏梗 砂仁 橘红 当归 生白芍; 苓姜术桂汤
-- **Top patterns (top_patterns_zh):** 痰气郁于肝胃之络; 恶阻; 心肾不交; 证型
+- **Top formulas (top_formulas_zh):** 六君子汤 (liu jun zi tang, "Six Gentlemen Decoction"); 二陈汤 (er chen tang, "Two Aged [Herbs] Decoction"); 细子芩 知母 苏梗 砂仁 橘红 当归 生白芍; 苓姜术桂汤 (ling jiang zhu gui tang, "Poria, Ginger, Atractylodes and Cinnamon Decoction")
+- **Top patterns (top_patterns_zh):** 痰气郁于肝胃之络 (tan qi yu yu gan wei zhi luo, "phlegm and qi stagnating in the collaterals of liver and stomach"); 恶阻 (e zu, "aversion obstruction (morning sickness)"); 心肾不交 (xin shen bu jiao, "heart-kidney non-interaction"); 证型 (zheng xing, "pattern type")
 
 ### B19. codonopsis root (党参, dangshen)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 113
-- **Aliases (alias_names_zh):** 上党参; 上潞党参; 元米炒西党参; 党参; 奎党参; 文党参; 潞党参; 炒潞党参; 生潞党参; 西党参
+- **Aliases (alias_names_zh):** 上党参 (shang dang shen); 上潞党参 (shang lu dang shen); 元米炒西党参 (yuan mi chao xi dang shen); 党参 (dang shen); 奎党参 (kui dang shen); 文党参 (wen dang shen); 潞党参 (lu dang shen); 炒潞党参 (chao lu dang shen); 生潞党参 (sheng lu dang shen); 西党参 (xi dang shen)
 - **Top symptom pairs (top_symptom_pairs):**
   - `腹痛` (abdominal pain) — lift 3.11, n 9
-- **Top formulas (top_formulas_zh):** 六君子汤; 连理汤加味; 小柴胡汤加味; 少阴之阴已伤，阳明之邪不解
-- **Top patterns (top_patterns_zh):** 证型; 心脾两虚; 温养脾胃，抑木和中; 正虚邪伏募原，少阳枢机为病
+- **Top formulas (top_formulas_zh):** 六君子汤 (liu jun zi tang, "Six Gentlemen Decoction"); 连理汤加味 (lian li tang jia wei, "Lian Li Decoction with Added Ingredients"); 小柴胡汤加味 (xiao chai hu tang jia wei, "Minor Bupleurum Decoction with additions"); 少阴之阴已伤，阳明之邪不解
+- **Top patterns (top_patterns_zh):** 证型 (zheng xing, "pattern type"); 心脾两虚 (xin pi liang xu, "heart and spleen both deficient"); 温养脾胃，抑木和中 (wen yang pi wei yi mu he zhong, "warm and nourish spleen and stomach, restrain wood and harmonize the middle"); 正虚邪伏募原，少阳枢机为病 (zheng xu xie fu mu yuan shao yang shu ji wei bing, "righteous deficiency with pathogen hidden in the moyuan, shaoyang pivot diseased")
 
 ### B20. fresh reed rhizome (鲜芦根, xianlugen)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 103
-- **Aliases (alias_names_zh):** 姜汁拌芦根; 干芦根; 活水芦根; 活芦根; 白芦根; 芦根; 茅芦根; 鲜活水芦根; 鲜芦根
+- **Aliases (alias_names_zh):** 姜汁拌芦根 (jiang zhi ban lu gen); 干芦根 (gan lu gen); 活水芦根 (huo shui lu gen); 活芦根 (huo lu gen); 白芦根 (bai lu gen); 芦根 (lu gen); 茅芦根 (mao lu gen); 鲜活水芦根 (xian huo shui lu gen); 鲜芦根 (xian lu gen)
 - **Top symptom pairs (top_symptom_pairs):**
   - `頭痛` (headache) — lift 3.79, n 10
   - `煩躁` (irritability and restlessness)* — lift 3.03, n 4
-- **Top formulas (top_formulas_zh):** 千金苇茎汤; 西瓜衣 鲜芦根 苡仁 通草 煎送腊矾丸; 芦根 苡仁 桃仁 丝瓜子 葶苈 大枣; ['麻杏石甘汤', '清音汤', '小建中汤', '理肺', '外台茯苓饮']
-- **Top patterns (top_patterns_zh):** 证型; 肺痈; 风温; 上中湿热
+- **Top formulas (top_formulas_zh):** 千金苇茎汤 (qian jin wei jing tang, "Reed Rhizome Decoction from the Thousand Golden [Prescriptions]"); 西瓜衣 鲜芦根 苡仁 通草 煎送腊矾丸; 芦根 苡仁 桃仁 丝瓜子 葶苈 大枣; ['麻杏石甘汤', '清音汤', '小建中汤', '理肺', '外台茯苓饮']
+- **Top patterns (top_patterns_zh):** 证型 (zheng xing, "pattern type"); 肺痈 (fei yong, "lung abscess"); 风温 (feng wen, "wind-warmth"); 上中湿热 (shang zhong shi re, "damp-heat in the upper and middle jiaos")
 
 ### B21. lotus leaf (荷叶, heye)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 68
-- **Aliases (alias_names_zh):** 卷心荷叶; 卷荷叶; 嫩荷叶; 干荷叶; 苏薄荷叶; 荷叶; 薄荷叶; 金丝荷叶; 鲜荷叶; 鲜金丝荷叶
+- **Aliases (alias_names_zh):** 卷心荷叶 (juan xin he ye); 卷荷叶 (juan he ye); 嫩荷叶 (nen he ye); 干荷叶 (gan he ye); 苏薄荷叶 (su bo he ye); 荷叶 (he ye); 薄荷叶 (bo he ye); 金丝荷叶 (jin si he ye); 鲜荷叶 (xian he ye); 鲜金丝荷叶 (xian jin si he ye)
 - **Top symptom pairs (top_symptom_pairs):**
   - `頭痛` (headache) — lift 3.44, n 6
   - `嘔吐` (vomiting) — lift 3.44, n 3
-- **Top formulas (top_formulas_zh):** 辛温解散; 壮水柔肝，以熄风火; 干荷叶 薄荷 象贝 连翘 钩藤 生石膏末; 六味去萸加二至海参湘莲麦冬川斛
-- **Top patterns (top_patterns_zh):** 风邪客于阳位; 肝阳化火，上扰清空; 邪毒深居血分; 肝风
+- **Top formulas (top_formulas_zh):** 辛温解散; 壮水柔肝，以熄风火; 干荷叶 薄荷 象贝 连翘 钩藤 生石膏末; 六味去萸加二至海参湘莲麦冬川斛 (liu wei qu yu jia er zhi hai shen xiang lian mai dong chuan hu, "Six-Ingredient [Pill] without cornus, with Two Solstices [Herbs], sea cucumber, Hunan lotus seed, ophiopogon and Dendrobium; as recorded")
+- **Top patterns (top_patterns_zh):** 风邪客于阳位 (feng xie ke yu yang wei, "wind pathogen lodging in the yang position"); 肝阳化火，上扰清空 (gan yang hua huo shang rao qing kong, "liver yang transforming into fire, harassing the upper clear region"); 邪毒深居血分 (xie du shen ju xue fen, "pathogenic toxin deeply lodged in the blood level"); 肝风 (gan feng, "liver wind")
 
 ### B22. hawthorn fruit (山楂, shanzha)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 67
-- **Aliases (alias_names_zh):** 南山楂; 山楂; 炒山楂; 炒黑山楂
+- **Aliases (alias_names_zh):** 南山楂 (nan shan zha); 山楂 (shan zha); 炒山楂 (chao shan zha); 炒黑山楂 (chao hei shan zha)
 - **Top symptom pairs (top_symptom_pairs):**
   - `腹痛` (abdominal pain) — lift 10.48, n 18
   - `口燥渴` (dry-mouth-thirst) — lift 3.49, n 3
-- **Top formulas (top_formulas_zh):** 二陈汤; 川连 芦荟 莱菔子 炒山楂 广皮 川楝子 山栀 浓朴（姜汁炒） 青皮; 川芎 当归 肉桂 生艾 小茴 茯苓 生香附 南山楂 益母膏丸; 四物加乳、没，参、芍补脾，熟地、归身滋肾，黄柏、知母、麦冬清心，山楂、陈皮行滞，人乳、童便出入加减，独参汤，二陈加芩、楂、曲，小承气汤，蜜煎导，大承气汤
-- **Top patterns (top_patterns_zh):** 证型未提及; （大便闭郁热燥结）; 愁郁气血滞; 新产恶露瘀滞
-- **Caution (caution_zh):** 孕婦慎用
+- **Top formulas (top_formulas_zh):** 二陈汤 (er chen tang, "Two Aged [Herbs] Decoction"); 川连 芦荟 莱菔子 炒山楂 广皮 川楝子 山栀 浓朴（姜汁炒） 青皮; 川芎 当归 肉桂 生艾 小茴 茯苓 生香附 南山楂 益母膏丸; 四物加乳、没，参、芍补脾，熟地、归身滋肾，黄柏、知母、麦冬清心，山楂、陈皮行滞，人乳、童便出入加减，独参汤，二陈加芩、楂、曲，小承气汤，蜜煎导，大承气汤
+- **Top patterns (top_patterns_zh):** 证型未提及 (zheng xing wei ti ji, "pattern type not mentioned"); （大便闭郁热燥结） (da bian bi yu re zao jie, "(stool blocked and stagnant, with dry heat binding)"); 愁郁气血滞 (chou yu qi xue zhi, "sorrow and depression causing qi and blood stagnation"); 新产恶露瘀滞 (xin chan e lu yu zhi, "postpartum lochia stasis")
+- **Caution (caution_zh):** 孕婦慎用 — ⚠ English (draft translation, awaiting expert review): "use with caution in pregnancy"
 
 ### B23. cornelian cherry fruit (山茱萸, shanzhuyu)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 67
-- **Aliases (alias_names_zh):** 山茱萸; 山萸肉; 炒萸肉; 萸肉
+- **Aliases (alias_names_zh):** 山茱萸 (shan zhu yu); 山萸肉 (shan yu rou); 炒萸肉 (chao yu rou); 萸肉 (yu rou)
 - **Top symptom pairs (top_symptom_pairs):** none recorded in the registry
-- **Top formulas (top_formulas_zh):** 温胆汤; 枇杷叶 半夏 广橘红 青竹茹 茯苓 白粳米 桑叶 花粉 南沙参 川贝 杏仁 生甘草 熟地 牛膝 紫石英 泽泻 茯苓 川斛 沉香汁 萸肉 熟地 牡蛎 丹皮 山药 茯苓 川斛 泽泻 牛膝 玉竹 南沙参 白花粉 川贝 霍石斛 生甘草 桂枝汤去芍加茯苓杏仁 茯苓桂枝汤去芍加米仁 谷芽 半夏曲 广橘白 茯苓 宣木瓜 煨生姜 薄荷 象贝 桔梗 连轺 花粉 生草 桂苓五味甘草汤加紫衣胡桃肉 熟地 天冬 知母 茯神 麦冬 川斛; 桂苓五味甘草汤加胡桃肉; 六味去萸加 豆皮
-- **Top patterns (top_patterns_zh):** 证型; 肺肾二经之不足; 肝阴虚; 肾精损伤，收纳失职
+- **Top formulas (top_formulas_zh):** 温胆汤 (wen dan tang, "Gallbladder-Warming Decoction"); 枇杷叶 半夏 广橘红 青竹茹 茯苓 白粳米 桑叶 花粉 南沙参 川贝 杏仁 生甘草 熟地 牛膝 紫石英 泽泻 茯苓 川斛 沉香汁 萸肉 熟地 牡蛎 丹皮 山药 茯苓 川斛 泽泻 牛膝 玉竹 南沙参 白花粉 川贝 霍石斛 生甘草 桂枝汤去芍加茯苓杏仁 茯苓桂枝汤去芍加米仁 谷芽 半夏曲 广橘白 茯苓 宣木瓜 煨生姜 薄荷 象贝 桔梗 连轺 花粉 生草 桂苓五味甘草汤加紫衣胡桃肉 熟地 天冬 知母 茯神 麦冬 川斛; 桂苓五味甘草汤加胡桃肉 (gui ling wu wei gan cao tang jia hu tao rou, "Cinnamon Twig, Poria, Five Flavors and Licorice Decoction with Walnut"); 六味去萸加 豆皮 (liu wei qu yu jia dou pi, "Six-Ingredient [Pill] without cornus, with bean bark; as recorded")
+- **Top patterns (top_patterns_zh):** 证型 (zheng xing, "pattern type"); 肺肾二经之不足 (fei shen er jing zhi bu zu, "insufficiency of the lung and kidney meridians"); 肝阴虚 (gan yin xu, "liver yin deficiency"); 肾精损伤，收纳失职 (shen jing sun shang shou na shi zhi, "kidney essence damaged, containment failing")
 
 ### B24. gardenia fruit (栀子, zhizi)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 64
-- **Aliases (alias_names_zh):** 姜汁炒栀子; 山栀子; 栀子; 炒黑栀子; 焦栀子
+- **Aliases (alias_names_zh):** 姜汁炒栀子 (jiang zhi chao zhi zi); 山栀子 (shan zhi zi); 栀子 (zhi zi); 炒黑栀子 (chao hei zhi zi); 焦栀子 (jiao zhi zi)
 - **Top symptom pairs (top_symptom_pairs):**
   - `口燥渴` (dry-mouth-thirst) — lift 8.53, n 7
   - `煩躁` (irritability and restlessness)* — lift 3.66, n 3
-- **Top formulas (top_formulas_zh):** 小柴胡汤; 二陈汤; 生津甘露饮子; 四物汤加柴胡、葛根、升麻、甘草、栀子、黄芩、黄柏
-- **Top patterns (top_patterns_zh):** 清少阳为主; 燥热之气胜; 伏火; 瘅疟
+- **Top formulas (top_formulas_zh):** 小柴胡汤 (xiao chai hu tang, "Minor Bupleurum Decoction"); 二陈汤 (er chen tang, "Two Aged [Herbs] Decoction"); 生津甘露饮子 (sheng jin gan lu yin zi, "Fluid-Generating Sweet Dew Drink"); 四物汤加柴胡、葛根、升麻、甘草、栀子、黄芩、黄柏 (si wu tang jia chai hu, ge gen, sheng ma, gan cao, zhi zi, huang qin, huang bai, "Four-Substance Decoction with bupleurum, kudzu root, cimicifuga, licorice, gardenia, scutellaria and phellodendron")
+- **Top patterns (top_patterns_zh):** 清少阳为主 (qing shao yang wei zhu, "take clearing shaoyang as the main approach"); 燥热之气胜 (zao re zhi qi sheng, "dry-heat qi prevailing"); 伏火 (fu huo, "latent fire"); 瘅疟 (dan nüe, "dan malaria")
 
 ### B25. cistanche stem (肉苁蓉, roucongrong)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 54
-- **Aliases (alias_names_zh):** 咸苁蓉; 干苁蓉; 淡苁蓉; 肉苁蓉; 苁蓉; 鲜苁蓉
+- **Aliases (alias_names_zh):** 咸苁蓉 (xian cong rong); 干苁蓉 (gan cong rong); 淡苁蓉 (dan cong rong); 肉苁蓉 (rou cong rong); 苁蓉 (cong rong); 鲜苁蓉 (xian cong rong)
 - **Top symptom pairs (top_symptom_pairs):**
   - `頭眩` (dizziness or vertigo)* — lift 5.78, n 4
   - `腹痛` (abdominal pain) — lift 3.61, n 5
-- **Top formulas (top_formulas_zh):** 温胆汤; 小温中丸; 真武汤; 茯苓桂枝五味甘草汤加胡桃肉
-- **Top patterns (top_patterns_zh):** 证型; 中厥; 下焦痿; 心肾不交
+- **Top formulas (top_formulas_zh):** 温胆汤 (wen dan tang, "Gallbladder-Warming Decoction"); 小温中丸 (xiao wen zhong wan, "Minor Center-Warming Pill"); 真武汤 (zhen wu tang, "True Warrior Decoction"); 茯苓桂枝五味甘草汤加胡桃肉 (fu ling gui zhi wu wei gan cao tang jia hu tao rou, "Poria, Cinnamon Twig, Schisandra and Licorice Decoction plus Walnut Meat")
+- **Top patterns (top_patterns_zh):** 证型 (zheng xing, "pattern type"); 中厥 (zhong jue, "middle collapse"); 下焦痿 (xia jiao wei, "lower-jiao flaccidity"); 心肾不交 (xin shen bu jiao, "heart-kidney non-interaction")
 
 ### B26. dahurian angelica root (白芷, baizhi)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 53
-- **Aliases (alias_names_zh):** 白芷; 香白芷
+- **Aliases (alias_names_zh):** 白芷 (bai zhi); 香白芷 (xiang bai zhi)
 - **Top symptom pairs (top_symptom_pairs):**
   - `口燥渴` (dry-mouth-thirst) — lift 5.89, n 4
   - `頭痛` (headache) — lift 5.15, n 7
-- **Top formulas (top_formulas_zh):** 通圣散; 升麻汤; 生津甘露饮子; 四物汤加条芩、防风、荆芥、白芷、槐花，橡斗烧灰二钱七分
-- **Top patterns (top_patterns_zh):** 证型; 三阳合病; 邪处于中，阳气不司流行; 风中阳明经之表证
+- **Top formulas (top_formulas_zh):** 通圣散 (tong sheng san, "Universal Relief Powder"); 升麻汤 (sheng ma tang, "Cimicifuga Decoction"); 生津甘露饮子 (sheng jin gan lu yin zi, "Fluid-Generating Sweet Dew Drink"); 四物汤加条芩、防风、荆芥、白芷、槐花，橡斗烧灰二钱七分
+- **Top patterns (top_patterns_zh):** 证型 (zheng xing, "pattern type"); 三阳合病 (san yang he bing, "concurrent disease of the three yang"); 邪处于中，阳气不司流行 (xie chu yu zhong yang qi bu si liu xing, "pathogen situated in the middle, yang qi not governing circulation"); 风中阳明经之表证 (feng zhong yang ming jing zhi biao zheng, "exterior pattern of wind striking the yangming meridian")
 
 ### B27. lophatherum herb (淡竹叶, danzhuye)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 43
-- **Aliases (alias_names_zh):** 淡竹叶
+- **Aliases (alias_names_zh):** 淡竹叶 (dan zhu ye)
 - **Top symptom pairs (top_symptom_pairs):** none recorded in the registry
-- **Top formulas (top_formulas_zh):** 萆、淡竹叶、瞿麦、赤苓、细木通、蓄; 萆、淡竹叶、木通、赤苓、茵陈、海金沙、魏; 真武汤; 桂苓五味甘草汤
-- **Top patterns (top_patterns_zh):** 温病; 清少阳为主; （湿热）; 湿热
-- **Note (note_zh):** 庫內另見「竹葉」35 案(經典竹葉),基原有別未合併
+- **Top formulas (top_formulas_zh):** 萆、淡竹叶、瞿麦、赤苓、细木通、蓄; 萆、淡竹叶、木通、赤苓、茵陈、海金沙、魏; 真武汤 (zhen wu tang, "True Warrior Decoction"); 桂苓五味甘草汤 (gui ling wu wei gan cao tang, "Cinnamon Twig, Poria, Five Flavors and Licorice Decoction")
+- **Top patterns (top_patterns_zh):** 温病 (wen bing, "warm disease"); 清少阳为主 (qing shao yang wei zhu, "take clearing shaoyang as the main approach"); （湿热） (shi re, "(damp-heat)"); 湿热 (shi re, "damp-heat")
+- **Note (note_zh):** 庫內另見「竹葉」35 案(經典竹葉),基原有別未合併 — English (draft translation, awaiting expert review): "The database also shows 35 cases of 'Zhu Ye' (classical Zhu Ye); the botanical origin differs, so it was not merged"
 
 ### B28. fresh cogongrass rhizome (鲜白茅根, xianbaimaogen)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 42
-- **Aliases (alias_names_zh):** 加茅根; 白茅根; 茅根; 茅根汁; 茅根肉; 鲜茅根
+- **Aliases (alias_names_zh):** 加茅根 (jia mao gen); 白茅根 (bai mao gen); 茅根 (mao gen); 茅根汁 (mao gen zhi); 茅根肉 (mao gen rou); 鲜茅根 (xian mao gen)
 - **Top symptom pairs (top_symptom_pairs):**
   - `煩躁` (irritability and restlessness)* — lift 5.57, n 3
   - `頭痛` (headache) — lift 4.64, n 5
-- **Top formulas (top_formulas_zh):** 越婢加术汤，半夏泻心汤，苦辛淡法，越婢加术法，凉开膀胱法，大青龙汤，治上焦法，凉肺以开膀胱法，溢饮例; 竹叶石膏汤加味; 从阳疸例治之; 生津而不滋，化湿而不燥，清宣淡渗，通利三焦
-- **Top patterns (top_patterns_zh):** 风热袭入血分; 邪毒深居血分; 水气，湿中生热，酒毒，脾阳不醒; 暑湿化热，蕴蒸阳明之里
+- **Top formulas (top_formulas_zh):** 越婢加术汤，半夏泻心汤，苦辛淡法，越婢加术法，凉开膀胱法，大青龙汤，治上焦法，凉肺以开膀胱法，溢饮例; 竹叶石膏汤加味 (zhu ye shi gao tang jia wei, "Bamboo Leaf and Gypsum Decoction with Added Ingredients"); 从阳疸例治之; 生津而不滋，化湿而不燥，清宣淡渗，通利三焦
+- **Top patterns (top_patterns_zh):** 风热袭入血分 (feng re xi ru xue fen, "wind-heat invading the blood level"); 邪毒深居血分 (xie du shen ju xue fen, "pathogenic toxin deeply lodged in the blood level"); 水气，湿中生热，酒毒，脾阳不醒 (shui qi shi zhong sheng re jiu du pi yang bu xing, "water qi, heat arising within dampness, alcohol toxin, spleen yang failing to rouse"); 暑湿化热，蕴蒸阳明之里 (shu shi hua re yun zheng yang ming zhi li, "summer dampness transforming into heat, steaming the interior of yangming")
 
 ### B29. American ginseng (西洋参, xiyangshen)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 41
-- **Aliases (alias_names_zh):** 制西洋参; 西洋参
+- **Aliases (alias_names_zh):** 制西洋参 (zhi xi yang shen); 西洋参 (xi yang shen)
 - **Top symptom pairs (top_symptom_pairs):** none recorded in the registry
-- **Top formulas (top_formulas_zh):** 地黄饮子合竹沥饮化裁; 归脾汤法; 归脾法合滋肾丸; 生脉汤
-- **Top patterns (top_patterns_zh):** 阴液亏耗，血不养筋，血虚生热，筋热则酸，络热则痛; 阴分大伤，肝阳化风，痰热阻于廉泉; 三阴亏耗，脾胃生气受戕; 阴分素亏，君相之火内炽，逼冲任之血妄行，假肺胃为出路。肺受火刑，肺炎叶举，清肃之令，不得下行，颇虑血涌暴脱之险
+- **Top formulas (top_formulas_zh):** 地黄饮子合竹沥饮化裁 (di huang yin zi he zhu li yin hua cai, "Rehmannia Drink combined with Bamboo Sap Drink, modified"); 归脾汤法 (gui pi tang fa, "Spleen-Restoring Decoction method"); 归脾法合滋肾丸 (gui pi tang fa he zi shen wan, "Spleen-Restoring method combined with Kidney-Nourishing Pill"); 生脉汤 (sheng mai tang, "Pulse-Generating Decoction")
+- **Top patterns (top_patterns_zh):** 阴液亏耗，血不养筋，血虚生热，筋热则酸，络热则痛 (yin ye kui hao xue bu yang jin xue xu sheng re jin re ze suan luo re ze tong, "yin fluids depleted, blood failing to nourish the sinews, blood deficiency generating heat, sinew heat causing soreness, collateral heat causing pain"); 阴分大伤，肝阳化风，痰热阻于廉泉 (yin fen da shang gan yang hua feng tan re zu yu lian quan, "yin level greatly damaged, liver yang transforming into wind, phlegm heat obstructing the lianquan"); 三阴亏耗，脾胃生气受戕 (san yin kui hao pi wei sheng qi shou qiang, "three yin depleted, the generating qi of spleen and stomach harmed"); 阴分素亏，君相之火内炽，逼冲任之血妄行，假肺胃为出路。肺受火刑，肺炎叶举，清肃之令，不得下行，颇虑血涌暴脱之险 (yin fen su kui jun xiang zhi huo nei chi bi chong ren zhi xue wang xing jia fei wei wei chu lu fei shou huo xing fei yan ye ju qing su zhi ling bu de xia xing po lü xue yong bao tuo zhi xian, "the yin level habitually deficient, sovereign and minister fires blazing internally, forcing the blood of the chong and ren vessels to flow recklessly, borrowing the lung and stomach as an outlet. The lung suffers punishment by fire, the lung lobes are lifted, the command of clearing and descending cannot move downward, with much concern about the danger of blood gushing and sudden collapse")
 
 ### B30. tsaoko fruit (草果, caoguo)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 39
-- **Aliases (alias_names_zh):** 煨草果; 生草果; 草果; 草果仁
+- **Aliases (alias_names_zh):** 煨草果 (wei cao guo); 生草果 (sheng cao guo); 草果 (cao guo); 草果仁 (cao guo ren)
 - **Top symptom pairs (top_symptom_pairs):**
   - `腹痛` (abdominal pain) — lift 4.0, n 4
   - `心下痞` (epigastric stuffiness)* — lift 3.33, n 5
-- **Top formulas (top_formulas_zh):** 五积散; 劫法; 四苓加椒目 浓朴 益智 广皮白 三疟劫截; 真武汤
-- **Top patterns (top_patterns_zh):** 湿疟; 证型未提及; 证型; 脾寒厥
-- **Note (note_zh):** 2019 年公告新增
+- **Top formulas (top_formulas_zh):** 五积散 (wu ji san, "Five Accumulations Powder"); 劫法; 四苓加椒目 浓朴 益智 广皮白 三疟劫截; 真武汤 (zhen wu tang, "True Warrior Decoction")
+- **Top patterns (top_patterns_zh):** 湿疟 (shi nüe, "damp malaria"); 证型未提及 (zheng xing wei ti ji, "pattern type not mentioned"); 证型 (zheng xing, "pattern type"); 脾寒厥 (pi han jue, "spleen-cold collapse")
+- **Note (note_zh):** 2019 年公告新增 — English (draft translation, awaiting expert review): "New addition in the 2019 announcement"
 
 ### B31. Sichuan pepper (花椒, huajiao)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 38
-- **Aliases (alias_names_zh):** 川椒; 川花椒; 开口真川椒; 开口花椒; 炒川椒; 炒蜀椒; 炒黑川椒; 花椒; 蜀椒; 黑川椒
+- **Aliases (alias_names_zh):** 川椒 (chuan jiao); 川花椒 (chuan hua jiao); 开口真川椒 (kai kou zhen chuan jiao); 开口花椒 (kai kou hua jiao); 炒川椒 (chao chuan jiao); 炒蜀椒 (chao shu jiao); 炒黑川椒 (chao hei chuan jiao); 花椒 (hua jiao); 蜀椒 (shu jiao); 黑川椒 (hei chuan jiao)
 - **Top symptom pairs (top_symptom_pairs):**
-  - `嘔吐` (vomiting) — lift 18.47, n 9; formula `小柴胡汤`; basis: "川椒性温，味辛，能温中散寒，止呕逆，故可用于治疗呕吐。"
-  - `腹痛` (abdominal pain) — lift 11.29, n 11; formula `四逆散`; basis: "川椒性温，味辛，能温中散寒，止呕逆，故可用于治疗腹痛。"
-- **Top formulas (top_formulas_zh):** 温通络脉法; 苦辛热法; 桂枝黄连汤; 疏肝散
-- **Top patterns (top_patterns_zh):** 胃虚肝乘; 寒厥; 证型未提及; 肝厥
+  - `嘔吐` (vomiting) — lift 18.47, n 9; formula `小柴胡汤` (xiao chai hu tang, "Minor Bupleurum Decoction"); basis: "川椒性温，味辛，能温中散寒，止呕逆，故可用于治疗呕吐。" — English (draft translation of the registry sentence, not advice): "Chuan Jiao is warm in nature and pungent in flavor, can warm the middle and disperse cold, and stop vomiting and counterflow; therefore it can be used to treat vomiting."
+  - `腹痛` (abdominal pain) — lift 11.29, n 11; formula `四逆散` (si ni san, "Four Reversal Powder"); basis: "川椒性温，味辛，能温中散寒，止呕逆，故可用于治疗腹痛。" — English (draft translation of the registry sentence, not advice): "Chuan Jiao is warm in nature and pungent in flavor, can warm the middle and disperse cold, and stop vomiting and counterflow; therefore it can be used to treat abdominal pain."
+- **Top formulas (top_formulas_zh):** 温通络脉法; 苦辛热法; 桂枝黄连汤 (gui zhi huang lian tang, "Cinnamon Twig and Coptis Decoction"); 疏肝散 (shu gan san, "Liver-Soothing Powder")
+- **Top patterns (top_patterns_zh):** 胃虚肝乘 (wei xu gan cheng, "stomach deficiency with liver overacting"); 寒厥 (han jue, "cold collapse"); 证型未提及 (zheng xing wei ti ji, "pattern type not mentioned"); 肝厥 (gan jue, "liver collapse")
 
 ### B32. black sesame seed (黑芝麻, heizhima)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 31
-- **Aliases (alias_names_zh):** 三角胡麻; 大胡麻; 小胡麻; 炒小胡麻; 碧胡麻; 胡麻; 黑芝麻
+- **Aliases (alias_names_zh):** 三角胡麻 (san jiao hu ma); 大胡麻 (da hu ma); 小胡麻 (xiao hu ma); 炒小胡麻 (chao xiao hu ma); 碧胡麻 (bi hu ma); 胡麻 (hu ma); 黑芝麻 (hei zhi ma)
 - **Top symptom pairs (top_symptom_pairs):**
   - `頭痛` (headache) — lift 6.29, n 5
   - `心悸` (palpitations)* — lift 3.77, n 3
-- **Top formulas (top_formulas_zh):** 壮水柔肝，以熄风火; 定风珠; 大补阴汤; 盐水煮石决明三钱，经霜桑叶二钱，丹皮一钱，黑栀一钱，三角黑胡麻二钱，细生地三钱
-- **Top patterns (top_patterns_zh):** 麻风; 肝阳化火，上扰清空; 养血柔肝，而潜厥阳; 滋肾水以柔肝木，潜浮阳而安 心神
+- **Top formulas (top_formulas_zh):** 壮水柔肝，以熄风火; 定风珠 (ding feng zhu, "Wind-Settling Pearl"); 大补阴汤 (da bu yin tang, "Great Yin-Supplementing Decoction"); 盐水煮石决明三钱，经霜桑叶二钱，丹皮一钱，黑栀一钱，三角黑胡麻二钱，细生地三钱
+- **Top patterns (top_patterns_zh):** 麻风 (ma feng, "leprosy"); 肝阳化火，上扰清空 (gan yang hua huo shang rao qing kong, "liver yang transforming into fire, harassing the upper clear region"); 养血柔肝，而潜厥阳 (yang xue rou gan er qian jue yang, "nourish blood and soften the liver, and subdue jue yang"); 滋肾水以柔肝木，潜浮阳而安 心神 (zi shen shui yi rou gan mu qian fu yang er an xin shen, "enrich kidney water to soften liver wood, subdue floating yang and calm the heart and spirit")
 
 ### B33. perilla leaf (紫苏, zisu)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 29
-- **Aliases (alias_names_zh):** 紫苏; 紫苏叶; 苏叶
+- **Aliases (alias_names_zh):** 紫苏 (zi su); 紫苏叶 (zi su ye); 苏叶 (su ye)
 - **Top symptom pairs (top_symptom_pairs):**
   - `口燥渴` (dry-mouth-thirst) — lift 10.76, n 4
   - `頭痛` (headache) — lift 5.38, n 4
-- **Top formulas (top_formulas_zh):** 越婢加术汤，半夏泻心汤，苦辛淡法，越婢加术法，凉开膀胱法，大青龙汤，治上焦法，凉肺以开膀胱法，溢饮例; 麻黄加术汤; 老姜紫苏; 以黄芩 陈皮、木通各一钱五分。苏叶、麻黄、桂枝各一钱。生姜、黄连各五分。甘草二分。
-- **Top patterns (top_patterns_zh):** 三阳合病; 梅核气症; 水气，湿中生热，酒毒，脾阳不醒; 风湿
+- **Top formulas (top_formulas_zh):** 越婢加术汤，半夏泻心汤，苦辛淡法，越婢加术法，凉开膀胱法，大青龙汤，治上焦法，凉肺以开膀胱法，溢饮例; 麻黄加术汤 (ma huang jia zhu tang, "Ephedra Decoction plus Atractylodes"); 老姜紫苏; 以黄芩 陈皮、木通各一钱五分。苏叶、麻黄、桂枝各一钱。生姜、黄连各五分。甘草二分。
+- **Top patterns (top_patterns_zh):** 三阳合病 (san yang he bing, "concurrent disease of the three yang"); 梅核气症 (mei he qi zheng, "plum-pit qi pattern"); 水气，湿中生热，酒毒，脾阳不醒 (shui qi shi zhong sheng re jiu du pi yang bu xing, "water qi, heat arising within dampness, alcohol toxin, spleen yang failing to rouse"); 风湿 (feng shi, "wind-dampness")
 
 ### B34. mosla herb (香薷, xiangru)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 28
-- **Aliases (alias_names_zh):** 夏佐香薷; 细香薷; 陈香薷; 香薷
+- **Aliases (alias_names_zh):** 夏佐香薷 (xia zuo xiang ru); 细香薷 (xi xiang ru); 陈香薷 (chen xiang ru); 香薷 (xiang ru)
 - **Top symptom pairs (top_symptom_pairs):**
   - `口燥渴` (dry-mouth-thirst) — lift 13.93, n 5
   - `頭痛` (headache) — lift 8.36, n 6
-- **Top formulas (top_formulas_zh):** 细香薷 连轺 杏仁 飞滑石 橘红 川通; 杏仁桂枝汤去芍加茯苓; 五苓散; 黄连香薷饮加减
-- **Top patterns (top_patterns_zh):** 暑温伏邪; 法宜和之; 邪滞互郁，胃气不得下降; 外受风凉，内蕴伏暑，暑必夹湿，湿与滞阻，阳明为病
+- **Top formulas (top_formulas_zh):** 细香薷 连轺 杏仁 飞滑石 橘红 川通; 杏仁桂枝汤去芍加茯苓 (xing ren gui zhi tang qu shao jia fu ling, "Apricot Kernel Cinnamon Twig Decoction, removing Peony and adding Poria"); 五苓散 (wu ling san, "Five-Ingredient Powder with Poria"); 黄连香薷饮加减 (huang lian xiang ru yin jia jian, "Coptis and Elsholtzia Drink with Additions and Subtractions")
+- **Top patterns (top_patterns_zh):** 暑温伏邪 (shu wen fu xie, "summer-warmth latent pathogen"); 法宜和之 (fa yi he zhi, "the method should harmonize it"); 邪滞互郁，胃气不得下降 (xie zhi hu yu wei qi bu de xia jiang, "pathogen stagnating and mutually depressed, stomach qi unable to descend"); 外受风凉，内蕴伏暑，暑必夹湿，湿与滞阻，阳明为病 (wai shou feng liang nei yun fu shu shu bi jia shi shi yu zhi zu yang ming wei bing, "externally contracting wind-cold, internally containing latent summer heat; summer heat necessarily carries dampness; dampness and stagnation obstructing, with yangming becoming diseased")
 
 ### B35. chicken gizzard membrane (鸡内金, jineijin)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 22
-- **Aliases (alias_names_zh):** 炒鸡内金; 炙鸡内金; 炙鸡金; 鸡内金
+- **Aliases (alias_names_zh):** 炒鸡内金 (chao ji nei jin); 炙鸡内金 (zhi ji nei jin); 炙鸡金 (zhi ji jin); 鸡内金 (ji nei jin)
 - **Top symptom pairs (top_symptom_pairs):** none recorded in the registry
 - **Top formulas (top_formulas_zh):** 分消; 通阳; 栀楝萸连元胡乌药旋枳鸡金鳖甲茹橘苓夏等药; 顺气和中
-- **Top patterns (top_patterns_zh):** 疏补中焦; 暑热内着; 产后臌胀; 和胃醒脾
+- **Top patterns (top_patterns_zh):** 疏补中焦 (shu bu zhong jiao, "soothe and supplement the middle jiao"); 暑热内着 (shu re nei zhe, "summer heat internally retained"); 产后臌胀 (chan hou gu zhang, "postpartum abdominal distension"); 和胃醒脾 (he wei xing pi, "harmonize the stomach and rouse the spleen")
 
 ### B36. lily bulb (百合, baihe)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 21
-- **Aliases (alias_names_zh):** 川百合; 白百合; 百合; 苦百合
+- **Aliases (alias_names_zh):** 川百合 (chuan bai he); 白百合 (bai bai he); 百合 (bai he); 苦百合 (ku bai he)
 - **Top symptom pairs (top_symptom_pairs):** none recorded in the registry
-- **Top formulas (top_formulas_zh):** 百合地黄汤; 闭关静养; 虎潜意; 西洋参生黄 龙骨牡蛎玉竹百合甘草麦冬生苡仁生扁豆石斛木瓜桑叶蔗浆
-- **Top patterns (top_patterns_zh):** 养阳明之阴; 湿火; 证型; 百合病
+- **Top formulas (top_formulas_zh):** 百合地黄汤 (bai he di huang tang, "Lily and Rehmannia Decoction"); 闭关静养; 虎潜意; 西洋参生黄 龙骨牡蛎玉竹百合甘草麦冬生苡仁生扁豆石斛木瓜桑叶蔗浆
+- **Top patterns (top_patterns_zh):** 养阳明之阴 (yang yang ming zhi yin, "nourish the yin of yangming"); 湿火 (shi huo, "damp fire"); 证型 (zheng xing, "pattern type"); 百合病 (bai he bing, "lily disease")
 
 ### B37. radish seed (莱菔子, laifuzi)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 20
-- **Aliases (alias_names_zh):** 炒莱菔子; 莱菔子; 陈莱菔子
+- **Aliases (alias_names_zh):** 炒莱菔子 (chao lai fu zi); 莱菔子 (lai fu zi); 陈莱菔子 (chen lai fu zi)
 - **Top symptom pairs (top_symptom_pairs):** none recorded in the registry
-- **Top formulas (top_formulas_zh):** 川连 芦荟 莱菔子 炒山楂 广皮 川楝子 山栀 浓朴（姜汁炒） 青皮; 真武汤; 苦梗、莱菔子、白蔻仁、橘红、山栀仁、川芎、生姜、葱、莱菔子、蜂蜜、二陈汤加白术、旋复花、麦芽; 温药和之
-- **Top patterns (top_patterns_zh):** （大便闭郁热燥结）; 积痰郁滞于肺; 仿金匮痰饮之病; 湿郁化热
+- **Top formulas (top_formulas_zh):** 川连 芦荟 莱菔子 炒山楂 广皮 川楝子 山栀 浓朴（姜汁炒） 青皮; 真武汤 (zhen wu tang, "True Warrior Decoction"); 苦梗、莱菔子、白蔻仁、橘红、山栀仁、川芎、生姜、葱、莱菔子、蜂蜜、二陈汤加白术、旋复花、麦芽; 温药和之
+- **Top patterns (top_patterns_zh):** （大便闭郁热燥结） (da bian bi yu re zao jie, "(stool blocked and stagnant, with dry heat binding)"); 积痰郁滞于肺 (ji tan yu zhi yu fei, "accumulated phlegm stagnating in the lung"); 仿金匮痰饮之病 (fang jin kui tan yin zhi bing, "following the phlegm-rheum disease of the Jin Gui Yao Lue"); 湿郁化热 (shi yu hua re, "damp stagnation transforming into heat")
 
 ### B38. galangal rhizome (高良姜, gaoliangjiang)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 20
-- **Aliases (alias_names_zh):** 良姜; 高良姜
+- **Aliases (alias_names_zh):** 良姜 (liang jiang); 高良姜 (gao liang jiang)
 - **Top symptom pairs (top_symptom_pairs):** none recorded in the registry
 - **Top formulas (top_formulas_zh):** 通补脏腑之阳法; 苦辛热法; 通阳泄浊法; 和阳明兼驱浊阴法
-- **Top patterns (top_patterns_zh):** 脾寒厥; 阳虚损症; 肝厥; 宜急温之，兼与行太阴之湿
+- **Top patterns (top_patterns_zh):** 脾寒厥 (pi han jue, "spleen-cold collapse"); 阳虚损症 (yang xu sun zheng, "yang-deficiency damage pattern"); 肝厥 (gan jue, "liver collapse"); 宜急温之，兼与行太阴之湿 (yi ji wen zhi jian yu xing tai yin zhi shi, "warm it urgently, and also dispel the dampness of taiyin")
 
 ### B39. longan aril (龙眼肉, longyanrou)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 19
-- **Aliases (alias_names_zh):** 桂元肉; 桂圆肉; 龙眼肉
+- **Aliases (alias_names_zh):** 桂元肉 (gui yuan rou); 桂圆肉 (gui yuan rou); 龙眼肉 (long yan rou)
 - **Top symptom pairs (top_symptom_pairs):** none recorded in the registry
-- **Top formulas (top_formulas_zh):** 大补阴汤; 香砂枳术丸; 甘缓益虚; 阿魏丸（一名鳖甲丸）
-- **Top patterns (top_patterns_zh):** 心脾二经不足; 少阴肾真空虚; 证型; 无一非阴枯阳炽也，此肝火上冒耳，肺胃不降耳，此高年阴血槁枯，少阴肾气不摄，势欲为奔豚，风侵作咳身热，湿痰阴于中焦耳，营枯气阻胃痛，阴亏阳动失血，热伤气，作之咳，劳损嗽甚，气急
+- **Top formulas (top_formulas_zh):** 大补阴汤 (da bu yin tang, "Great Yin-Supplementing Decoction"); 香砂枳术丸 (xiang sha zhi zhu wan, "Costusroot, Amomum, Immature Orange and Atractylodes Pill"); 甘缓益虚; 阿魏丸（一名鳖甲丸） (a wei wan yi ming bie jia wan, "Asafoetida Pill (also named Turtle Shell Pill)")
+- **Top patterns (top_patterns_zh):** 心脾二经不足 (xin pi er jing bu zu, "insufficiency of the heart and spleen meridians"); 少阴肾真空虚 (shao yin shen zhen kong xu, "shaoyin kidney true emptiness and deficiency"); 证型 (zheng xing, "pattern type"); 无一非阴枯阳炽也，此肝火上冒耳，肺胃不降耳，此高年阴血槁枯，少阴肾气不摄，势欲为奔豚，风侵作咳身热，湿痰阴于中焦耳，营枯气阻胃痛，阴亏阳动失血，热伤气，作之咳，劳损嗽甚，气急 (wu yi fei yin ku yang chi ye ci gan huo shang mao er fei wei bu jiang er ci gao nian yin xue gao ku shao yin shen qi bu she shi yu wei ben tun feng qin zuo ke shen re shi tan yin yu zhong jiao er ying ku qi zu wei tong yin kui yang dong shi xue re shang qi zuo zhi ke lao sun sou shen qi ji, "there is nothing that is not yin withering and yang blazing; this is liver fire flaming upward; lung and stomach failing to descend; this is advanced age with yin blood dried up, shaoyin kidney qi failing to contain, with a tendency toward running-piglet; wind invasion causing cough and body heat; damp phlegm obscuring the middle jiao; ying withered and qi obstructed causing stomach pain; yin deficiency with yang stirring and blood loss; heat damaging qi; the resulting cough; overstrain with severe coughing; qi urgency")
 
 ### B40. longstamen onion bulb (薤白, xiebai) ⚠
 
 - ⚠ **Confidence: review** — English common name flagged for expert review (`confidence: "review"`).
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 18
-- **Aliases (alias_names_zh):** 薤白; 西薤白; 鲜薤白
+- **Aliases (alias_names_zh):** 薤白 (xie bai); 西薤白 (xi xie bai); 鲜薤白 (xian xie bai)
 - **Top symptom pairs (top_symptom_pairs):** none recorded in the registry
 - **Top formulas (top_formulas_zh):** 蒌薤旋赭杏贝栀苑兜铃海竹沥; 白虎法; 大剂清热涤痰药吞当归龙荟丸; 薤蒌枳杏旋赭橘半菀茹芦根蛤粉雪羹
-- **Top patterns (top_patterns_zh):** 胸脘清阳不运; 胸痹症; 感受金凉; 郁损
+- **Top patterns (top_patterns_zh):** 胸脘清阳不运 (xiong wan qing yang bu yun, "clear yang of the chest and epigastrium failing to move"); 胸痹症 (xiong bi zheng, "chest blockade pattern"); 感受金凉 (gan shou jin liang, "contracting metal coolness"); 郁损 (yu sun, "stagnation damage")
 
 ### B41. fingered citron (佛手, foshou)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 17
-- **Aliases (alias_names_zh):** 佛手; 佛手柑; 陈佛手; 鲜佛手
+- **Aliases (alias_names_zh):** 佛手 (fo shou); 佛手柑 (fo shou gan); 陈佛手 (chen fo shou); 鲜佛手 (xian fo shou)
 - **Top symptom pairs (top_symptom_pairs):**
   - `嘔吐` (vomiting) — lift 18.35, n 4
 - **Top formulas (top_formulas_zh):** 桂枝心、仙半夏、左金丸、栝蒌皮、陈皮、薤白头、云茯苓、大砂仁、金铃子、延胡索、枳实炭、炒谷麦芽、陈佛手、神仁丹; 炒白芍、金铃子、延胡索、云茯苓、仙半夏、陈广皮、栝蒌皮、薤白头、紫丹参、大砂仁、紫石英、陈佛手、炒谷麦芽; 开清阳而化浊阴，平肝气而化痰瘀; 化肝消毒汤、柴胡清肝汤、复元通气散、六味地黄汤、八珍汤、清肝活瘀汤、疏肝流气饮、舒郁涤痰汤、加味金铃子散
-- **Top patterns (top_patterns_zh):** 新寒外受，引动厥气上逆，食滞交阻中宫，胃气不得下降; 营血本虚，肝气肝阳上升，湿滞未楚，脾胃运化无权; 伏梁; 证型
+- **Top patterns (top_patterns_zh):** 新寒外受，引动厥气上逆，食滞交阻中宫，胃气不得下降 (xin han wai shou yin dong jue qi shang ni shi zhi jiao zu zhong gong wei qi bu de xia jiang, "new cold externally contracted, stirring jue qi upward, food stagnation obstructing the middle palace, stomach qi failing to descend"); 营血本虚，肝气肝阳上升，湿滞未楚，脾胃运化无权 (ying xue ben xu gan qi gan yang shang sheng shi zhi wei chu pi wei yun hua wu quan, "ying blood originally deficient, liver qi and liver yang rising, damp stagnation not yet cleared, spleen and stomach lacking the power of transformation"); 伏梁 (fu liang, "hidden beam"); 证型 (zheng xing, "pattern type")
 
 ### B42. pagoda tree flower (槐花, huaihua)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 16
-- **Aliases (alias_names_zh):** 槐花; 炒枯六味汤加柿饼炭炒槐花; 炒槐花; 炒黑槐花
+- **Aliases (alias_names_zh):** 槐花 (huai hua); 炒枯六味汤加柿饼炭炒槐花 (chao ku liu wei tang jia shi bing tan chao huai hua); 炒槐花 (chao huai hua); 炒黑槐花 (chao hei huai hua)
 - **Top symptom pairs (top_symptom_pairs):** none recorded in the registry
-- **Top formulas (top_formulas_zh):** 桂七味汤; 四物汤加条芩、防风、荆芥、白芷、槐花，橡斗烧灰二钱七分; 大黄酒浸九蒸九晒二两，木耳二两，槐花三两，郁李仁、皂角子、象牙屑、条芩各一两，血余灰、升麻、荆芥各五钱，为末，炼蜜丸，外以四物汤加蒲黄各一两为衣
-- **Top patterns (top_patterns_zh):** 湿火; 胃寒肠热; 清养肺肾，取金水相生之义; 属远血也
+- **Top formulas (top_formulas_zh):** 桂七味汤 (gui qi wei tang, "Seven-Ingredient Cinnamon Decoction"); 四物汤加条芩、防风、荆芥、白芷、槐花，橡斗烧灰二钱七分; 大黄酒浸九蒸九晒二两，木耳二两，槐花三两，郁李仁、皂角子、象牙屑、条芩各一两，血余灰、升麻、荆芥各五钱，为末，炼蜜丸，外以四物汤加蒲黄各一两为衣
+- **Top patterns (top_patterns_zh):** 湿火 (shi huo, "damp fire"); 胃寒肠热 (wei han chang re, "stomach cold and intestine heat"); 清养肺肾，取金水相生之义 (qing yang fei shen qu jin shui xiang sheng zhi yi, "clear and nourish lung and kidney, following the principle of metal and water generating each other"); 属远血也 (shu yuan xue ye, "it belongs to distant blood bleeding")
 
 ### B43. turmeric (姜黄, jianghuang)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 16
-- **Aliases (alias_names_zh):** 姜黄
+- **Aliases (alias_names_zh):** 姜黄 (jiang huang)
 - **Top symptom pairs (top_symptom_pairs):** none recorded in the registry
-- **Top formulas (top_formulas_zh):** 六味去萸加 豆皮; 建中汤; 姜黄; 大腹皮、茯苓皮、姜黄、苍术、浓朴、泽泻、木香、乌药、陈皮
-- **Top patterns (top_patterns_zh):** 纯阴之象; 邪退阴亏; 痰火症; 痰积下行
-- **Note (note_zh):** 2019 年公告新增;片薑黃(溫郁金)明確排除
+- **Top formulas (top_formulas_zh):** 六味去萸加 豆皮 (liu wei qu yu jia dou pi, "Six-Ingredient [Pill] without cornus, with bean bark; as recorded"); 建中汤 (jian zhong tang, "Center-Fortifying Decoction"); 姜黄; 大腹皮、茯苓皮、姜黄、苍术、浓朴、泽泻、木香、乌药、陈皮
+- **Top patterns (top_patterns_zh):** 纯阴之象 (chun yin zhi xiang, "pure yin appearance"); 邪退阴亏 (xie tui yin kui, "pathogen retreating, yin depleted"); 痰火症 (tan huo zheng, "phlegm fire pattern"); 痰积下行 (tan ji xia xing, "phlegm accumulation descending")
+- **Note (note_zh):** 2019 年公告新增;片薑黃(溫郁金)明確排除 — English (draft translation, awaiting expert review): "New addition in the 2019 announcement; Pian Jiang Huang (Wen Yu Jin) is explicitly excluded"
 
 ### B44. citron (香橼, xiangyuan)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 15
-- **Aliases (alias_names_zh):** 陈香橼; 陈香橼皮; 香橼皮
+- **Aliases (alias_names_zh):** 陈香橼 (chen xiang yuan); 陈香橼皮 (chen xiang yuan pi); 香橼皮 (xiang yuan pi)
 - **Top symptom pairs (top_symptom_pairs):** none recorded in the registry
-- **Top formulas (top_formulas_zh):** 葛仙翁颠倒木金散法加减; 青皮 郁金 蒲公英 香橼皮 制香附 川芎 枳壳 白芷 制半夏; 制半夏 白蒺藜 青皮 香附 枳壳 云茯苓 川贝母 香橼皮 郁金 砂仁; 制方
-- **Top patterns (top_patterns_zh):** 肝强土弱; 肝气失疏; 气郁; 湿食寒交阻不运
+- **Top formulas (top_formulas_zh):** 葛仙翁颠倒木金散法加减 (ge xian weng dian dao mu jin san fa jia jian, "Ge the Immortal's Inverted Wood-and-Metal Powder method, modified"); 青皮 郁金 蒲公英 香橼皮 制香附 川芎 枳壳 白芷 制半夏; 制半夏 白蒺藜 青皮 香附 枳壳 云茯苓 川贝母 香橼皮 郁金 砂仁; 制方
+- **Top patterns (top_patterns_zh):** 肝强土弱 (gan qiang tu ruo, "liver strong, earth weak"); 肝气失疏 (gan qi shi shu, "liver qi losing its free flow"); 气郁 (qi yu, "qi stagnation"); 湿食寒交阻不运 (shi shi han jiao zu bu yun, "dampness, food and cold mutually obstructing and failing to transport")
 
 ### B45. rice bean (赤小豆, chixiaodou)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 14
-- **Aliases (alias_names_zh):** 杜赤小豆; 赤小豆
+- **Aliases (alias_names_zh):** 杜赤小豆 (du chi xiao dou); 赤小豆 (chi xiao dou)
 - **Top symptom pairs (top_symptom_pairs):** none recorded in the registry
-- **Top formulas (top_formulas_zh):** 分消; 中下分消; 五虎汤; 麻黄连翘赤小豆汤
-- **Top patterns (top_patterns_zh):** 黄胆; 暑热内着; 气虚中满; 湿漫三焦
+- **Top formulas (top_formulas_zh):** 分消; 中下分消; 五虎汤 (wu hu tang, "Five Tigers Decoction"); 麻黄连翘赤小豆汤 (ma huang lian qiao chi xiao dou tang, "Ephedra, Forsythia and Adzuki Bean Decoction")
+- **Top patterns (top_patterns_zh):** 黄胆 (huang dan, "yellow jaundice"); 暑热内着 (shu re nei zhe, "summer heat internally retained"); 气虚中满 (qi xu zhong man, "qi deficiency with middle fullness"); 湿漫三焦 (shi man san jiao, "dampness spreading through the three jiaos")
 
 ### B46. Chinese dwarf cherry seed (郁李仁, yuliren)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 14
-- **Aliases (alias_names_zh):** 郁李仁
+- **Aliases (alias_names_zh):** 郁李仁 (yu li ren)
 - **Top symptom pairs (top_symptom_pairs):** none recorded in the registry
-- **Top formulas (top_formulas_zh):** 二陈汤加芩、连、白术、桃仁、郁李仁、泽泻; 小温中丸; 大黄酒浸九蒸九晒二两，木耳二两，槐花三两，郁李仁、皂角子、象牙屑、条芩各一两，血余灰、升麻、荆芥各五钱，为末，炼蜜丸，外以四物汤加蒲黄各一两为衣; 生津清热，下则存阴
-- **Top patterns (top_patterns_zh):** 胃气不降，肠中不通，腑失传导变化之司; 胃寒肠热; 证型未提及; 湿热
+- **Top formulas (top_formulas_zh):** 二陈汤加芩、连、白术、桃仁、郁李仁、泽泻 (er chen tang jia qin, lian, bai zhu, tao ren, yu li ren, ze xie, "Two Aged [Herbs] Decoction with scutellaria, coptis, atractylodes, peach kernel, Chinese dwarf cherry seed and alisma"); 小温中丸 (xiao wen zhong wan, "Minor Center-Warming Pill"); 大黄酒浸九蒸九晒二两，木耳二两，槐花三两，郁李仁、皂角子、象牙屑、条芩各一两，血余灰、升麻、荆芥各五钱，为末，炼蜜丸，外以四物汤加蒲黄各一两为衣; 生津清热，下则存阴
+- **Top patterns (top_patterns_zh):** 胃气不降，肠中不通，腑失传导变化之司 (wei qi bu jiang chang zhong bu tong fu shi chuan dao bian hua zhi si, "stomach qi not descending, the intestine not passing, the fu losing the office of transmission and transformation"); 胃寒肠热 (wei han chang re, "stomach cold and intestine heat"); 证型未提及 (zheng xing wei ti ji, "pattern type not mentioned"); 湿热 (shi re, "damp-heat")
 
 ### B47. Chinese raspberry fruit (覆盆子, fupenzi)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 13
-- **Aliases (alias_names_zh):** 覆盆子
+- **Aliases (alias_names_zh):** 覆盆子 (fu pen zi)
 - **Top symptom pairs (top_symptom_pairs):** none recorded in the registry
-- **Top formulas (top_formulas_zh):** 固本汤; 温胆汤
-- **Top patterns (top_patterns_zh):** 阴虚阳动; 下焦痿; 阴损; 气弱阳微，脾胃少于运化，湿郁生痰，致气机不能灵动
+- **Top formulas (top_formulas_zh):** 固本汤 (gu ben tang, "Origin-Securing Decoction"); 温胆汤 (wen dan tang, "Gallbladder-Warming Decoction")
+- **Top patterns (top_patterns_zh):** 阴虚阳动 (yin xu yang dong, "yin deficiency with yang stirring"); 下焦痿 (xia jiao wei, "lower-jiao flaccidity"); 阴损 (yin sun, "yin damage"); 气弱阳微，脾胃少于运化，湿郁生痰，致气机不能灵动 (qi ruo yang wei pi wei shao yu yun hua shi yu sheng tan zhi qi ji bu neng ling dong, "qi weak and yang faint, spleen and stomach deficient in transformation, damp stagnation generating phlegm, so the qi mechanism cannot move freely")
 
 ### B48. long pepper fruit (荜茇, biba)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 12
-- **Aliases (alias_names_zh):** 荜茇
+- **Aliases (alias_names_zh):** 荜茇 (bi ba)
 - **Top symptom pairs (top_symptom_pairs):** none recorded in the registry
 - **Top formulas (top_formulas_zh):** 吴萸、半夏、荜茇、淡干姜、生姜汁、广皮白、陈; 温之; 苦辛通法; 辛香流气法
-- **Top patterns (top_patterns_zh):** 胃阳式微; 浊阴上攻厥阴，克阳明; 里寒; 浊阴上攻
-- **Note (note_zh):** 2019 年公告新增;蓽撥併入
+- **Top patterns (top_patterns_zh):** 胃阳式微 (wei yang shi wei, "stomach yang declining"); 浊阴上攻厥阴，克阳明 (zhuo yin shang gong jue yin ke yang ming, "turbid yin attacking upward into jue yin, overcoming yangming"); 里寒 (li han, "interior cold"); 浊阴上攻 (zhuo yin shang gong, "turbid yin attacking upward")
+- **Note (note_zh):** 2019 年公告新增;蓽撥併入 — English (draft translation, awaiting expert review): "New addition in the 2019 announcement; Bi Ba was merged in"
 
 ### B49. field thistle herb (小蓟, xiaoji)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 11
-- **Aliases (alias_names_zh):** 小蓟; 炒小蓟
+- **Aliases (alias_names_zh):** 小蓟 (xiao ji); 炒小蓟 (chao xiao ji)
 - **Top symptom pairs (top_symptom_pairs):** none recorded in the registry
-- **Top formulas (top_formulas_zh):** 八味丸
-- **Top patterns (top_patterns_zh):** 酒后忿怒，瘀血痰饮，积于胸膈为病; 上焦热盛; 上盛下虚; 瘀血痰饮症
+- **Top formulas (top_formulas_zh):** 八味丸 (ba wei wan, "Eight-Ingredient Pill")
+- **Top patterns (top_patterns_zh):** 酒后忿怒，瘀血痰饮，积于胸膈为病 (jiu hou fen nu yu xue tan yin ji yu xiong ge wei bing, "after wine and anger, stasis blood and phlegm-rheum accumulating in the chest and diaphragm as disease"); 上焦热盛 (shang jiao re sheng, "heat flourishing in the upper jiao"); 上盛下虚 (shang sheng xia xu, "upper excess, lower deficiency"); 瘀血痰饮症 (yu xue tan yin zheng, "blood stasis and phlegm-rheum pattern")
 
 ### B50. Chinese olive (青果, qingguo)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 10
-- **Aliases (alias_names_zh):** 藏青果; 青果; 鲜青果
+- **Aliases (alias_names_zh):** 藏青果 (zang qing guo); 青果 (qing guo); 鲜青果 (xian qing guo)
 - **Top symptom pairs (top_symptom_pairs):**
   - `頭痛` (headache) — lift 11.7, n 3
   - `咽痛` (sore throat)* — lift 7.8, n 4
-- **Top formulas (top_formulas_zh):** 活水芦根，生冬瓜子，生苡仁杵，川贝母杵，南花粉，花麦冬，姜炒枯芩，旋复花绢包，连皮荸荠，连皮北梨，鲜青果，连核杵，生蛤壳，海浮石; 整肃肺胃方，凉肾舒肝法; 当归龙荟丸; 西洋参 麦冬 甘草 青果 六味丸
-- **Top patterns (top_patterns_zh):** 培土生金，养肺化痰; 阴虚肝阳偏盛; 痰湿为窠巢，阴亏阳扰; 热伏厥阴，误治而肺亦壅塞
+- **Top formulas (top_formulas_zh):** 活水芦根，生冬瓜子，生苡仁杵，川贝母杵，南花粉，花麦冬，姜炒枯芩，旋复花绢包，连皮荸荠，连皮北梨，鲜青果，连核杵，生蛤壳，海浮石; 整肃肺胃方，凉肾舒肝法; 当归龙荟丸 (dang gui long hui wan, "Angelica, Dragon's Resin and Aloe Pill"); 西洋参 麦冬 甘草 青果 六味丸
+- **Top patterns (top_patterns_zh):** 培土生金，养肺化痰 (pei tu sheng jin yang fei hua tan, "fortify earth to generate metal, nourish the lung and transform phlegm"); 阴虚肝阳偏盛 (yin xu gan yang pian sheng, "yin deficiency with relatively exuberant liver yang"); 痰湿为窠巢，阴亏阳扰 (tan shi wei ke chao yin kui yang rao, "damp phlegm as a nest, with yin deficiency and yang disturbance"); 热伏厥阴，误治而肺亦壅塞 (re fu jue yin wu zhi er fei yi yong se, "heat lodged in jue yin, and erroneous treatment causing the lung also to be blocked")
 
 ### B51. dandelion (蒲公英, pugongying)
 
 - **Tier:** B — preliminary fingerprint (初步指紋)
 - **support_n:** 10
-- **Aliases (alias_names_zh):** 蒲公英
+- **Aliases (alias_names_zh):** 蒲公英 (pu gong ying)
 - **Top symptom pairs (top_symptom_pairs):** none recorded in the registry
-- **Top formulas (top_formulas_zh):** 白虎汤去米草加生地蒲公英益母草黄柏木瓜丝瓜络薏苡; 加味神效栝蒌散; 大栝蒌四钱，当归尾二钱，甘草节、蒲公英、贝母、连翘各一钱二分，青皮、柴胡各八分，橘叶五片; 青皮 郁金 蒲公英 香橼皮 制香附 川芎 枳壳 白芷 制半夏
-- **Top patterns (top_patterns_zh):** 乳岩; 肝胃之火素盛，热复侵荣; 已成脓; 证型未提及
+- **Top formulas (top_formulas_zh):** 白虎汤去米草加生地蒲公英益母草黄柏木瓜丝瓜络薏苡 (bai hu tang qu mi cao jia sheng di pu gong ying yi mu cao huang bai mu gua si gua luo yi yi, "White Tiger Decoction, removing rice and licorice, adding Rehmannia, Dandelion, Motherwort, Phellodendron, Chaenomeles, Loofah Sinew, and Coix"); 加味神效栝蒌散 (jia wei shen xiao gua lou san, "Augmented Miraculous Trichosanthes Powder"); 大栝蒌四钱，当归尾二钱，甘草节、蒲公英、贝母、连翘各一钱二分，青皮、柴胡各八分，橘叶五片; 青皮 郁金 蒲公英 香橼皮 制香附 川芎 枳壳 白芷 制半夏
+- **Top patterns (top_patterns_zh):** 乳岩 (ru yan, "breast rock"); 肝胃之火素盛，热复侵荣 (gan wei zhi huo su sheng re fu qin rong, "the fire of liver and stomach habitually exuberant, with heat again invading the ying level"); 已成脓 (yi cheng nong, "already formed pus"); 证型未提及 (zheng xing wei ti ji, "pattern type not mentioned")
 
 ## Tier C — scarce (記錄稀缺) — 17 substances
 
@@ -874,129 +876,129 @@ revised after expert review.
 
 - **Tier:** C — scarce (記錄稀缺)
 - **support_n:** 9
-- **Aliases (alias_names_zh):** 桑椹子
+- **Aliases (alias_names_zh):** 桑椹子 (sang shen zi)
 - **Top symptom pairs (top_symptom_pairs):**
   - `頭眩` (dizziness or vertigo)* — lift 26.0, n 3
-- **Top formulas (top_formulas_zh):** 真元饮; 栝蒌桂枝汤; 旋复花汤; 宜通补阳明，舒筋养血
-- **Top patterns (top_patterns_zh):** 下焦痿; 肾阴亏虚，心肾不交; 肝气失疏; 湿痰素盛
+- **Top formulas (top_formulas_zh):** 真元饮 (zhen yuan yin, "True Origin Drink"); 栝蒌桂枝汤 (gua lou gui zhi tang, "Trichosanthes Cinnamon Twig Decoction"); 旋复花汤 (xuan fu hua tang, "Inula Decoction"); 宜通补阳明，舒筋养血
+- **Top patterns (top_patterns_zh):** 下焦痿 (xia jiao wei, "lower-jiao flaccidity"); 肾阴亏虚，心肾不交 (shen yin kui xu xin shen bu jiao, "kidney yin deficiency with heart-kidney non-interaction"); 肝气失疏 (gan qi shi shu, "liver qi losing its free flow"); 湿痰素盛 (shi tan su sheng, "habitual abundance of damp phlegm")
 
 ### C02. cassia seed (决明子, juemingzi)
 
 - **Tier:** C — scarce (記錄稀缺)
 - **support_n:** 8
-- **Aliases (alias_names_zh):** 决明子; 草决明
+- **Aliases (alias_names_zh):** 决明子 (jue ming zi); 草决明 (cao jue ming)
 - **Top symptom pairs (top_symptom_pairs):** none recorded in the registry
 - **Top formulas (top_formulas_zh):** 芩连栀楝滑石丹皮砂仁延胡楂曲银花草决明; 炒川连、炒白芍、白头翁、北秦皮、赤茯苓、枳壳、青木香、草决明、炒驴胶、荆芥炭、通草、荷叶
-- **Top patterns (top_patterns_zh):** 化浊熄肝; 风温; 木火上郁; 中厥
-- **Caution (caution_zh):** 便溏者慎用
+- **Top patterns (top_patterns_zh):** 化浊熄肝 (hua zhuo xi gan, "transform turbidity and calm the liver"); 风温 (feng wen, "wind-warmth"); 木火上郁 (mu huo shang yu, "wood fire stagnating upward"); 中厥 (zhong jue, "middle collapse")
+- **Caution (caution_zh):** 便溏者慎用 — ⚠ English (draft translation, awaiting expert review): "use with caution in those with loose stools"
 
 ### C03. pagoda tree flower bud (槐米, huaimi)
 
 - **Tier:** C — scarce (記錄稀缺)
 - **support_n:** 7
-- **Aliases (alias_names_zh):** 净槐米; 槐米; 炒槐米; 黑槐米
+- **Aliases (alias_names_zh):** 净槐米 (jing huai mi); 槐米 (huai mi); 炒槐米 (chao huai mi); 黑槐米 (hei huai mi)
 - **Top symptom pairs (top_symptom_pairs):** none recorded in the registry
 - **Top formulas (top_formulas_zh):** 茅术 川连 黄芩 浓朴 地榆 槐米; 补中益气，育阴清化; 调益气阴，清化湿热
-- **Top patterns (top_patterns_zh):** 湿热; 气虚，阴虚湿热下注，大肠不清; 气阴两虚，大肠湿热留恋; 气弱阳微，脾胃少于运化，湿郁生痰，致气机不能灵动
+- **Top patterns (top_patterns_zh):** 湿热 (shi re, "damp-heat"); 气虚，阴虚湿热下注，大肠不清 (qi xu yin xu shi re xia zhu da chang bu qing, "qi deficiency; yin deficiency with damp-heat pouring downward; large intestine not clear"); 气阴两虚，大肠湿热留恋 (qi yin liang xu da chang shi re liu lian, "qi and yin both deficient, damp-heat lingering in the large intestine"); 气弱阳微，脾胃少于运化，湿郁生痰，致气机不能灵动 (qi ruo yang wei pi wei shao yu yun hua shi yu sheng tan zhi qi ji bu neng ling dong, "qi weak and yang faint, spleen and stomach deficient in transformation, damp stagnation generating phlegm, so the qi mechanism cannot move freely")
 
 ### C04. kelp (昆布, kunbu)
 
 - **Tier:** C — scarce (記錄稀缺)
 - **support_n:** 6
-- **Aliases (alias_names_zh):** 昆布; 淡昆布
+- **Aliases (alias_names_zh):** 昆布 (kun bu); 淡昆布 (dan kun bu)
 - **Top symptom pairs (top_symptom_pairs):** none recorded in the registry
 - **Top formulas (top_formulas_zh):** 柴胡、当归、连翘、黄芩、黄连、牛蒡、三棱、桔梗、花粉、红花十余剂，黄连、海藻、昆布、干葛、石膏、山栀、龙胆、连翘、花粉为丸，六味地黄丸; 橘核、昆布各四两，川椒、山栀子炒黑，山楂核各二两，柴胡、小茴香各一两，哺鸡子壳三两，曲糊为丸
-- **Top patterns (top_patterns_zh):** 肝肾虚热; 痰气结聚; 气瘿; 疟疾
+- **Top patterns (top_patterns_zh):** 肝肾虚热 (gan shen xu re, "liver and kidney deficiency heat"); 痰气结聚 (tan qi jie ju, "phlegm and qi binding and accumulating"); 气瘿 (qi ying, "qi goiter"); 疟疾 (nüe ji, "malaria")
 
 ### C05. sword bean (刀豆, daodou)
 
 - **Tier:** C — scarce (記錄稀缺)
 - **support_n:** 5
-- **Aliases (alias_names_zh):** 刀豆子; 磨刀豆子
+- **Aliases (alias_names_zh):** 刀豆子 (dao dou zi); 磨刀豆子 (mo dao dou zi)
 - **Top symptom pairs (top_symptom_pairs):** none recorded in the registry
-- **Top formulas (top_formulas_zh):** 葛仙翁颠倒木金散法加减; 指迷茯苓
-- **Top patterns (top_patterns_zh):** 气郁; 暑湿热秽浊之气
+- **Top formulas (top_formulas_zh):** 葛仙翁颠倒木金散法加减 (ge xian weng dian dao mu jin san fa jia jian, "Ge the Immortal's Inverted Wood-and-Metal Powder method, modified"); 指迷茯苓 (zhi mi fu ling, "as recorded: Zhi Mi [Wan] with Poria; name truncated in the registry")
+- **Top patterns (top_patterns_zh):** 气郁 (qi yu, "qi stagnation"); 暑湿热秽浊之气 (shu shi re hui zhuo zhi qi, "summer-damp heat and foul turbid qi")
 
 ### C06. nutmeg (肉豆蔻, roudoukou)
 
 - **Tier:** C — scarce (記錄稀缺)
 - **support_n:** 3
-- **Aliases (alias_names_zh):** 肉豆蔻
+- **Aliases (alias_names_zh):** 肉豆蔻 (rou dou kou)
 - **Top symptom pairs (top_symptom_pairs):** none recorded in the registry
-- **Top formulas (top_formulas_zh):** 苓姜术桂汤; 参苓白术散
-- **Top patterns (top_patterns_zh):** 产中劳力以伤其胃; 寒湿之痰凝滞
+- **Top formulas (top_formulas_zh):** 苓姜术桂汤 (ling jiang zhu gui tang, "Poria, Ginger, Atractylodes and Cinnamon Decoction"); 参苓白术散 (shen ling bai zhu san, "Ginseng, Poria and Atractylodes Macrocephala Powder")
+- **Top patterns (top_patterns_zh):** 产中劳力以伤其胃 (chan zhong lao li yi shang qi wei, "overexertion during childbirth harming the stomach"); 寒湿之痰凝滞 (han shi zhi tan ning zhi, "cold-damp phlegm congealing and stagnating")
 
 ### C07. boat-fruited sterculia seed (胖大海, pangdahai)
 
 - **Tier:** C — scarce (記錄稀缺)
 - **support_n:** 3
-- **Aliases (alias_names_zh):** 胖大海
+- **Aliases (alias_names_zh):** 胖大海 (pang da hai)
 - **Top symptom pairs (top_symptom_pairs):** none recorded in the registry
 - **Top formulas (top_formulas_zh):** none recorded in the registry
-- **Top patterns (top_patterns_zh):** 风邪犯肺; 清燥以育阴; 阴虚
-- **Caution (caution_zh):** 便溏者慎用
+- **Top patterns (top_patterns_zh):** 风邪犯肺 (feng xie fan fei, "wind pathogen attacking the lung"); 清燥以育阴 (qing zao yi yu yin, "clear dryness to nurture yin"); 阴虚 (yin xu, "yin deficiency")
+- **Caution (caution_zh):** 便溏者慎用 — ⚠ English (draft translation, awaiting expert review): "use with caution in those with loose stools"
 
 ### C08. Siberian Solomon's seal rhizome (黄精, huangjing)
 
 - **Tier:** C — scarce (記錄稀缺)
 - **support_n:** 3
-- **Aliases (alias_names_zh):** 制黄精; 黄精
+- **Aliases (alias_names_zh):** 制黄精 (zhi huang jing); 黄精 (huang jing)
 - **Top symptom pairs (top_symptom_pairs):** none recorded in the registry
 - **Top formulas (top_formulas_zh):** 若内伤累及于肺而致咳者; 甘缓益虚
-- **Top patterns (top_patterns_zh):** 证型; 阴液亏耗，虚火上炎
+- **Top patterns (top_patterns_zh):** 证型 (zheng xing, "pattern type"); 阴液亏耗，虚火上炎 (yin ye kui hao xu huo shang yan, "yin fluids depleted, deficient fire flaming upward")
 
 ### C09. astragalus root (黄芪, huangqi)
 
 - **Tier:** C — scarce (記錄稀缺)
 - **support_n:** 3
-- **Aliases (alias_names_zh):** 黄芪
+- **Aliases (alias_names_zh):** 黄芪 (huang qi)
 - **Top symptom pairs (top_symptom_pairs):** none recorded in the registry
-- **Top formulas (top_formulas_zh):** 归脾汤去木香，及大补丸煎; 补中益气汤; 补中益气及地黄丸
-- **Top patterns (top_patterns_zh):** 神消于上精消于下; 气虚; 宜补中益气以滋化源
+- **Top formulas (top_formulas_zh):** 归脾汤去木香，及大补丸煎 (gui pi tang qu mu xiang, ji da bu wan jian, "Spleen-Restoring Decoction without costusroot, and Great Supplementing Pill decoction"); 补中益气汤 (bu zhong yi qi tang, "Center-Supplementing Qi-Boosting Decoction"); 补中益气及地黄丸
+- **Top patterns (top_patterns_zh):** 神消于上精消于下 (shen xiao yu shang jing xiao yu xia, "spirit wasting above and essence wasting below"); 气虚 (qi xu, "qi deficiency"); 宜补中益气以滋化源 (yi bu zhong yi qi yi zi hua yuan, "supplement the middle and boost qi to nourish the source of transformation")
 
 ### C10. saffron (西红花, xihonghua)
 
 - **Tier:** C — scarce (記錄稀缺)
 - **support_n:** 3
-- **Aliases (alias_names_zh):** 藏红花
+- **Aliases (alias_names_zh):** 藏红花 (zang hong hua)
 - **Top symptom pairs (top_symptom_pairs):** none recorded in the registry
 - **Top formulas (top_formulas_zh):** 藿香梗 仙半夏 姜川连 两头尖 淡吴萸 赤茯苓 枳实炭 延胡索 生蒲黄 藏红花 五灵脂 福泽泻 荸荠梗 滋肾通关丸; 和营去瘀，化湿通络
-- **Top patterns (top_patterns_zh):** 通阴络法; 病本湿温，寒凉郁遏，湿浊阻于中宫，旧瘀积于下焦; 蕴湿凝结厥阴之络，营卫不从，缠绵之症
-- **Note (note_zh):** 2019 年公告新增;藏紅花併入
+- **Top patterns (top_patterns_zh):** 通阴络法 (tong yin luo fa, "method for unblocking the yin collaterals"); 病本湿温，寒凉郁遏，湿浊阻于中宫，旧瘀积于下焦 (bing ben shi wen han liang yu e shi zhuo zu yu zhong gong jiu yu ji yu xia jiao, "the root of the disease is damp-warmth; cold and cooling suppressing it; turbid damp obstructing the middle palace; old stasis accumulating in the lower jiao"); 蕴湿凝结厥阴之络，营卫不从，缠绵之症 (yun shi ning jie jue yin zhi luo ying wei bu cong chan mian zhi zheng, "accumulated dampness congealing in the jue yin collaterals, ying and wei not following, a lingering pattern")
+- **Note (note_zh):** 2019 年公告新增;藏紅花併入 — English (draft translation, awaiting expert review): "New addition in the 2019 announcement; Zang Hong Hua was merged in"
 
 ### C11. star anise (八角茴香, bajiaohuixiang)
 
 - **Tier:** C — scarce (記錄稀缺)
 - **support_n:** 2
-- **Aliases (alias_names_zh):** 大茴香
+- **Aliases (alias_names_zh):** 大茴香 (da hui xiang)
 - **Top symptom pairs (top_symptom_pairs):** none recorded in the registry
 - **Top formulas (top_formulas_zh):** none recorded in the registry
-- **Top patterns (top_patterns_zh):** 下焦痿; 证型
+- **Top patterns (top_patterns_zh):** 下焦痿 (xia jiao wei, "lower-jiao flaccidity"); 证型 (zheng xing, "pattern type")
 
 ### C12. purslane herb (马齿苋, machixian)
 
 - **Tier:** C — scarce (記錄稀缺)
 - **support_n:** 2
-- **Aliases (alias_names_zh):** 马齿苋
+- **Aliases (alias_names_zh):** 马齿苋 (ma chi xian)
 - **Top symptom pairs (top_symptom_pairs):** none recorded in the registry
-- **Top formulas (top_formulas_zh):** 羚羊角散; 育阴化疠汤
-- **Top patterns (top_patterns_zh):** 毒疠; 阴虚湿热
+- **Top formulas (top_formulas_zh):** 羚羊角散 (ling yang jiao san, "Antelope Horn Powder"); 育阴化疠汤 (yu yin hua li tang, "Yin-Nourishing and Leprosy-Transforming Decoction")
+- **Top patterns (top_patterns_zh):** 毒疠 (du li, "toxic pestilence"); 阴虚湿热 (yin xu shi re, "yin deficiency with damp-heat")
 
 ### C13. black pepper (黑胡椒, heihujiao)
 
 - **Tier:** C — scarce (記錄稀缺)
 - **support_n:** 2
-- **Aliases (alias_names_zh):** 白胡椒; 胡椒
+- **Aliases (alias_names_zh):** 白胡椒 (bai hu jiao); 胡椒 (hu jiao)
 - **Top symptom pairs (top_symptom_pairs):** none recorded in the registry
-- **Top formulas (top_formulas_zh):** 胡椒汤; 二陈汤
+- **Top formulas (top_formulas_zh):** 胡椒汤 (hu jiao tang, "Black Pepper Decoction"); 二陈汤 (er chen tang, "Two Aged [Herbs] Decoction")
 - **Top patterns (top_patterns_zh):** none recorded in the registry
-- **Note (note_zh):** 「胡椒」古醫案未分黑白,已合併計數
+- **Note (note_zh):** 「胡椒」古醫案未分黑白,已合併計數 — English (draft translation, awaiting expert review): "For 'Hu Jiao' (pepper), black and white were not distinguished in the old medical cases; it has been merged for counting"
 
 ### C14. ginkgo seed (白果, baiguo)
 
 - **Tier:** C — scarce (記錄稀缺)
 - **support_n:** 1
-- **Aliases (alias_names_zh):** 白果肉
+- **Aliases (alias_names_zh):** 白果肉 (bai guo rou)
 - **Top symptom pairs (top_symptom_pairs):** none recorded in the registry
 - **Top formulas (top_formulas_zh):** none recorded in the registry
 - **Top patterns (top_patterns_zh):** none recorded in the registry
@@ -1005,26 +1007,26 @@ revised after expert review.
 
 - **Tier:** C — scarce (記錄稀缺)
 - **support_n:** 1
-- **Aliases (alias_names_zh):** 扁豆花
+- **Aliases (alias_names_zh):** 扁豆花 (bian dou hua)
 - **Top symptom pairs (top_symptom_pairs):** none recorded in the registry
-- **Top formulas (top_formulas_zh):** 黄金汤
-- **Top patterns (top_patterns_zh):** 暑湿内侵，腑气阻遏
+- **Top formulas (top_formulas_zh):** 黄金汤 (huang jin tang, "Golden Decoction")
+- **Top patterns (top_patterns_zh):** 暑湿内侵，腑气阻遏 (shu shi nei qin fu qi zu e, "summer dampness internally invading, fu qi obstructed")
 
 ### C16. honey (蜂蜜, fengmi)
 
 - **Tier:** C — scarce (記錄稀缺)
 - **support_n:** 1
-- **Aliases (alias_names_zh):** 蜂蜜
+- **Aliases (alias_names_zh):** 蜂蜜 (feng mi)
 - **Top symptom pairs (top_symptom_pairs):** none recorded in the registry
 - **Top formulas (top_formulas_zh):** 苦梗、莱菔子、白蔻仁、橘红、山栀仁、川芎、生姜、葱、莱菔子、蜂蜜、二陈汤加白术、旋复花、麦芽
-- **Top patterns (top_patterns_zh):** 积痰郁滞于肺
-- **Caution (caution_zh):** 嬰兒禁用;糖尿病控制攝入
+- **Top patterns (top_patterns_zh):** 积痰郁滞于肺 (ji tan yu zhi yu fei, "accumulated phlegm stagnating in the lung")
+- **Caution (caution_zh):** 嬰兒禁用;糖尿病控制攝入 — ⚠ English (draft translation, awaiting expert review): "prohibited in infants; control intake in diabetes"
 
 ### C17. torreya seed (榧子, feizi)
 
 - **Tier:** C — scarce (記錄稀缺)
 - **support_n:** 1
-- **Aliases (alias_names_zh):** 榧子
+- **Aliases (alias_names_zh):** 榧子 (fei zi)
 - **Top symptom pairs (top_symptom_pairs):** none recorded in the registry
 - **Top formulas (top_formulas_zh):** none recorded in the registry
 - **Top patterns (top_patterns_zh):** none recorded in the registry
@@ -1112,7 +1114,7 @@ revised after expert review.
 - **Top symptom pairs (top_symptom_pairs):** none recorded in the registry
 - **Top formulas (top_formulas_zh):** none recorded in the registry
 - **Top patterns (top_patterns_zh):** none recorded in the registry
-- **Note (note_zh):** 庫內「白芥子」29 案為不同物質,未合併
+- **Note (note_zh):** 庫內「白芥子」29 案為不同物質,未合併 — English (draft translation, awaiting expert review): "The 29 cases of 'Bai Jie Zi' in the database are a different substance and were not merged"
 
 ### D10. pit viper (蝮蛇, fushe)
 
@@ -1140,7 +1142,7 @@ revised after expert review.
 - **Top symptom pairs (top_symptom_pairs):** none recorded in the registry
 - **Top formulas (top_formulas_zh):** none recorded in the registry
 - **Top patterns (top_patterns_zh):** none recorded in the registry
-- **Note (note_zh):** 目錄品為葉;庫內「杜仲」為樹皮入藥約 128 案,屬藥材,未計入
+- **Note (note_zh):** 目錄品為葉;庫內「杜仲」為樹皮入藥約 128 案,屬藥材,未計入 — English (draft translation, awaiting expert review): "The catalog item is the leaf; 'Du Zhong' in the database, used as bark, appears in about 128 cases; it is a medicinal material and was not counted"
 
 ### D13. sand ginger rhizome (山柰, shannai) ⚠
 
@@ -1151,7 +1153,7 @@ revised after expert review.
 - **Top symptom pairs (top_symptom_pairs):** none recorded in the registry
 - **Top formulas (top_formulas_zh):** none recorded in the registry
 - **Top patterns (top_patterns_zh):** none recorded in the registry
-- **Note (note_zh):** 2019 年公告新增
+- **Note (note_zh):** 2019 年公告新增 — English (draft translation, awaiting expert review): "New addition in the 2019 announcement"
 
 > Guardrail carried by every chapter: this volume teaches the domain; audit/benchmark material
 > appears only where the source asset requires it, labeled as instrumentation.
