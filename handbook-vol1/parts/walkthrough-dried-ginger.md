@@ -32,8 +32,7 @@ The registry merges historical and processed names under one card — ten aliase
 炒干姜 (chao ganjiang, stir-fried dried ginger) and 炮干姜 (pao ganjiang, blast-fried dried ginger) —
 so that records using those names still count.
 
-For comparison: fresh ginger has 190 cases and poria (茯苓, *fuling*) has 947. Poria is only grade
-B. More cases does not mean a higher grade.
+For comparison: fresh ginger has 190 cases and poria (茯苓, *fuling*) has 947 and is grade B. More cases does not mean grade A.
 
 ### Step 4 — The symptom pairs
 
@@ -63,9 +62,7 @@ on the full registry would be expected from chance alone, and the check does not
 
 ### Step 5 — The formulas and patterns
 
-The card names four formulas most often associated with dried ginger in the records, among them
-理中丸 (*Li Zhong Wan*, "Center-Regulating Pill") and 四逆汤 (*Si Ni Tang*, "Four Reversal
-Decoction"). It also lists the traditional patterns attached to those cases.
+The card's field for the formulas most often associated with dried ginger lists four: 生姜泻心汤 (*Sheng Jiang Xie Xin Tang*, "Fresh Ginger Heart-Draining Decoction"), 温胆汤 (*Wen Dan Tang*, "Gallbladder-Warming Decoction"), 都气丸 (*Du Qi Wan*, "Qi-Holding Pill") and 香砂枳术丸 (*Xiang Sha Zhi Zhu Wan*, "Costusroot, Amomum, Immature Orange and Atractylodes Pill"). Separately, the symptom-pair table attaches a formula to two of its four pairs: 理中丸 (*Li Zhong Wan*, "Center-Regulating Pill") with vomiting, and 四逆汤 (*Si Ni Tang*, "Four Reversal Decoction") with abdominal pain. The card also lists the traditional patterns attached to those cases.
 
 These are pointers. They tell a learner where to look next. They are not a prescribing list, and
 some entries are placeholders left by the extraction program rather than real patterns.
@@ -73,7 +70,7 @@ some entries are placeholders left by the extraction program rather than real pa
 ### Step 6 — One real case record
 
 The following row is copied verbatim from the corpus file of record (`results/v65_yian_alllib.csv`).
-It names dried ginger, its formula belongs to the 理中 family named on the card, and its symptoms
+It names dried ginger, its formula belongs to the 理中 family that the card attaches to the vomiting pair, and its symptoms
 include vomiting.
 
 ```
@@ -105,9 +102,7 @@ reference):
   atractylodes rhizome); 干姜 (*ganjiang*, dried ginger); 甘草 (*gancao*, licorice root); 肉桂
   (*rougui*, cinnamon bark).
 
-*Aconite is named here only because the historical record contains it. Aconite root is a toxic
-substance that requires special processing. Nothing on this page is a recommendation to use any
-substance.*
+*Aconite is named here only because the historical record contains it. This book carries no safety information about any substance, and nothing on this page is a recommendation to use any substance.*
 
 ### Step 7 — What is not in the record
 

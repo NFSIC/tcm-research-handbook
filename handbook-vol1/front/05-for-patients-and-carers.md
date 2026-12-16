@@ -18,8 +18,8 @@ symptom associations that pass a counting rule.
 Seeing a card marked **D** does not mean a substance is bad. It means the substance was not found
 in these records.
 
-The case records in this book contain no doses and no outcomes. "No outcomes" means the books
-record what was prescribed, not whether the patient improved.
+The case records in this book contain no doses and no outcomes. "No outcomes" means the records, as extracted,
+hold what was prescribed, not whether the patient improved.
 
 ### Four things in the records are worth knowing
 
@@ -27,7 +27,7 @@ record what was prescribed, not whether the patient improved.
   record that names aristolochia fruit. Plants of that group contain aristolochic acid, which is
   known to be harmful. It is shown because the record contains it, not as a recommendation.
 - **A formula can be changed by adding or removing ingredients.** The records show names such as
-  "with additions" and "minus two ingredients". Two prescriptions with the same herbs and
+  "with additions" and "without ginger". Two prescriptions with the same herbs and
   different doses are indistinguishable in the data.
 - **The records were read by machine.** About 82 percent of cases were free of extraction error in
   the audit; the rest were not. A translation marked "draft" has not been checked by an expert.

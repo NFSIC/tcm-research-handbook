@@ -31,7 +31,7 @@ mean.
 ## Why the grades matter to a learner
 
 A list of 102 substances is hard to hold in mind. A grade gives each entry a place: widely used
-with a distinctive symptom pattern; widely used without one; rarely recorded; or not recorded at
+with a distinctive symptom pattern; widely used without one, or with too few cases for A; rarely recorded; or not recorded at
 all. Some results are sobering. cases. (For two of the thirteen, the list and the case books use one word for different
 things, so the figure worth remembering is eleven genuine absences plus two name mismatches.) The two substances that appear most often of all, poria (947 cases) and licorice (912
 cases), come out B rather than A. That is not a demotion: it follows from the arithmetic of

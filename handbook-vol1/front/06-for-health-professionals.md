@@ -18,17 +18,17 @@ follow-up. It is a prioritisation input, not a verdict on safety or efficacy.
 
 | It gives you | It does not give you |
 |---|---|
-| How many of 4,259 cases name each substance ("support") | Dose, duration, or preparation details |
+| How many of 4,259 cases name each substance ("support") | Dose or duration (processed forms appear only as alias names) |
 | Substance–symptom associations that pass a fixed counting rule ("registry pairs") | Outcomes, adverse effects, or causal inference |
 | A grade A–D under a stated rule | Any measure of clinical effectiveness |
-| Stated uncertainty for each result | Safety data, or interactions |
+| Stated uncertainty for the main results (not for each substance's grade) | Safety data, or interactions |
 | Recomputable numbers (an independent re-implementation reproduced all 102 support counts) | Information about modern products |
 
 ### Four numbers to keep in mind when reading any result
 
 1. **Extraction error.** The case rows were extracted by machine. The audited token-error rates
    are 2.7 percent for herbs and 6.6 percent for symptoms; 82 percent of cases were free of
-   extraction error. Every number in the book inherits these error rates.
+   extraction error. Every number computed from the case rows inherits these error rates.
 2. **Expected chance findings.** By the study's own permutation check, a list of the same size
    would be expected to contain chance entries equal to 36–46 percent of its length (FDR 0.36,
    range 0.22–0.50, under the whole-corpus null; 0.46, range 0.32–0.60, under a stricter
@@ -38,7 +38,7 @@ follow-up. It is a prioritisation input, not a verdict on safety or efficacy.
 3. **Boundary uncertainty.** In a bootstrap, 8 substances changed grade in more than half of the
    re-samples and 31 in more than 30 percent. The D set never changed.
 4. **Dependence on the reference.** The symptom baseline is external to the corpus (the Shang
-   Han Lun formula registry, 208 terms). A corpus-internal baseline gives a list that overlaps
+   Han Lun formula registry of 101 formulas; symptoms are normalised to 208 terms). A corpus-internal baseline gives a list that overlaps
    it at Jaccard 0.25. Both are published.
 
 ### How to read a "registry pair"
@@ -67,10 +67,10 @@ lead, not a conclusion.
 
 ### Limits the authors state
 
-- The corpus is weighted toward the Jiangzhe (Jiangnan–Zhejiang) school and the Ming–Qing to
+- The corpus is weighted toward the Jiangzhe (Jiangsu–Zhejiang) school and the Ming–Qing to
   early Republican period. Pre-Ming practice is not covered.
 - The symptom vocabulary is bounded by 208 Shang Han Lun terms. Only 30 percent of the 1,429
-  symptom words in the larger corpus can be mapped to it.
+  symptom words in the case corpus can be mapped to it.
 - The alias table is deliberately conservative, which may undercount (the bias runs toward C and D).
 - The analysis plan was locked internally before analysis, but carries **no independent
   timestamp**. The authors do not use the word "preregistered".

@@ -15,8 +15,9 @@ counting.
 
 ### Guide — How to read the numbers
 
-Defines every term used later: support, co-occurrence, baseline, lift, registry pair, and the
-uncertainty terms. Contains no results.
+Defines the terms used in Chapters 1 to 5 and the plain-words part of Chapter 6: support,
+co-occurrence, baseline, lift, registry pair, and the uncertainty terms. It holds no results beyond
+one worked figure.
 
 **The one thing to remember:** ask whether a sentence describes this corpus or claims something
 general. The corpus can support the first kind only.
@@ -59,7 +60,7 @@ outcome.
 A second corpus holds 597 books and 619,440 **statements**: lines of text saying what a formula or
 herb is used for. It is counted in a different unit from cases, extracted by machine and not
 verified item by item. It will allow wider tests, but it has the same limits: period and regional
-weighting, a vocabulary gap (only 30 percent of its 1,429 symptom words map to the 208-term
+weighting, a vocabulary gap (only 30 percent of the corpus's 1,429 distinct symptom words map to the 208-term
 list), no doses and no outcomes.
 
 **The one thing to remember:** counts in one unit are not counts in the other. Zero records are a
@@ -68,10 +69,10 @@ fact about the corpus, not about the substance.
 ### Chapter 6 — Reading the classics with data
 
 Two studies turned the *Shanghan Lun* into something countable: 78 formulas, 209 symptoms and
-74 herbs. Formulas group by their ingredients, not by their symptoms. When a questioning
+74 herbs. Formulas group much more clearly by their ingredients than by their symptoms. When a questioning
 procedure counted "no" answers as information, it identified the right formula in 0.83 of
-simulated cases, against 0.48 when it used "yes" answers only. A deliberate test showed that the
-size of that gap does not depend on the text's real correspondences.
+simulated cases, against 0.48 when it used "yes" answers only. A deliberate test could not attribute that gap to the text's real correspondences (non-attribution,
+not proof of independence).
 
 **The one thing to remember:** the patients are simulated, several results await an agreement
 check, and nothing here shows that a formula works. It shows that a classical text can be made

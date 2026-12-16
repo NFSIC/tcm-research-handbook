@@ -8,8 +8,8 @@ subject as well.
 
 ### The subject
 
-- **food–medicine homology (食药同源)** — the name of an official Chinese list of substances that
-  may be sold and used both as food and as medicine. Currently 102 entries.
+- **food–medicine homology (食药同源)** — substances that serve both as food and as medicine; also used, in this book, for the official
+  Chinese list of such substances, which admits them for food use. Currently 102 entries.
   *Mistake:* thinking that being on the list is a statement about evidence. It is a regulatory act.
 - **the catalog** — the same list. It was built in three batches: 87 items in 2002, 6 added in
   2019, 9 added in 2023.
@@ -46,7 +46,8 @@ subject as well.
 - **lift** — how much more often a symptom appears with a substance than the baseline would lead
   one to expect. 3 means three times the reference rate. It is a ratio.
   *Mistake:* reading a high lift as strong evidence. A substance used in a very large share of
-  cases tends to show lift near 1 whatever its symptoms, and a high lift on a few cases means little.
+  cases has its lift pulled towards the ratio between the symptom's frequency in this corpus and in
+  the reference set (near 1 where the two agree), and a high lift on a few cases means little.
 - **registry pair** — a substance–symptom association that passes the rule: at least 3 cases
   together and a lift of at least 3. *Mistake:* reading pairs as discoveries. They are curated
   associations.
@@ -86,8 +87,8 @@ subject as well.
 - **DSHEA** — the US law under which dietary supplements are regulated.
 - **BOTH / FMH-only** — in the comparison with US rules: BOTH means a substance also has a US
   food-use pathway; FMH-only means it is on the Chinese list without one in that mapping.
-- **preprint** — a paper posted openly before journal peer review. All five source documents of
-  this book are preprints by the same group.
+- **preprint** — a paper posted openly before journal peer review. The five papers cited most in this
+  book are preprints by the same group as this volume.
 
 ### Markers in the text
 
@@ -133,7 +134,7 @@ timestamp. The authors call it an attestation, not proof, and do not use the wor
 Not one by one. A language model extracted the rows, and a rule-based check required every herb
 and symptom to appear in the original text. In the audit, 82 percent of cases were free of
 extraction error; the error rates are 2.7 percent for herb words and 6.6 percent for symptom
-words. Every number in the book inherits these rates.
+words. Every number computed from the case rows inherits these rates.
 
 **Can I check the numbers myself?**
 Yes. The grades are recomputable from released scripts and seeds, and the corpus file is packaged
@@ -179,17 +180,17 @@ The guide "How to read the numbers" does not define these. Nothing in the rest o
 on them. Each is given in one sentence so that a reader who wanders into Part 2 is not left guessing.
 
 - **prior** — a belief assumed before evidence is added.
-- **diagnostic cascade** — the step-by-step narrowing from many candidate formulas to one.
+- **diagnostic cascade** — the step-by-step adding of information layers, which reduces the number of formula pairs that cannot be told apart.
 - **extent / covering relation** — in a concept lattice, the items that share a combination; and the link from a general group to a more specific one.
 - **CbO algorithm** — a procedure for listing every group of a concept lattice.
 - **bipartite** — a network with two kinds of item (here formulas and symptoms), linked only across kinds.
 - **spectral clustering / spectral axis** — a way of finding groups in a network from its overall structure; the "spectral axis" is the main direction along which the items differ.
 - **Fiedler AUC** — a score for whether a proposed two-way split (here yin versus yang) is the main dividing line of a network. 0.5 means no better than chance.
 - **set cover / Chvátal greedy bound** — a classic problem of covering everything with as few items as possible; the bound is a limit on how well the simple one-step-at-a-time rule can do.
-- **Fano-type bound** — a rough lower limit, from information theory, on how many questions are needed.
+- **Fano-type bound** — a heuristic estimate, from information theory, of a floor on the questions needed; not a proven bound.
 - **Zipf prior** — an assumed pattern in which a few answers are very common and most are rare.
 - **degree-preserving rewiring** — randomly reconnecting a network while keeping each item's number of links.
 - **Hopfield network** — a simple model in which a stored pattern is completed from partial cues; used here as a model of a judgement settling.
 - **quantile** — a value below which a given share of results falls.
-- **watershed** — the authors' name for the point at which counting "no" answers changes the result.
+- **watershed** — the authors' name for the measured accuracy gap between the two questioning policies (with and without "no" answers).
 - **phase transition** — a sudden change in behaviour as a quantity crosses a threshold. Here it is a hypothesis awaiting testing, not an observation.

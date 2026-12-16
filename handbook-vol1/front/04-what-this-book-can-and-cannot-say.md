@@ -1,6 +1,6 @@
 # What this book can and cannot tell you
 
-*Read this page first. It takes one minute and every chapter depends on it.*
+*Read this page first. Every chapter depends on it.*
 
 ### The short version
 
@@ -25,7 +25,7 @@ This book counts things in old written records. It does not test treatments.
 | Letter | The rule | It means | It does **not** mean |
 |---|---|---|---|
 | **A** | 30 or more cases **and** 3 or more "registry pairs" | Widely recorded, with a concentrated symptom pattern | Proven, strong, or best |
-| **B** | 10 or more cases, without meeting both A conditions | Widely recorded, without a concentrated pattern — or with fewer than 3 pairs | Weaker or less important than A |
+| **B** | 10 or more cases, without meeting both A conditions | 10 or more cases, but not both A conditions met (too few cases for A, or fewer than 3 pairs) | Weaker or less important than A |
 | **C** | 1 to 9 cases | Rarely recorded in these books | Rarely used in history |
 | **D** | 0 cases | Not found in these records | Never used, or useless |
 
@@ -55,7 +55,7 @@ arithmetic, not a judgement.
 
 1. **In these records?** Every count is a count inside one corpus, weighted toward certain periods and schools.
 2. **How many cases stand behind it?** A striking score resting on a handful of cases is a lead, not a conclusion.
-3. **Could it be chance?** By the study's own check, about 36 to 46 percent of the listed substance–symptom pairs would be expected from chance alone. The pairs are things to investigate, not discoveries.
+3. **Could it be chance?** By the study's own check, shuffling the records and re-running the rule still produced a list 36 to 46 percent as long as the real one. The pairs are things to investigate, not discoveries.
 
 ### If you only want one thing from this book
 
