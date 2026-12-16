@@ -14,6 +14,26 @@
 Guardrail that applies to every chapter: this volume teaches the domain; audit/benchmark material
 appears only where the source asset requires it, labeled as instrumentation.
 
+## Part 1 — In plain words
+
+*This part needs no mathematics. Part 2 gives the same material with its numbers and sources, for readers who want them.*
+
+**The book and the question.** The *Shanghan Lun* (Treatise on Cold Damage, from about 200 CE) is one of the founding texts of Chinese medicine. It pairs symptom patterns with prescriptions. Two research papers asked whether this pairing can be studied as a measurable object, without either believing or disbelieving in it. They used its 78 formulas, 209 symptoms and 74 herbs, checked one by one against a standard edition of the text.
+
+**First question: how is the system organised?** Think of each formula as a bundle of herbs and a bundle of symptoms. Do formulas that share herbs also share symptoms? Mostly not. Formulas fall into families by their *ingredients*; their *symptom descriptions* overlap widely and do not separate the families cleanly. One traditional sorting principle was also tested: the yin–yang division is not the main axis along which the formulas vary.
+
+**Second question: how much does it take to tell two formulas apart?** If you know only which symptoms are present, ten pairs of formulas look identical. Add information about the stage of illness, and six pairs remain. Add the herbs, and three remain — all three being a basic formula and an enlarged version of itself. The paper notes that these last three can only be told apart by negative evidence or by the response to the prescription, and that the text itself records such a confirmation step.
+
+**Third question: does a "no" answer count?** The papers simulated an asking procedure: at each step, ask the question that is expected to narrow the possibilities most, and stop when one formula is clearly ahead. One version of the procedure used every answer, "yes" and "no". Another used only "yes" answers — the habit of recording what the patient complains of and not what was asked about and denied. On the same simulated patients, the first reached an accuracy of 0.83; the second 0.48, while asking more questions. In the papers' words, completeness of questioning, not the number of symptoms asked about, is what matters.
+
+**How far can this be trusted?** The papers stress-tested the third result. It held when the simulated patients were generated differently from the model's assumptions, and in each of the six traditional channel groupings. But a deliberate test also showed that the size of the gap does **not** depend on the real formula–pattern correspondences: shuffling that structure away leaves a gap of similar size. So the result is a statement about the value of negative answers in general, not evidence that the classical correspondences are special. The papers say this themselves.
+
+**Where the data agrees with tradition, and where it does not.** The five single most informative questions include fever, sweating, diarrhoea and urinary difficulty — which match three of the first four questions in a traditional mnemonic, the Ten Questions Song, from the early nineteenth century. The authors present this as an observation, not a proof.
+
+**What this is and is not.** The patients are simulated, not real. The corpus is a teaching skeleton of 78 formulas, not the whole tradition or clinical practice. Several results wait on a check of how consistently two annotators label the symptoms. Nothing here shows that a formula works, and none of it is medical advice. What it does show is that a classical text can be turned into something countable — and that one of its own maxims, "it is not necessary that all [symptoms] be present", has a precise reading once "no" answers are counted as information.
+
+## Part 2 — For the technical reader
+
 ## 1. The question: two papers, one corpus
 
 P1 frames a missing middle layer: existing approaches either reduce the classical framework to molecular pharmacology, bypassing syndrome differentiation, or stay at textual citation, where claims cannot be tested (P1 §1). It asks three questions: what algebraic and geometric structure the formula–syndrome pattern system has; how much information syndrome differentiation requires, and of what types; and whether "insight" (wu) can be captured by a dynamical model (P1 §1). Answering them requires neither accepting nor rejecting the tradition's clinical validity, only a measurable rendering of the text (P1 §1).

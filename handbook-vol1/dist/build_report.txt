@@ -1,0 +1,14 @@
+00-about-this-volume.md                    568 words | stripped: own title line
+01-how-to-use-this-book.md                 470 words | stripped: own title line
+02-pronunciation-and-names.md              406 words | stripped: own title line
+ch01-what-is-fmh.md                       1144 words | stripped: status/QA note line; Locked sources + Beats + standing guardrail
+ch00-how-to-read-the-numbers.md           1076 words | stripped: status/QA note line; Locked sources + Beats + standing guardrail
+ch05-how-evidence-is-graded.md           English names added after pinyin: 30
+ch05-how-evidence-is-graded.md            2138 words | stripped: status/QA note line; Locked sources + Beats + standing guardrail; xref: 'The substance ID cards in Chapter 3 labe'; xref: 'The substance card in Chapter 3 lists'
+ch02-how-to-read-an-id-card.md            1678 words | stripped: status/QA note line; status/QA note line; status/QA note line; status/QA note line; status/QA note line; Locked sources + Beats + standing guardrail; xref: 'opens Chapter 3.'
+ch04-classical-cases.md                   1290 words | stripped: status/QA note line; Locked sources + Beats + standing guardrail; xref: 'evidence grades of Chapters 2, 3 and 5 a'
+ch06-the-corpus.md                        1216 words | stripped: status/QA note line; Locked sources + Beats + standing guardrail; xref: '(Chapters 2–5) is built'
+ch07-reading-the-classics-with-data.md    3204 words | stripped: status/QA note line; Locked sources + Beats + standing guardrail
+ch03-the-102-substances.md               16953 words | stripped: status/QA note line; xref: '(see Chapter 5)'
+chA0-appendix.md                           836 words | stripped: status/QA note line; Locked sources + Beats + standing guardrail
+ch08-ai-models-on-fmh.md                   796 words | stripped: status/QA note line; Locked sources + Beats + standing guardrail
