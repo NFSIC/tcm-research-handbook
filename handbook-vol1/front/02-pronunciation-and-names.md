@@ -29,7 +29,7 @@ Readers who need to say a name aloud should check a dictionary with audio.
 ## How names are built
 
 - A **substance** is named for its plant (or animal) part: *ganjiang* is "dried ginger",
-  *gouqizi* is "goji berry". The cards give the English name, the pinyin and the characters.
+  *gouqizi* is "goji berry". The cards give the English name, the pinyin and the characters. An alias is usually the same name with a processing word in front: 蜜炙干姜 (*mi zhi gan jiang*) is 蜜 honey + 炙 roasted + 干姜 dried ginger.
 - A **formula** is a named prescription, most often ending in a word for its form: *tang*
   (decoction), *san* (powder), *wan* (pill), *yin* (drink), *san/ji* and so on. Formula names are
   often pictures: "Six Gentlemen Decoction", "True Warrior Decoction", "Jade Maiden Decoction".

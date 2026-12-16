@@ -25,6 +25,7 @@ Compiled 2026-12-16 from the chapter drafts in `handbook-vol1/`. Not reviewed by
 - **6** Reading the classics with data
 - **Recap** What each chapter showed
 - **Word list** Words used in this book, and questions readers ask
+- **Open items** Corrections, versions and known open items
 - **Reference** The 102 substances
 - **Appendix A** The data files, licences, and how to cite
 - **Appendix B** A benchmark for AI models (an instrument, not the subject)
@@ -65,9 +66,10 @@ mean.
 
 A list of 102 substances is hard to hold in mind. A grade gives each entry a place: widely used
 with a distinctive symptom pattern; widely used without one; rarely recorded; or not recorded at
-all. Some results are sobering. Thirteen of the 102 substances do not appear in any of the 4,259
-cases. The two most frequently used substances in the whole corpus are both only grade B. The
-book explains why, and why that is not a defect.
+all. Some results are sobering. cases. (For two of the thirteen, the list and the case books use one word for different
+things, so the figure worth remembering is eleven genuine absences plus two name mismatches.) The two substances that appear most often of all, poria (947 cases) and licorice (912
+cases), come out B rather than A. That is not a demotion: it follows from the arithmetic of
+the measure. The book explains why.
 
 ### The spirit of the series
 
@@ -106,7 +108,7 @@ This book counts things in old written records. It does not test treatments.
 
 - **A grade is a count.** It says how often a substance appears in 4,259 case records from 28 old Chinese case books, and how concentrated its symptom pattern is.
 - **A grade is not proof.** The records have no dose or outcome fields. Nothing here shows that any substance works, is safe, or is right for anyone.
-- **"Not recorded" is not "never used".** Thirteen of the 102 substances do not appear in these records at all. That is a fact about these records, not a verdict on the substances.
+- **"Not recorded" is not "never used".** Thirteen of the 102 substances do not appear in these records at all. (For two of them, the list and the case books use one word for different things.) That is a fact about these records, not a verdict on the substances.
 
 #### Can and cannot
 
@@ -127,11 +129,25 @@ This book counts things in old written records. It does not test treatments.
 | **C** | 1 to 9 cases | Rarely recorded in these books | Rarely used in history |
 | **D** | 0 cases | Not found in these records | Never used, or useless |
 
+Where some substances fall (numbers from Chapter 2 and the cards):
+
+| Substance | Cases | Registry pairs | Grade |
+|---|---|---|---|
+| Poria (茯苓, *fuling*) | 947 | 1 | B |
+| Licorice root (甘草, *gancao*) | 912 | 1 | B |
+| Honeysuckle flower (金银花, *jinyinhua*) | 165 | 0 | B |
+| Chinese yam (山药, *shanyao*) | 134 | 0 | B |
+| Fresh ginger (生姜, *shengjiang*) | 190 | 3 or more | A |
+| Dried ginger (干姜, *ganjiang*) | 177 | 4 shown on the card | A |
+| Kudzu root (葛根, *gegen*) | 85 | 5 | A |
+| Clove (丁香, *dingxiang*) | 34 | 3 | A (it drops to B if the case cut-off is raised from 30 to 35) |
+| Black sesame seed (黑芝麻, *heizhima*) | 31 | 2 | B |
+
 Two things surprise most readers, and the book explains both:
 
-- **The two most-used substances in the whole corpus, poria (947 cases) and licorice (912 cases), are only grade B.** For a substance used in a very large share of cases, lift settles near the ratio between how
+- **The two most-used substances in the whole corpus, poria (947 cases) and licorice (912 cases), come out B rather than A.** That is not a demotion. For a substance used in a very large share of cases, lift settles near the ratio between how
 common the symptom is in this corpus and how common it is in the reference set — close to 1 where
-the two agree. So the most-used substances can rarely produce a distinctive pair. That is
+the two agree. So the most-used substances can rarely produce a distinctive pair. The same arithmetic does not make a high lift impossible for a substance that is merely frequent; it pulls its lift towards one number. That is
 arithmetic, not a judgement.
 - **The line between A and B is a chosen cut-off.** Change the cut-off and the number of A substances moves (between 16 and 28 in the checks the study ran). Grade A means "passes this rule", nothing more.
 
@@ -178,8 +194,9 @@ and carers**, and **For health professionals**. After Chapter 4, a **Walkthrough
 substance from its card to a real case record. After Chapter 6, a **Recap** summarises each chapter
 and a **Word list** defines the book's terms and answers common questions.
 
-The short guide **"How to read the numbers"** defines every statistical term used later. It
-contains no results; read it once, or look terms up as you meet them.
+The short guide **"How to read the numbers"** defines the terms used in Chapters 1 to 5 and in the plain-words part of Chapter 6. It
+contains no results; read it once, or look terms up as you meet them. Part 2 of Chapter 6 uses
+further mathematical terms that are not defined there.
 
 ### Three habits worth keeping
 
@@ -380,7 +397,7 @@ Readers who need to say a name aloud should check a dictionary with audio.
 ### How names are built
 
 - A **substance** is named for its plant (or animal) part: *ganjiang* is "dried ginger",
-  *gouqizi* is "goji berry". The cards give the English name, the pinyin and the characters.
+  *gouqizi* is "goji berry". The cards give the English name, the pinyin and the characters. An alias is usually the same name with a processing word in front: 蜜炙干姜 (*mi zhi gan jiang*) is 蜜 honey + 炙 roasted + 干姜 dried ginger.
 - A **formula** is a named prescription, most often ending in a word for its form: *tang*
   (decoction), *san* (powder), *wan* (pill), *yin* (drink), *san/ji* and so on. Formula names are
   often pictures: "Six Gentlemen Decoction", "True Warrior Decoction", "Jade Maiden Decoction".
@@ -437,7 +454,9 @@ cited by short codes. All are open documents by the same research group.
 
 ### What "food–medicine homology" means
 
-*In plain words:* some things are both food and medicine. In China, the government keeps an
+*In plain words:* some things are both food and medicine. Ginger goes into a soup and also into a
+prescription: fresh ginger is named in 190 of the case records studied in this book. In China,
+the government keeps an
 official list of them; it has 102 entries, ginger and cinnamon among them. This chapter explains the
 list, and why being on it does not say how much recorded experience stands behind a substance. The
 wording of the source studies follows.
@@ -455,7 +474,7 @@ Catalog admission is a regulatory act; it is not, and does not claim to be, a st
 ### The catalog seen from outside China
 
 *In plain words:* a separate study compared the Chinese list with US food rules. Of the 102
-substances, 86 also have a route to food use in the US; 16 do not in that mapping. The comparison
+substances, 86 also have a route to food use in the US; 16 do not in that mapping. Of the 86, about 40 are named directly in US food rules, 2 (goji and monk fruit) have a formal notice to the US food authority, and about 44 count as food because they have long been eaten in the US. The comparison
 is descriptive, not a ranking of either system. The study's own wording follows.
 
 B8 cross-analyses all 102 cataloged substances against US food regulatory status (B8 Abstract). In its mapping, 86 substances (84.3%) have a US food-use pathway (classified as BOTH), while 16 substances (15.7%) are FMH-only (B8 §3.1; §4.2). Of the 86 BOTH substances, approximately 40 are explicitly listed as GRAS in 21 CFR §182 or §184, 2 have verified GRAS Notices (goji via GRAS Notice GRN 312 and monk fruit via GRAS Notice GRN 477), and approximately 44 are considered to have food status through a long, documented history of common food use in the US (B8 §3.1; Abstract). B8 labels these counts approximate pending its per-substance judgment-basis table (Supplementary Table S1, being finalized), and reports that no inferential test was performed on the classification (B8 §3.1).
@@ -480,7 +499,9 @@ B2 states that this registry serves evidence stratification and verification-tar
 
 # Guide  How to read the numbers
 
-This page defines the terms used later in the volume. Each definition says what the term means in
+This page defines the terms used in Chapters 1 to 5 and in the plain-words part of Chapter 6.
+Part 2 of Chapter 6 uses further mathematical terms that are not defined here; it is written
+for readers who already have them, and nothing in the rest of the book depends on it. Each definition says what the term means in
 plain words and, where it matters, what it does **not** mean. No number in the volume depends on
 understanding the mathematics; a reader who knows what the words mean can follow every argument.
 
@@ -491,8 +512,11 @@ understanding the mathematics; a reader who knows what the words mean can follow
   not measure use across China or across all periods.
 - **co-occurrence** — the number of distinct cases in which a substance and a particular symptom
   appear together.
-- **baseline** — how often a symptom appears in a fixed reference set, used as the yardstick. The
-  reference is external to the case corpus, so the comparison does not depend on the corpus.
+- **baseline** — the yardstick a symptom is measured against: how often that symptom appears
+  in a fixed reference set. In this study the reference set is not the case records but the 101
+  formulas of a classical text, the *Shang Han Lun*, with symptoms normalised to 208 terms. An
+  outside yardstick avoids measuring the records against themselves, but it imports whatever
+  that text emphasises; Chapter 2 shows what happens when a different yardstick is used.
 - **lift** — how much more often a symptom appears with a substance than the baseline would lead
   one to expect. A lift of 3 means "three times the baseline rate". Lift is a *ratio*, not a
   probability and not a test. For a substance that appears in a very large share of all cases, the comparison settles
@@ -605,6 +629,11 @@ All 102 substances were matched across 4,259 cases from 28 classical case books 
 
 The criterion is a pre-specified descriptive filter for registry membership, not a significance test; no multiplicity correction was applied across the 102 × 208 association scan, and pairs are curated associations rather than discoveries (B2 §2.3). One structural property is declared: for a near-ubiquitous substance, lift is pulled toward the corpus-to-registry frequency ratio (≈1 where the two agree) by construction, so a B-grade "zero pairs" under ubiquity does not indicate absence of association (B2 §2.3; §3.4).
 
+In plain words: a substance used in a very large share of cases will appear alongside almost any
+symptom, so its lift settles near the ratio between the symptom's frequency in this corpus and in
+the reference set. Zero pairs for such a substance means "it goes with everything", not "it goes
+with nothing".
+
 ### The grading rule
 
 The rule has four tiers (B2 §2.4):
@@ -637,10 +666,10 @@ Grades are criterion-conditional: A21 is quoted at lift 3.0 / support 30 / pairs
 
 The 21 A-grade substances are headed by Shengjiang (生姜, fresh ginger) (190 cases), Ejiao (阿胶, donkey-hide gelatin) (178), Ganjiang (干姜, dried ginger) (177), Taoren (桃仁, peach kernel) (168), Rougui (肉桂, cinnamon bark) (131), Mugua (木瓜, Chinese flowering quince fruit) (109), Maiya (麦芽, germinated barley) (103), and Yuzhu (玉竹, fragrant Solomon's seal rhizome) (88) (B2 §3.2). The exemplar is Gegen (葛根, kudzu root): 85 cases and 5 registry pairs, topped by lift 22.0 for dry-mouth-thirst; all five pairs are co-annotated in the classical formula registry by Gegen Tang (葛根汤). (The substance card in the Reference catalogue lists only four of these five pairs: the ID-card registry stores at most four pairs per substance.) Two of the five are resampling-sensitive: their bootstrap intervals include lift values below the registry threshold (B2 §3.2, Table 2).
 
-Evidence takes two forms (B2 §3.4): "focused" substances concentrate high-lift associations, while "diffuse" substances show high usage with few or no qualifying pairs. Of the 51 B-grade substances, 21 have zero registry pairs despite substantial support—Shanyao (山药, Chinese yam) (134 cases, 0 pairs), Jinyinhua (金银花, honeysuckle flower) (165, 0), Tiedishihu (226, 0). At the extreme, Gancao (甘草, licorice root) (912 cases) and Fuling (茯苓, poria) (947 cases), the two most-used substances, are both B-grade with only one registry pair each, because a substance used in a very large share of cases tends to show lift close to the ratio
-between the symptom's frequency in this corpus and its frequency in the reference set. The distinction is not a ranking of value (B2 §3.4).
+Evidence takes two forms (B2 §3.4): "focused" substances concentrate high-lift associations, while "diffuse" substances show high usage with few or no qualifying pairs. Of the 51 B-grade substances, 21 have zero registry pairs despite substantial support—Shanyao (山药, Chinese yam) (134 cases, 0 pairs), Jinyinhua (金银花, honeysuckle flower) (165, 0), Tiepishihu (铁皮石斛, Dendrobium officinale stem) (226, 0). At the extreme, Gancao (甘草, licorice root) (912 cases) and Fuling (茯苓, poria) (947 cases), the two most-used substances, are both B-grade with only one registry pair each, because a substance used in a very large share of cases tends to show lift close to the ratio
+between the symptom's frequency in this corpus and its frequency in the reference set. The distinction is not a ranking of value (B2 §3.4). B2 prints the pinyin of Dendrobium officinale stem as "Tiedishihu"; the catalogue spells it *tiepishihu* (card B11).
 
-Thirteen substances have zero matched cases in the entire 4,259-case corpus: Wushaoshe (乌梢蛇, black-striped snake) and Fushe (蝮蛇, pit viper) (two snake species), Daidaihua (代代花, bitter orange flower), Yuganzi (余甘子, emblic leafflower fruit), Shaji (沙棘, sea buckthorn), Luohanguo (罗汉果, monk fruit), Yuxingcao (鱼腥草, houttuynia herb), Zhijuzi (枳椇子, raisin tree seed), Juju (菊苣, chicory), Huangjiezi (黄芥子, yellow mustard seed), Lingzhi (灵芝, reishi mushroom), Duzhong-ye (杜仲叶, eucommia leaf), and Shannai (山柰, sand ginger rhizome) (B2 §3.3). Ten belong to the 2002 base list and three to later additions (Shannai 2019; Lingzhi and Duzhong-ye 2023) (B2 §3.3). Two, Huangjiezi and Duzhong-ye, are declared scope artifacts: catalog and corpus names denote different substances or parts, so zero counts reflect matching scope rather than historical absence (B2 §3.3; §2.2). The substantive zero-record rate rises with batch recency—9/87 vs. 2/15—but all three counting calibers are non-significant (Fisher exact P=.40, .38, and .66; substantive rates 10.3% vs. 13.3%), a directionally consistent but statistically non-demonstrable trend at current batch sizes (B2 §3.3).
+Thirteen substances have zero matched cases in the entire 4,259-case corpus: Wushaoshe (乌梢蛇, black-striped snake) and Fushe (蝮蛇, pit viper) (two snake species), Daidaihua (代代花, bitter orange flower), Yuganzi (余甘子, emblic leafflower fruit), Shaji (沙棘, sea buckthorn), Luohanguo (罗汉果, monk fruit), Yuxingcao (鱼腥草, houttuynia herb), Zhijuzi (枳椇子, raisin tree seed), Juju (菊苣, chicory), Huangjiezi (黄芥子, yellow mustard seed), Lingzhi (灵芝, reishi mushroom), Duzhong-ye (杜仲叶, eucommia leaf), and Shannai (山柰, sand ginger rhizome) (B2 §3.3). Ten belong to the 2002 base list and three to later additions (Shannai 2019; Lingzhi and Duzhong-ye 2023) (B2 §3.3). Two, Huangjiezi and Duzhong-ye, are declared scope artifacts: catalog and corpus names denote different substances or parts, so zero counts reflect matching scope rather than historical absence (B2 §3.3; §2.2). The substantive zero-record rate rises with batch recency—9/87 vs. 2/15—but all three counting calibers are non-significant (Fisher exact P=.40, .38, and .66; substantive rates 10.3% vs. 13.3%), a directionally consistent but statistically non-demonstrable trend at current batch sizes (B2 §3.3). In plain words: of the 87 substances listed in 2002, 9 left no trace in the case books; of the 15 added later, 2 did. Newer additions being less well recorded would make sense, but with numbers this small the difference could easily be chance, and the authors do not claim it.
 
 B2 asks for a responsible reading of these negative results (B2 §4.2). A D-grade substance may be genuinely absent from period practice (most likely for modern-popular items); present under vocabulary outside the corpus normalization (addressable by alias expansion; the alias table is deliberately conservative); or present in books outside the 28-book corpus (addressable by corpus expansion). Two paths were tested: an alias probe of 24 additional historically documented aliases yielded one case (Zhijuzi via jijuzi), far below the ≥3-case reversal threshold, and all eleven substantive D items held; a cross-corpus probe against the 42-book annotation corpus (13,940 entries; semi-independent only, because the two corpora partly overlap in source books) found zero of the 13 D substances gain ≥3 entries there, reproducing support ranking at Spearman ρ=0.831 (B2 §4.2). The D list is a concrete verification target for corpus expansion, not a value judgment; zero classical records is a fact about the corpus period, not a verdict on the substances (B2 §4.2; §3.3).
 
@@ -883,6 +912,11 @@ The rows are machine-extracted from public-domain digitizations of Ming–Qing t
 case books and are not verified item by item by hand (source pack; B2 §2.1). The audited
 token-error rates are 2.7% for herbs and 6.6% for symptoms (Handbook Ch.2 §2.3; B2 §2.1). Read
 the sample rows below with those two numbers in mind.
+
+Two kinds of mistake were counted. The first pair (1.3%, 4.6%) counts invented words: herb or
+symptom names produced by the model that do not occur in the original text. The second pair (2.7%,
+6.6%) is wider: it also counts words that were missed or split in the wrong place (Handbook Ch.2
+§2.3).
 
 ### The corpus at a glance
 
@@ -1197,6 +1231,11 @@ The 597-book corpus described below is counted in a different unit, the **statem
 
 The corpus began with 4 books and 1,019 cases. It was expanded to 28 books (4,259 cases) by adding public-domain digitizations (Handbook §5.1). The expansion was not random: it reflects the availability of structured digitizations for Ming–Qing and early Republican case books, with a Jiangzhe (江浙) medical school weighting disclosed as a coverage limitation (Handbook §5.1).
 
+In plain words: an earlier test asked which formulas at least 80% of the books agree on. When
+the number of books rose from 24 to 42, the answer fell from 12 formulas to 6, and nothing new
+joined the list. That is expected, because 80% of 42 books is a harder test than 80% of 24. The
+underlying point held: different case books overlap very little in which formulas they use.
+
 Expansion changes what consensus sets contain. Separately from the 28-book case corpus, a comparison across an expansion from 24 to 42 books (the source does not say which books this used) found that the 80%-threshold consensus set narrowed from 12 to 6 formulas—a single-direction narrowing with zero new entrants (Handbook §5.2). The source describes this dilution as expected when the threshold scales with the denominator; the substantive finding—that cross-book Jaccard remains low—was unchanged (Handbook §5.2).
 
 The corpus-wide extraction pipeline (v158) has ingested 597 source books, up from the original 28; the count is of books ingested, not publications (Handbook §5.3). In plain words: a computer process has now read 597 books, not just 28; the number counts books read, not separate publications. As of 2026-12-12, 597 of them have been processed, yielding 619,440 structured statements of formula and herb indications, machine-extracted and not verified item by item by hand (Handbook §5.3). The source names three uses the expanded corpus will enable: higher statistical power for cross-book robustness tests; coverage of schools beyond the Jiangzhe tradition; and detection of rare herb pairs currently below the co-occurrence threshold (Handbook §5.3).
@@ -1207,7 +1246,7 @@ Extraction runs in three stages (Handbook §2.2). In segmentation, text is split
 
 The back-check found an herb unseen rate of 1.3% and a symptom unseen rate of 4.6%, with 82% of cases free of extraction error (Handbook §2.2). The quality table reports the same audit under its own headings: herb extraction error 2.7% and symptom extraction error 6.6% (these also count missed and mis-split tokens), the same 82%, and the herb figure again as "hallucination rate <1.3%" (Handbook §2.3). The source calls these numbers the quality contract: every downstream number inherits these error rates, and the perturbation experiments in Volume 2, Chapter 9—audit instrumentation, not the subject of this volume—quantify their impact on final grades (Handbook §2.3).
 
-Human review sits alongside machine checking as a gate. After extraction, a random sample of flagged cases undergoes human review, in which the reviewer checks whether the structured extraction matches the source text; the review is single-reviewer, disclosed as a limitation, with a dual-expert κ upgrade path reserved (Handbook §3.1). The deterministic audit engine (v87.3) encodes a 102-item FMH catalog (exact match), 36 shi-ba-fan pairs (十八反, pharmacopoeia caliber), 10 shi-jiu-wei pairs (十九畏), 12 pregnancy-taboo herbs, and false-friend exclusions such as 香附子 (xiangfuzi, Cyperus rhizome) ≠ 附子 (fuzi, aconite), where one herb's name contains the other's as a substring (Handbook §3.2, Ch.4 §4.3). Its self-test reports 15/15 assertions passing and a median latency of 0.05 ms per audit (Handbook §3.2). The falsification registry registers research claims (67 in the parent handbook's chapter text, 73 in the repository's current README) with pre-written death conditions: each specifies the assertion, the threshold that would kill it, and the script that tests it (Handbook §3.3). These engines are instrumentation for checking the record, not evidence that any substance or formula works.
+Human review sits alongside machine checking as a gate. After extraction, a random sample of flagged cases undergoes human review, in which the reviewer checks whether the structured extraction matches the source text; the review is single-reviewer, disclosed as a limitation, with a dual-expert κ upgrade path reserved (Handbook §3.1). The deterministic audit engine (v87.3) encodes a 102-item FMH catalog (exact match), 36 shi-ba-fan pairs (十八反, "the eighteen antagonisms", as counted in the official pharmacopoeia), 10 shi-jiu-wei pairs (十九畏, "the nineteen incompatibilities"), 12 pregnancy-taboo herbs, and false-friend exclusions such as 香附子 (xiangfuzi, Cyperus rhizome) ≠ 附子 (fuzi, aconite), where one herb's name contains the other's as a substring (Handbook §3.2, Ch.4 §4.3). Its self-test reports 15/15 assertions passing and a median latency of 0.05 ms per audit (Handbook §3.2). The falsification registry registers research claims (67 in the parent handbook's chapter text, 73 in the repository's current README) with pre-written death conditions: each specifies the assertion, the threshold that would kill it, and the script that tests it (Handbook §3.3). These engines are instrumentation for checking the record, not evidence that any substance or formula works.
 
 The phrase "not hand-verified" matters because the 619,440 statements are machine-extracted and not verified item by item by hand (Handbook §5.3). Human review covers a random sample of flagged cases, not every record (Handbook §3.1). Machine extraction is not line-by-line human verification, and the error rates above should travel with any use of the numbers (Handbook §2.3).
 
@@ -1236,7 +1275,7 @@ Downloads, the data dictionary and licences are listed in the volume's Appendix.
 
 **Second question: how much does it take to tell two formulas apart?** If you know only which symptoms are present, ten pairs of formulas look identical. Add information about the stage of illness, and six pairs remain. Add the herbs, and three remain — all three being a basic formula and an enlarged version of itself. The paper notes that these last three can only be told apart by negative evidence or by the response to the prescription, and that the text itself records such a confirmation step.
 
-**Third question: does a "no" answer count?** The papers simulated an asking procedure: at each step, ask the question that is expected to narrow the possibilities most, and stop when one formula is clearly ahead. One version of the procedure used every answer, "yes" and "no". Another used only "yes" answers — the habit of recording what the patient complains of and not what was asked about and denied. On the same simulated patients, the first reached an accuracy of 0.83; the second 0.48, while asking more questions. In other words, about eight times out of ten against fewer than five, on cases generated by a computer. In the papers' words, completeness of questioning, not the number of symptoms asked about, is what matters.
+**Third question: does a "no" answer count?** The papers simulated an asking procedure: at each step, ask the question that is expected to narrow the possibilities most, and stop when one formula is clearly ahead. One version of the procedure used every answer, "yes" and "no". Another used only "yes" answers — the habit of recording what the patient complains of and not what was asked about and denied. On the same simulated patients, the first reached an accuracy of 0.83; the second 0.48, while asking more questions. In other words, about eight times out of ten against fewer than five, on cases generated by a computer. In other words, about eight times out of ten against fewer than five. The test was this: a\ncomputer generated a case from one of the book's formulas, and the procedure had to work out\nwhich one. These are guesses about computer-generated cases, not about people. In the papers' words, completeness of questioning, not the number of symptoms asked about, is what matters.
 
 **How far can this be trusted?** The papers stress-tested the third result. It held when the simulated patients were generated differently from the model's assumptions, and in each of the six traditional channel groupings. But a deliberate test also showed that the size of the gap does **not** depend on the real formula–pattern correspondences: shuffling that structure away leaves a gap of similar size. So the result is a statement about the value of negative answers in general, not evidence that the classical correspondences are special. The papers say this themselves.
 
@@ -1536,7 +1575,7 @@ Because the list itself says nothing about evidence. A grade gives each of 102 s
 widely used with a distinctive symptom pattern; widely used without one; rarely recorded; or not
 recorded. It also shows which substances are worth investigating first.
 
-**Licorice appears in 912 cases. Why is it only grade B?**
+**Licorice appears in 912 cases. Why is it grade B and not A?**
 Because it appears in so many cases. For such a substance, lift settles near the ratio between
 the symptom's frequency in this corpus and in the reference set, so few of its symptom
 associations become distinctive enough to pass the rule. Licorice and poria (947 cases)
@@ -1603,6 +1642,117 @@ As an instrument, not as the subject. It is placed in an appendix and labelled a
 **Is any of this medical advice?**
 No. Nothing in this book recommends taking, avoiding, buying or prescribing anything.
 
+#### Used only in Chapter 6, Part 2 (skippable)
+
+The guide "How to read the numbers" does not define these. Nothing in the rest of the book depends
+on them. Each is given in one sentence so that a reader who wanders into Part 2 is not left guessing.
+
+- **prior** — a belief assumed before evidence is added.
+- **diagnostic cascade** — the step-by-step narrowing from many candidate formulas to one.
+- **extent / covering relation** — in a concept lattice, the items that share a combination; and the link from a general group to a more specific one.
+- **CbO algorithm** — a procedure for listing every group of a concept lattice.
+- **bipartite** — a network with two kinds of item (here formulas and symptoms), linked only across kinds.
+- **spectral clustering / spectral axis** — a way of finding groups in a network from its overall structure; the "spectral axis" is the main direction along which the items differ.
+- **Fiedler AUC** — a score for whether a proposed two-way split (here yin versus yang) is the main dividing line of a network. 0.5 means no better than chance.
+- **set cover / Chvátal greedy bound** — a classic problem of covering everything with as few items as possible; the bound is a limit on how well the simple one-step-at-a-time rule can do.
+- **Fano-type bound** — a rough lower limit, from information theory, on how many questions are needed.
+- **Zipf prior** — an assumed pattern in which a few answers are very common and most are rare.
+- **degree-preserving rewiring** — randomly reconnecting a network while keeping each item's number of links.
+- **Hopfield network** — a simple model in which a stored pattern is completed from partial cues; used here as a model of a judgement settling.
+- **quantile** — a value below which a given share of results falls.
+- **watershed** — the authors' name for the point at which counting "no" answers changes the result.
+- **phase transition** — a sudden change in behaviour as a quantity crosses a threshold. Here it is a hypothesis awaiting testing, not an observation.
+
+
+---
+
+# Open items  Corrections, versions and known open items
+
+This book's whole case is that its claims can be checked. A reader who starts checking will find
+the things listed on this page within an hour. They are listed here so that finding them is not a
+discovery but a confirmation.
+
+### How to report an error
+
+Open an issue at the repository of the series: `github.com/NFSIC/tcm-research-handbook`.
+Give the edition you are reading and the passage. Wrong English names, mistranslated symptoms and
+numbers that do not match the data file are exactly the reports that are wanted.
+
+**A dedicated corrections e-mail address has not been set up yet.** It will be added to this page
+when the first public edition is released. The authors cannot answer questions about what to take
+or avoid.
+
+### Versions
+
+This text is a **draft for review**, compiled on 2026-12-17. Every grade in it can be recomputed
+from released scripts and seeds (Chapter 2). The source documents and their identifiers are listed
+under "Sources and citations" and in Appendix A. Volume 1 itself does not yet have a DOI.
+
+### Known open items
+
+#### Translations not yet reviewed by an expert
+
+| Item | Where | Status |
+|---|---|---|
+| 7 English substance names | Reference catalogue, marked ⚠ | Awaiting confirmation |
+| 11 proposed symptom translations | Symptom gloss at the start of the Reference catalogue, marked * | No published source; awaiting sign-off |
+| The three sample case records | Chapter 4 | Machine drafts; the Chinese row is the record of reference |
+| One real case record | Walkthrough, Step 6 | Draft translation by the editors |
+| Formula names, patterns, aliases and short "basis" sentences | Reference catalogue | Machine-rendered; about 120 strings were translated late and are marked "English draft" |
+| The patient, carer and health-professional pages | Front matter | Not yet read by a clinician |
+
+#### Registry data that need cleaning upstream
+
+- **The "top formulas" field is noisy.** Many of its entries are not formulas: they are herb
+  lists without separators, treatment principles, dose instructions, or a placeholder. About 20
+  strings in the catalogue are marked as possibly garbled or truncated.
+- **The origin of the "basis" sentences is not documented.** A sentence saying that a substance
+  "is used to treat" a symptom may be a quotation from a book, a model-generated explanation, or
+  another annotation. Until that is documented, read them as stored data, not as findings.
+- **Some aliases appear under more than one substance** (for example the same name under two
+  cards). Which count, if either, is affected has not been determined.
+- **Cards do not show each substance's grade-stability result.** Chapter 2 gives the aggregate.
+- **Sample cases 2 and 3 in Chapter 4 carry a number (书396, 书399) instead of a book title**, so
+  they cannot yet be traced to a named text.
+
+#### Figures that do not yet agree with each other
+
+| What | The figures | Where |
+|---|---|---|
+| Number of formulas in the *Shanghan Lun* | 78 (the teaching set) / 101 (the registry used as baseline) / 113 (all formulas of the text) | Chapters 2 and 6 |
+| Number of symptom terms | 208 / 209 | Chapters 2 and 6 |
+| Columns of a case record | book, symptoms, pulse, pattern, formula, herbs — and a different six listed on the website's data dictionary | Chapters 4 and 5, Appendix A |
+| Questions needed in the questioning procedure | 20.3 in one run / 20.4 in others | Chapter 6, Part 2 |
+| Registered research claims | 67 in the parent handbook's text / 73 in the repository's README | Chapter 5 |
+| Registry pairs for kudzu root | 5 in the study's table / 4 shown on the card (the registry stores at most four) | Chapter 2, Reference |
+| Dried ginger in the case file | 186 rows contain the two characters / support is 177 | Walkthrough |
+| Pinyin of Dendrobium officinale stem | Tiedishihu in the study / tiepishihu in the registry | Chapter 2, card B11 |
+
+The two pairs of extraction-error figures are not a disagreement: 1.3% and 4.6% count invented
+words, 2.7% and 6.6% also count words missed or split wrongly (Chapter 4).
+
+The 78 / 101 / 113 figures may describe three legitimately different objects. The book has not
+been able to establish which, and says so rather than choosing.
+
+#### A calculation a checking reader cannot yet complete
+
+On the dried-ginger card, vomiting has lift 8.37 with n 19 against a support of 177. That implies
+a reference rate of about 1.28%. The reference set has 101 formulas, and 1.28% of 101 is not a
+whole number. Either an unstated weighting is used, or the card's n is counted differently from
+the lift. The reference table is needed to settle it.
+
+#### Stated limits of the project itself
+
+- The analysis plan was locked internally but has **no independent timestamp** (Chapter 2).
+- B8's per-substance judgment-basis table (Supplementary Table S1) was still being completed when
+  B8 was posted (Chapter 1).
+- Several results in Chapter 6 await a check of how consistently two annotators label the
+  symptoms (Chapter 6).
+- The source does not state a licence for the per-preprint evidence bundles (Appendix A).
+- The provenance, licensing and screening of the question–answer corpus behind the benchmark await
+  verification (Appendix B).
+- The ground truth of the benchmark is provisional (Appendix B).
+
 
 ---
 
@@ -1621,7 +1771,7 @@ Each monograph gives the English common name, pinyin, and Chinese headword (`ite
 the evidence tier and descriptor, `support_n`, recorded aliases, top symptom pairs (`symptom_zh`,
 `lift`, `n`, and optional `formula_zh` / `basis_zh`), top formulas, top patterns, and any recorded
 caution or note string. Symptom pairs and rationale sentences are machine-extracted corpus
-statements, **not hand-verified**; they are listed for study of the corpus, not as advice.
+statements, **not hand-verified**; they are listed for study of the corpus, not as advice. In particular, an English sentence saying that a substance "is used to treat" a symptom is a rendering of a registry string. It is not a statement of this book and must not be read as advice that the substance treats anything.
 
 **Looking for a particular substance?** The monographs run in evidence-tier order, which is not
 an order a reader can guess. Use the alphabetical index of English names at the end of this

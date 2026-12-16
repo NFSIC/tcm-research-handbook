@@ -14,7 +14,9 @@
 Guardrail that applies to every chapter: this volume teaches the domain; audit/benchmark material
 appears only where the source asset requires it, labeled as instrumentation.
 
-This page defines the terms used later in the volume. Each definition says what the term means in
+This page defines the terms used in Chapters 1 to 5 and in the plain-words part of Chapter 6.
+Part 2 of Chapter 6 uses further mathematical terms that are not defined here; it is written
+for readers who already have them, and nothing in the rest of the book depends on it. Each definition says what the term means in
 plain words and, where it matters, what it does **not** mean. No number in the volume depends on
 understanding the mathematics; a reader who knows what the words mean can follow every argument.
 
@@ -25,8 +27,11 @@ understanding the mathematics; a reader who knows what the words mean can follow
   not measure use across China or across all periods.
 - **co-occurrence** — the number of distinct cases in which a substance and a particular symptom
   appear together.
-- **baseline** — how often a symptom appears in a fixed reference set, used as the yardstick. The
-  reference is external to the case corpus, so the comparison does not depend on the corpus.
+- **baseline** — the yardstick a symptom is measured against: how often that symptom appears
+  in a fixed reference set. In this study the reference set is not the case records but the 101
+  formulas of a classical text, the *Shang Han Lun*, with symptoms normalised to 208 terms. An
+  outside yardstick avoids measuring the records against themselves, but it imports whatever
+  that text emphasises; Chapter 2 shows what happens when a different yardstick is used.
 - **lift** — how much more often a symptom appears with a substance than the baseline would lead
   one to expect. A lift of 3 means "three times the baseline rate". Lift is a *ratio*, not a
   probability and not a test. For a substance that appears in a very large share of all cases, the comparison settles

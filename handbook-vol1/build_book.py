@@ -41,6 +41,7 @@ ORDER = [
     ("chapter", "ch07-reading-the-classics-with-data.md", "6", "Reading the classics with data"),
     ("part", "chapter-summaries.md", "Recap", "What each chapter showed"),
     ("part", "glossary-and-questions.md", "Word list", "Words used in this book, and questions readers ask"),
+    ("part", "known-open-items.md", "Open items", "Corrections, versions and known open items"),
     ("chapter", "ch03-the-102-substances.md", "Reference", "The 102 substances"),
     ("chapter", "chA0-appendix.md", "Appendix A", "The data files, licences, and how to cite"),
     ("chapter", "ch08-ai-models-on-fmh.md", "Appendix B", "A benchmark for AI models (an instrument, not the subject)"),

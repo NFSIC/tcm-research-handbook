@@ -106,7 +106,7 @@ Because the list itself says nothing about evidence. A grade gives each of 102 s
 widely used with a distinctive symptom pattern; widely used without one; rarely recorded; or not
 recorded. It also shows which substances are worth investigating first.
 
-**Licorice appears in 912 cases. Why is it only grade B?**
+**Licorice appears in 912 cases. Why is it grade B and not A?**
 Because it appears in so many cases. For such a substance, lift settles near the ratio between
 the symptom's frequency in this corpus and in the reference set, so few of its symptom
 associations become distinctive enough to pass the rule. Licorice and poria (947 cases)
@@ -172,3 +172,24 @@ As an instrument, not as the subject. It is placed in an appendix and labelled a
 
 **Is any of this medical advice?**
 No. Nothing in this book recommends taking, avoiding, buying or prescribing anything.
+
+### Used only in Chapter 6, Part 2 (skippable)
+
+The guide "How to read the numbers" does not define these. Nothing in the rest of the book depends
+on them. Each is given in one sentence so that a reader who wanders into Part 2 is not left guessing.
+
+- **prior** — a belief assumed before evidence is added.
+- **diagnostic cascade** — the step-by-step narrowing from many candidate formulas to one.
+- **extent / covering relation** — in a concept lattice, the items that share a combination; and the link from a general group to a more specific one.
+- **CbO algorithm** — a procedure for listing every group of a concept lattice.
+- **bipartite** — a network with two kinds of item (here formulas and symptoms), linked only across kinds.
+- **spectral clustering / spectral axis** — a way of finding groups in a network from its overall structure; the "spectral axis" is the main direction along which the items differ.
+- **Fiedler AUC** — a score for whether a proposed two-way split (here yin versus yang) is the main dividing line of a network. 0.5 means no better than chance.
+- **set cover / Chvátal greedy bound** — a classic problem of covering everything with as few items as possible; the bound is a limit on how well the simple one-step-at-a-time rule can do.
+- **Fano-type bound** — a rough lower limit, from information theory, on how many questions are needed.
+- **Zipf prior** — an assumed pattern in which a few answers are very common and most are rare.
+- **degree-preserving rewiring** — randomly reconnecting a network while keeping each item's number of links.
+- **Hopfield network** — a simple model in which a stored pattern is completed from partial cues; used here as a model of a judgement settling.
+- **quantile** — a value below which a given share of results falls.
+- **watershed** — the authors' name for the point at which counting "no" answers changes the result.
+- **phase transition** — a sudden change in behaviour as a quantity crosses a threshold. Here it is a hypothesis awaiting testing, not an observation.

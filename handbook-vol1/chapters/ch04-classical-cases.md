@@ -48,6 +48,11 @@ case books and are not verified item by item by hand (source pack; B2 §2.1). Th
 token-error rates are 2.7% for herbs and 6.6% for symptoms (Handbook Ch.2 §2.3; B2 §2.1). Read
 the sample rows below with those two numbers in mind.
 
+Two kinds of mistake were counted. The first pair (1.3%, 4.6%) counts invented words: herb or
+symptom names produced by the model that do not occur in the original text. The second pair (2.7%,
+6.6%) is wider: it also counts words that were missed or split in the wrong place (Handbook Ch.2
+§2.3).
+
 ## The corpus at a glance
 
 All the numbers about the 4,259 cases in this book come from one data file. The corpus analysed

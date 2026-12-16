@@ -28,8 +28,9 @@ and carers**, and **For health professionals**. After Chapter 4, a **Walkthrough
 substance from its card to a real case record. After Chapter 6, a **Recap** summarises each chapter
 and a **Word list** defines the book's terms and answers common questions.
 
-The short guide **"How to read the numbers"** defines every statistical term used later. It
-contains no results; read it once, or look terms up as you meet them.
+The short guide **"How to read the numbers"** defines the terms used in Chapters 1 to 5 and in the plain-words part of Chapter 6. It
+contains no results; read it once, or look terms up as you meet them. Part 2 of Chapter 6 uses
+further mathematical terms that are not defined there.
 
 ## Three habits worth keeping
 

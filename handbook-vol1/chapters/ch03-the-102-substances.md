@@ -28,7 +28,7 @@ Each monograph gives the English common name, pinyin, and Chinese headword (`ite
 the evidence tier and descriptor, `support_n`, recorded aliases, top symptom pairs (`symptom_zh`,
 `lift`, `n`, and optional `formula_zh` / `basis_zh`), top formulas, top patterns, and any recorded
 caution or note string. Symptom pairs and rationale sentences are machine-extracted corpus
-statements, **not hand-verified**; they are listed for study of the corpus, not as advice.
+statements, **not hand-verified**; they are listed for study of the corpus, not as advice. In particular, an English sentence saying that a substance "is used to treat" a symptom is a rendering of a registry string. It is not a statement of this book and must not be read as advice that the substance treats anything.
 
 **Looking for a particular substance?** The monographs run in evidence-tier order, which is not
 an order a reader can guess. Use the alphabetical index of English names at the end of this

@@ -18,7 +18,9 @@ appears only where the source asset requires it, labeled as instrumentation.
 
 ## What "food–medicine homology" means
 
-*In plain words:* some things are both food and medicine. In China, the government keeps an
+*In plain words:* some things are both food and medicine. Ginger goes into a soup and also into a
+prescription: fresh ginger is named in 190 of the case records studied in this book. In China,
+the government keeps an
 official list of them; it has 102 entries, ginger and cinnamon among them. This chapter explains the
 list, and why being on it does not say how much recorded experience stands behind a substance. The
 wording of the source studies follows.
@@ -36,7 +38,7 @@ Catalog admission is a regulatory act; it is not, and does not claim to be, a st
 ## The catalog seen from outside China
 
 *In plain words:* a separate study compared the Chinese list with US food rules. Of the 102
-substances, 86 also have a route to food use in the US; 16 do not in that mapping. The comparison
+substances, 86 also have a route to food use in the US; 16 do not in that mapping. Of the 86, about 40 are named directly in US food rules, 2 (goji and monk fruit) have a formal notice to the US food authority, and about 44 count as food because they have long been eaten in the US. The comparison
 is descriptive, not a ranking of either system. The study's own wording follows.
 
 B8 cross-analyses all 102 cataloged substances against US food regulatory status (B8 Abstract). In its mapping, 86 substances (84.3%) have a US food-use pathway (classified as BOTH), while 16 substances (15.7%) are FMH-only (B8 §3.1; §4.2). Of the 86 BOTH substances, approximately 40 are explicitly listed as GRAS in 21 CFR §182 or §184, 2 have verified GRAS Notices (goji via GRAS Notice GRN 312 and monk fruit via GRAS Notice GRN 477), and approximately 44 are considered to have food status through a long, documented history of common food use in the US (B8 §3.1; Abstract). B8 labels these counts approximate pending its per-substance judgment-basis table (Supplementary Table S1, being finalized), and reports that no inferential test was performed on the classification (B8 §3.1).
