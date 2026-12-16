@@ -17,7 +17,8 @@ appears only where the source asset requires it, labeled as instrumentation.
 - Monographs are compiled strictly from `data/substances.json`; Chinese field values are reproduced
   verbatim from the registry, and no external claims are added.
 - Grouping decision (domain window): monographs are grouped by evidence tier A → B → C → D, in
-  registry array order within each tier.
+  registry array order within each tier. The tier is a band of historical evidence, not a ranking
+  of value or usefulness (see Chapter 5).
 - Entries whose English name is flagged uncertain carry `"confidence": "review"` in the JSON and a
   visible ⚠ marker below.
 
@@ -29,10 +30,23 @@ the evidence tier and descriptor, `support_n`, recorded aliases, top symptom pai
 caution or note string. Symptom pairs and rationale sentences are machine-extracted corpus
 statements, **not hand-verified**; they are listed for study of the corpus, not as advice.
 
+Three limits of the card data, stated once here:
+
+- **At most four symptom pairs per substance.** The ID-card registry stores the top four pairs at
+  most, so a card cannot show how many pairs a substance has in total. Where preprint B2 lists
+  more (for example five for kudzu root, 葛根, in its Table 2), the card shows only four.
+- **Formula names, patterns, aliases, notes and cautions are given in Chinese only.** They are
+  reproduced as the registry stores them and have not been translated; the caution strings
+  (`caution_zh`) in particular are safety-relevant and should be read with Chinese help or with
+  the registry app. Symptom terms are glossed in the table below.
+- **Two Chinese scripts appear.** Headwords and most fields are in simplified characters; the
+  registry's own descriptors and the symptom terms are in traditional characters. Both are kept
+  as stored.
+
 ## Symptom gloss
 
-Symptom terms are stored in the registry in Chinese. The table gives an English gloss so that the
-monographs below can be read without Chinese; the same gloss is shown in parentheses after each term.
+Symptom terms are stored in the registry in Chinese. The table gives an English gloss for the
+symptom terms; the same gloss is shown in parentheses after each term.
 
 | Term (as stored) | English gloss | Used in N entries | Source |
 |---|---|---|---|

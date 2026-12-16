@@ -57,8 +57,9 @@ rule (preprint B2, §2.4 "Grading"); the English tier names for A, B and C are B
 - **Tier B — preliminary fingerprint (初步指紋):** support ≥10 cases, without meeting both Tier A
   conditions.
 - **Tier C — scarce (記錄稀缺):** 1–9 cases.
-- **Tier D — no record in corpus (全庫無記錄):** zero cases. (B2 gives no separate English label
-  for D; this is a direct translation of the card's own descriptor.)
+- **Tier D — no record in corpus (全庫無記錄):** zero cases. (The English is quoted from the
+  card's own `tier_txt_en` field; B2 gives no separate English label for D and writes only
+  "zero cases".)
 
 The two ingredients are deliberately independent. In B2's words: "support measures breadth of
 historical use; registry pairs measure concentrated, above-baseline symptom association." The tiers
