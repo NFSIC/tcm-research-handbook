@@ -5,7 +5,7 @@
 | 1 | What is food–medicine homology | FMH preprint line (B-series); the 102-item catalog | draft (awaiting expert review) |
 | 2 | How to read a substance ID card | /en/apps/idcards/ app; B2 registry design | draft (awaiting expert review) |
 | 3 | The 102 substances, grouped by use-context | `data/substances.json` (102 entries, tiers 21A/51B/17C/13D) | draft (awaiting expert review) |
-| 4 | Classical cases: what the 4,259 structured cases look like | B2 registry; sample translations TO COMPILE | skeleton (blocked: no case-level text in public package) |
+| 4 | Classical cases: what the 4,259 structured cases look like | B2 registry; sample translations TO COMPILE | draft (awaiting expert review; sample translations are machine drafts) |
 | 5 | How evidence gets graded | B2 preprint, methods (incl. uncertainty audit) | draft (awaiting expert review) |
 | 6 | The corpus: 597 books, 619,440 statements | parent repo handbook Ch.6 S5.3 | draft (awaiting expert review) |
 | 7 | Reading the classics with data | P1/P3 preprints (Shanghan Lun formal modeling) | draft (awaiting expert review) |
