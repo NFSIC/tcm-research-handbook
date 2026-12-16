@@ -30,7 +30,9 @@ the evidence tier and descriptor, `support_n`, recorded aliases, top symptom pai
 caution or note string. Symptom pairs and rationale sentences are machine-extracted corpus
 statements, **not hand-verified**; they are listed for study of the corpus, not as advice.
 
-Three limits of the card data, stated once here:
+**Looking for a particular substance?** The monographs run in evidence-tier order, which is not
+an order a reader can guess. Use the alphabetical index of English names at the end of this
+chapter; it gives each substance's pinyin, Chinese name and card label.
 
 - **At most four symptom pairs per substance.** The ID-card registry stores the top four pairs at
   most, so a card cannot show how many pairs a substance has in total. Where preprint B2 lists
@@ -1157,3 +1159,116 @@ revised after expert review.
 
 > Guardrail carried by every chapter: this volume teaches the domain; audit/benchmark material
 > appears only where the source asset requires it, labeled as instrumentation.
+
+## Index of the 102 substances
+
+Sorted by English name. "Card" is the monograph's label above (the letter is the evidence
+tier, the number its place within the tier). ⚠ marks an English name still awaiting expert
+confirmation. Pinyin is given without tone marks; syllables are run together, as on the cards.
+
+| English name | Pinyin | Chinese | Card | Name |
+|---|---|---|---|---|
+| American ginseng | xiyangshen | 西洋参 | B29 |  |
+| apricot kernel | xingren | 杏仁 | B04 |  |
+| astragalus root | huangqi | 黄芪 | C09 |  |
+| bitter orange flower | daidaihua | 代代花 | D02 | ⚠ |
+| black pepper | heihujiao | 黑胡椒 | C13 |  |
+| black sesame seed | heizhima | 黑芝麻 | B32 |  |
+| black-striped snake | wushaoshe | 乌梢蛇 | D01 |  |
+| boat-fruited sterculia seed | pangdahai | 胖大海 | C07 |  |
+| cassia seed | juemingzi | 决明子 | C02 |  |
+| chicken gizzard membrane | jineijin | 鸡内金 | B35 |  |
+| chicory | juju | 菊苣 | D08 |  |
+| Chinese angelica root | danggui | 当归 | B03 |  |
+| Chinese dwarf cherry seed | yuliren | 郁李仁 | B46 |  |
+| Chinese flowering quince fruit | mugua | 木瓜 | A06 | ⚠ |
+| Chinese olive | qingguo | 青果 | B50 |  |
+| Chinese raspberry fruit | fupenzi | 覆盆子 | B47 |  |
+| Chinese yam | shanyao | 山药 | B16 |  |
+| chrysanthemum flower | juhua | 菊花 | A09 |  |
+| cinnamon bark | rougui | 肉桂 | A05 |  |
+| cistanche stem | roucongrong | 肉苁蓉 | B25 |  |
+| citron | xiangyuan | 香橼 | B44 |  |
+| clove | dingxiang | 丁香 | A21 |  |
+| codonopsis root | dangshen | 党参 | B19 |  |
+| coix seed | yiyiren | 薏苡仁 | B07 |  |
+| cornelian cherry fruit | shanzhuyu | 山茱萸 | B23 |  |
+| dahurian angelica root | baizhi | 白芷 | B26 |  |
+| dandelion | pugongying | 蒲公英 | B51 |  |
+| Dendrobium officinale stem | tiepishihu | 铁皮石斛 | B11 |  |
+| donkey-hide gelatin | ejiao | 阿胶 | A02 |  |
+| dried ginger | ganjiang | 干姜 | A03 |  |
+| emblic leafflower fruit | yuganzi | 余甘子 | D03 |  |
+| eucommia leaf | duzhongye | 杜仲叶 | D12 |  |
+| euryale seed | qianshi | 芡实 | A17 |  |
+| fennel fruit | xiaohuixiang | 小茴香 | A14 |  |
+| fermented soybean | dandouchi | 淡豆豉 | A16 |  |
+| field thistle herb | xiaoji | 小蓟 | B49 |  |
+| fingered citron | foshou | 佛手 | B41 |  |
+| fragrant Solomon's seal rhizome | yuzhu | 玉竹 | A08 |  |
+| fresh cogongrass rhizome | xianbaimaogen | 鲜白茅根 | B28 |  |
+| fresh ginger | shengjiang | 生姜 | A01 |  |
+| fresh reed rhizome | xianlugen | 鲜芦根 | B20 |  |
+| galangal rhizome | gaoliangjiang | 高良姜 | B38 |  |
+| gardenia fruit | zhizi | 栀子 | B24 |  |
+| gastrodia rhizome | tianma | 天麻 | A11 |  |
+| germinated barley | maiya | 麦芽 | A07 |  |
+| ginkgo seed | baiguo | 白果 | C14 |  |
+| goji berry | gouqizi | 枸杞子 | B14 |  |
+| hawthorn fruit | shanzha | 山楂 | B22 |  |
+| hemp seed | huomaren | 火麻仁 | A19 |  |
+| honey | fengmi | 蜂蜜 | C16 |  |
+| honeysuckle flower | jinyinhua | 金银花 | B13 |  |
+| houttuynia herb | yuxingcao | 鱼腥草 | D06 |  |
+| jujube | dazao | 大枣 | B17 |  |
+| kelp | kunbu | 昆布 | C04 |  |
+| kudzu root | gegen | 葛根 | A10 |  |
+| licorice root | gancao | 甘草 | B02 |  |
+| lily bulb | baihe | 百合 | B36 |  |
+| long pepper fruit | biba | 荜茇 | B48 |  |
+| longan aril | longyanrou | 龙眼肉 | B39 |  |
+| longstamen onion bulb | xiebai | 薤白 | B40 | ⚠ |
+| lophatherum herb | danzhuye | 淡竹叶 | B27 |  |
+| lotus leaf | heye | 荷叶 | B21 |  |
+| lotus seed | lianzi | 莲子 | A15 |  |
+| mint herb | bohe | 薄荷 | B15 |  |
+| monk fruit | luohanguo | 罗汉果 | D05 |  |
+| mosla herb | xiangru | 香薷 | B34 |  |
+| mulberry fruit | sangshen | 桑椹 | C01 |  |
+| mulberry leaf | sangye | 桑叶 | B09 |  |
+| nutmeg | roudoukou | 肉豆蔻 | C06 |  |
+| oyster shell | muli | 牡蛎 | B10 |  |
+| pagoda tree flower | huaihua | 槐花 | B42 |  |
+| pagoda tree flower bud | huaimi | 槐米 | C03 |  |
+| patchouli herb | huoxiang | 藿香 | A12 | ⚠ |
+| peach kernel | taoren | 桃仁 | A04 |  |
+| perilla leaf | zisu | 紫苏 | B33 |  |
+| pit viper | fushe | 蝮蛇 | D10 |  |
+| platycodon root | jiegeng | 桔梗 | B06 |  |
+| poria | fuling | 茯苓 | B01 |  |
+| purslane herb | machixian | 马齿苋 | C12 |  |
+| radish seed | laifuzi | 莱菔子 | B37 |  |
+| raisin tree seed | zhijuzi | 枳椇子 | D07 |  |
+| red tangerine peel | juhong | 橘红 | B08 | ⚠ |
+| reishi mushroom | lingzhi | 灵芝 | D11 |  |
+| rice bean | chixiaodou | 赤小豆 | B45 |  |
+| saffron | xihonghua | 西红花 | C10 |  |
+| sand ginger rhizome | shannai | 山柰 | D13 | ⚠ |
+| sea buckthorn | shaji | 沙棘 | D04 |  |
+| sharpleaf galangal fruit | yizhiren | 益智仁 | A20 | ⚠ |
+| Siberian Solomon's seal rhizome | huangjing | 黄精 | C08 |  |
+| Sichuan pepper | huajiao | 花椒 | B31 |  |
+| smoked plum | wumei | 乌梅 | A18 |  |
+| sour jujube seed | suanzaoren | 酸枣仁 | B12 |  |
+| star anise | bajiaohuixiang | 八角茴香 | C11 |  |
+| sword bean | daodou | 刀豆 | C05 |  |
+| tangerine peel | jupi | 橘皮 | B05 |  |
+| torreya seed | feizi | 榧子 | C17 |  |
+| tsaoko fruit | caoguo | 草果 | B30 |  |
+| turmeric | jianghuang | 姜黄 | B43 |  |
+| villous amomum fruit | sharen | 砂仁 | B18 |  |
+| white hyacinth bean | baibiandou | 白扁豆 | A13 |  |
+| white hyacinth bean flower | baibiandouhua | 白扁豆花 | C15 |  |
+| yellow mustard seed | huangjiezi | 黄芥子 | D09 |  |
+
+Names marked ⚠ (7 in total): daidaihua (bitter orange flower); mugua (Chinese flowering quince fruit); xiebai (longstamen onion bulb); huoxiang (patchouli herb); juhong (red tangerine peel); shannai (sand ginger rhizome); yizhiren (sharpleaf galangal fruit).
