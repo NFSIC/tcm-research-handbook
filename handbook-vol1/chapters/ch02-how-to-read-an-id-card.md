@@ -92,7 +92,7 @@ more corpus material to inspect, not stronger clinical proof.
 
 Dried ginger has ten recorded aliases:
 
-干姜 (gan jiang); 泡淡生干姜 (pao dan sheng gan jiang); 淡干姜 (dan gan jiang); 炒干姜 (chao gan jiang); 炒淡干姜 (chao dan gan jiang); 炒黄干姜 (chao huang gan jiang); 炮干姜 (pao gan jiang); 生干姜 (sheng gan jiang); 生淡干姜 (sheng dan gan jiang); 蜜炙干姜 (mi zhi gan jiang).
+干姜 (gan jiang); 泡淡生干姜 (pao dan sheng gan jiang); 淡干姜 (dan gan jiang); 炒干姜 (chao gan jiang); 炒淡干姜 (chao dan gan jiang); 炒黄干姜 (chao huang gan jiang); 炮干姜 (pao gan jiang); 生干姜 (sheng gan jiang); 生淡干姜 (sheng dan gan jiang); 蜜炙干姜 (mi zhi gan jiang).
 
 Aliases matter because the corpus uses many historical and processing-specific names. The registry
 groups those aliases under one card so that records naming 炒干姜 or 炮干姜 still count toward dried
@@ -108,9 +108,9 @@ short basis sentence (`basis_zh`). For dried ginger the four pairs are:
 
 | Symptom (`symptom_zh`, with English gloss) | `lift` | `n` | `formula_zh` | `basis_zh` (verbatim, not hand-verified) |
 |---|---|---|---|---|
-| 嘔吐 (vomiting) | 8.37 | 19 | 理中丸 (li zhong wan, "Center-Regulating Pill") | 理中丸中干姜能温中散寒，止呕止泻，用于治疗呕吐。 — English (draft translation of the registry sentence, not advice): "In Li Zhong Wan, Gan Jiang can warm the middle and disperse cold, stop vomiting and stop diarrhea, and is used to treat vomiting." |
-| 腹痛 (abdominal pain) | 5.51 | 25 | 四逆汤 (si ni tang, "Four Reversal Decoction") | 四逆汤中干姜温中散寒，以治腹痛 — English (draft translation of the registry sentence, not advice): "In Si Ni Tang, Gan Jiang warms the middle and disperses cold, to treat abdominal pain" |
-| 不得臥 (cannot lie down to sleep)* | 3.97 | 9 | 干姜人参汤 (gan jiang ren shen tang, "Dried Ginger and Ginseng Decoction") | 干姜味辛，性温，能温中止呕，散寒止痛，故可用于治疗不得卧。 — English (draft translation of the registry sentence, not advice): "Gan Jiang is pungent in flavor and warm in nature, can warm the middle and stop vomiting, disperse cold and stop pain; therefore it can be used to treat inability to lie down." |
+| 嘔吐 (vomiting) | 8.37 | 19 | 理中丸 (li zhong wan, "Center-Regulating Pill") | 理中丸中干姜能温中散寒，止呕止泻，用于治疗呕吐。 — English (draft translation of the registry sentence, not advice): "In Li Zhong Wan, Gan Jiang can warm the middle and disperse cold, stop vomiting and stop diarrhea, and is used to treat vomiting." |
+| 腹痛 (abdominal pain) | 5.51 | 25 | 四逆汤 (si ni tang, "Four Reversal Decoction") | 四逆汤中干姜温中散寒，以治腹痛 — English (draft translation of the registry sentence, not advice): "In Si Ni Tang, Gan Jiang warms the middle and disperses cold, to treat abdominal pain" |
+| 不得臥 (cannot lie down to sleep)* | 3.97 | 9 | 干姜人参汤 (gan jiang ren shen tang, "Dried Ginger and Ginseng Decoction") | 干姜味辛，性温，能温中止呕，散寒止痛，故可用于治疗不得卧。 — English (draft translation of the registry sentence, not advice): "Gan Jiang is pungent in flavor and warm in nature, can warm the middle and stop vomiting, disperse cold and stop pain; therefore it can be used to treat inability to lie down." |
 | 不欲飲食 (poor appetite) | 3.08 | 7 | — | — |
 
 The English glosses in parentheses are reading aids, not clinical terminology. Where B2 has a
@@ -136,7 +136,7 @@ How to read the columns:
 
 ### 6. `top_formulas_zh` — associated formulas
 
-Dried ginger's card lists four top formulas: 生姜泻心汤 (sheng jiang xie xin tang, "Fresh Ginger Heart-Draining Decoction"); 温胆汤 (wen dan tang, "Gallbladder-Warming Decoction"); 都气丸 (du qi wan, "Qi-Holding Pill"); 香砂枳术丸 (xiang sha zhi zhu wan, "Costusroot, Amomum, Immature Orange and Atractylodes Pill").
+Dried ginger's card lists four top formulas: 生姜泻心汤 (sheng jiang xie xin tang, "Fresh Ginger Heart-Draining Decoction"); 温胆汤 (wen dan tang, "Gallbladder-Warming Decoction"); 都气丸 (du qi wan, "Qi-Holding Pill"); 香砂枳术丸 (xiang sha zhi zhu wan, "Costusroot, Amomum, Immature Orange and Atractylodes Pill").
 
 These are the formulas most frequently associated with the substance in the extracted records. The
 list is a reading aid: it points to the formulas and cases a learner can examine next. It is raw
@@ -144,7 +144,7 @@ frequency-style summary data, not a prescribing list.
 
 ### 7. `top_patterns_zh` — associated patterns
 
-The card lists: 证型 (zheng xing, "pattern type"); 痰饮内阻 (tan yin nei zu, "internal obstruction of phlegm-rheum"); 阳气欲尽，浊阴冲逆 (yang qi yu jin zhuo yin chong ni, "yang qi about to be exhausted, turbid yin rushing upward"); 肝胃同治 (gan wei tong zhi, "liver and stomach treated together").
+The card lists: 证型 (zheng xing, "pattern type"); 痰饮内阻 (tan yin nei zu, "internal obstruction of phlegm-rheum"); 阳气欲尽，浊阴冲逆 (yang qi yu jin zhuo yin chong ni, "yang qi about to be exhausted, turbid yin rushing upward"); 肝胃同治 (gan wei tong zhi, "liver and stomach treated together").
 
 Pattern fields summarize the pattern labels attached to associated cases. Some entries are generic
 placeholders produced during extraction (for example, 证型 or 证型未提及 rather than a named

@@ -22,8 +22,8 @@ mean.
 
 - **It is not medical advice.** Nothing here recommends taking, avoiding, buying or prescribing
   anything. Historical prescriptions are shown as records of what physicians wrote.
-- **It is not a claim that any substance works.** The case records contain no doses and no
-  outcomes. A grade describes how often and how concentratedly a substance appears in the
+- **It is not a claim that any substance works.** The case records have no dose or outcome
+  fields: dose and outcome were not extracted or analysed. A grade describes how often and how concentratedly a substance appears in the
   written record.
 - **It is not a statement about traditional medicine as a whole.** One list and one corpus are
   studied; the tradition is far larger.

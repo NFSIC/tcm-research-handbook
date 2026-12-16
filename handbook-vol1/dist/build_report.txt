@@ -1,15 +1,21 @@
-00-about-this-volume.md                    568 words | stripped: own title line
-01-how-to-use-this-book.md                 470 words | stripped: own title line
+00-about-this-volume.md                    576 words | stripped: own title line
+04-what-this-book-can-and-cannot-say.md    640 words | stripped: own title line
+01-how-to-use-this-book.md                 598 words | stripped: own title line
+05-for-patients-and-carers.md              490 words | stripped: own title line
+06-for-health-professionals.md             876 words | stripped: own title line
 02-pronunciation-and-names.md              406 words | stripped: own title line
 03-sources-and-citations.md                395 words | stripped: own title line
-ch01-what-is-fmh.md                       1144 words | stripped: status/QA note line; Locked sources + Beats + standing guardrail
-ch00-how-to-read-the-numbers.md           1076 words | stripped: status/QA note line; Locked sources + Beats + standing guardrail
+ch01-what-is-fmh.md                       1276 words | stripped: status/QA note line; Locked sources + Beats + standing guardrail
+ch00-how-to-read-the-numbers.md           1165 words | stripped: status/QA note line; Locked sources + Beats + standing guardrail
 ch05-how-evidence-is-graded.md           English names added after pinyin: 30
-ch05-how-evidence-is-graded.md            2138 words | stripped: status/QA note line; Locked sources + Beats + standing guardrail; xref: 'The substance ID cards in Chapter 3 labe'; xref: 'The substance card in Chapter 3 lists'
-ch02-how-to-read-an-id-card.md            1678 words | stripped: status/QA note line; status/QA note line; status/QA note line; status/QA note line; status/QA note line; Locked sources + Beats + standing guardrail; xref: 'opens Chapter 3.'
-ch04-classical-cases.md                   1290 words | stripped: status/QA note line; Locked sources + Beats + standing guardrail; xref: 'evidence grades of Chapters 2, 3 and 5 a'
-ch06-the-corpus.md                        1216 words | stripped: status/QA note line; Locked sources + Beats + standing guardrail; xref: '(Chapters 2–5) is built'
-ch07-reading-the-classics-with-data.md    3204 words | stripped: status/QA note line; Locked sources + Beats + standing guardrail
-ch03-the-102-substances.md               17043 words | stripped: status/QA note line; xref: '(see Chapter 5)'
+ch05-how-evidence-is-graded.md            2351 words | stripped: status/QA note line; Locked sources + Beats + standing guardrail; xref: 'The substance ID cards in Chapter 3 labe'; xref: 'The substance card in Chapter 3 lists'
+ch02-how-to-read-an-id-card.md            1653 words | stripped: status/QA note line; status/QA note line; status/QA note line; status/QA note line; status/QA note line; Locked sources + Beats + standing guardrail; closing guardrail blockquote x1; xref: 'opens Chapter 3.'
+ch04-classical-cases.md                   1409 words | stripped: status/QA note line; Locked sources + Beats + standing guardrail; xref: 'evidence grades of Chapters 2, 3 and 5 a'
+walkthrough-dried-ginger.md               1324 words | stripped: own title line
+ch06-the-corpus.md                        1363 words | stripped: status/QA note line; Locked sources + Beats + standing guardrail; xref: '(Chapters 2–5) is built'
+ch07-reading-the-classics-with-data.md    3244 words | stripped: status/QA note line; Locked sources + Beats + standing guardrail
+chapter-summaries.md                       911 words | stripped: own title line
+glossary-and-questions.md                 1790 words | stripped: own title line
+ch03-the-102-substances.md               19879 words | stripped: status/QA note line; Locked sources + Beats + standing guardrail; closing guardrail blockquote x1; grouping-decision bullet
 chA0-appendix.md                           836 words | stripped: status/QA note line; Locked sources + Beats + standing guardrail
 ch08-ai-models-on-fmh.md                   796 words | stripped: status/QA note line; Locked sources + Beats + standing guardrail

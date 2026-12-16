@@ -18,8 +18,8 @@ appears only where the source asset requires it, labeled as instrumentation.
 
 ## From a case record to a structured row
 
-A case book records consultations. In this corpus each consultation has been reduced to six
-columns, and the evidence grades of Chapters 2, 3 and 5 are counts over those columns (Handbook Ch.2 §2.1):
+A case book is a doctor's record of patients. In this corpus each consultation has been turned
+into a row with six parts, and the evidence grades of Chapters 2, 3 and 5 are counts over those columns (Handbook Ch.2 §2.1):
 
 - **book** — provenance: which text the case comes from;
 - **symptoms** (主觀症狀) — what the patient reports;
@@ -31,7 +31,10 @@ columns, and the evidence grades of Chapters 2, 3 and 5 are counts over those co
 Symptoms and herbs are separated inside their fields by the Chinese enumeration comma `、`
 (source pack).
 
-The text was turned into rows in three stages (Handbook Ch.2 §2.2). The first, **segmentation**,
+In plain words: first a program divides a book into passages that may each describe a
+consultation (where several stick together, the case count is a lower bound); next a language model
+sorts each passage into the six fields; finally a rule checks that every extracted herb and symptom
+actually occurs in the passage. The technical description follows. The text was turned into rows in three stages (Handbook Ch.2 §2.2). The first, **segmentation**,
 splits a book into candidate case segments using attribute markers and formula-name detection;
 where several cases stick together in one segment, the case count is a lower bound. The second,
 **structured extraction**, sends each segment to a language model (GLM-flash) with a
@@ -47,7 +50,8 @@ the sample rows below with those two numbers in mind.
 
 ## The corpus at a glance
 
-The corpus analysed in this volume is the file of record `results/v65_yian_alllib.csv`: 4,259
+All the numbers about the 4,259 cases in this book come from one data file. The corpus analysed
+in this volume is the file of record `results/v65_yian_alllib.csv`: 4,259
 cases from 28 books in six columns (source pack; B2 §2.1).
 
 | Statistic | Value |
@@ -65,8 +69,9 @@ cases from 28 books in six columns (source pack; B2 §2.1).
 Two readings of the table are worth keeping in mind. First, most cases carry a symptoms entry
 (4,227) and an herbs entry (3,668), but a pulse entry appears in only 1,996 of the 4,259 cases,
 and a pattern entry in 2,751. Second, only 965 cases have all six fields filled at once, so a
-large share of rows are partly empty (source pack). The table counts what the books wrote down
-and nothing else.
+large share of rows are partly empty (source pack). The table counts filled fields in the extracted dataset. A blank may mean that the book did not
+record the information, or that the extraction did not capture it; the table cannot tell the two
+apart.
 
 ## Three sample cases, translated
 
@@ -95,7 +100,7 @@ herbs: 羚羊角、连翘、香豉、皮白、半夏曲、黑山栀
   is dizziness (烦则火升眩晕); sitting quietly, the spirit is a little calmer (静坐神识稍安).
 - **pulse**: the pulse on the left is floating, wiry and rapid (脉左浮弦数).
 - **pattern**: method of treating Shaoyang and Yangming together (少阳阳明同治法), phlegm-fire
-  (痰火).
+  (痰火). These are traditional categories; the row does not translate them into a modern diagnosis.
 - **formula**: 羚羊角 连翘 香豆豉 广皮白 半夏曲 黑山栀 — pinyin: Lingyangjiao, Lianqiao, Xiang Douchi,
   Guang Pi Bai, Banxia Qu, Hei Shanzhi. This row's formula field lists ingredients rather than
   a named formula, and is kept as recorded.

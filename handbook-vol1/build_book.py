@@ -19,13 +19,16 @@ import hashlib, json, re, sys
 from pathlib import Path
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 HERE = Path(__file__).resolve().parent
-CH, FR, DIST = HERE / "chapters", HERE / "front", HERE / "dist"
+CH, FR, PT, DIST = HERE / "chapters", HERE / "front", HERE / "parts", HERE / "dist"
 DIST.mkdir(exist_ok=True)
 
 # ---- the book, in order: (kind, file, number/label, reader title) -------------------------------
 ORDER = [
     ("front", "00-about-this-volume.md", "", "About this volume"),
+    ("front", "04-what-this-book-can-and-cannot-say.md", "", "What this book can and cannot tell you"),
     ("front", "01-how-to-use-this-book.md", "", "How to use this book"),
+    ("front", "05-for-patients-and-carers.md", "", "For patients and carers: what the grades do not tell you"),
+    ("front", "06-for-health-professionals.md", "", "For health professionals: what this registry is, and what it is not"),
     ("front", "02-pronunciation-and-names.md", "", "A short guide to pronunciation and names"),
     ("front", "03-sources-and-citations.md", "", "Sources and citations: the five source documents"),
     ("chapter", "ch01-what-is-fmh.md", "1", "What is food–medicine homology?"),
@@ -33,8 +36,11 @@ ORDER = [
     ("chapter", "ch05-how-evidence-is-graded.md", "2", "How evidence gets graded"),
     ("chapter", "ch02-how-to-read-an-id-card.md", "3", "How to read a substance ID card"),
     ("chapter", "ch04-classical-cases.md", "4", "Classical cases: what the 4,259 structured records look like"),
+    ("part", "walkthrough-dried-ginger.md", "Walkthrough", "One substance, end to end: dried ginger"),
     ("chapter", "ch06-the-corpus.md", "5", "The larger corpus: 597 books, 619,440 statements"),
     ("chapter", "ch07-reading-the-classics-with-data.md", "6", "Reading the classics with data"),
+    ("part", "chapter-summaries.md", "Recap", "What each chapter showed"),
+    ("part", "glossary-and-questions.md", "Word list", "Words used in this book, and questions readers ask"),
     ("chapter", "ch03-the-102-substances.md", "Reference", "The 102 substances"),
     ("chapter", "chA0-appendix.md", "Appendix A", "The data files, licences, and how to cite"),
     ("chapter", "ch08-ai-models-on-fmh.md", "Appendix B", "A benchmark for AI models (an instrument, not the subject)"),
@@ -66,12 +72,20 @@ def strip(text, fname):
         lines = lines[1:]
     # drop "## Locked sources" and "## Beats ..." sections up to the standing note
     text2 = "\n".join(lines)
-    m = re.search(r"^## Locked sources.*?" + re.escape(NOTE), text2, flags=re.S | re.M)
+    m = re.search(r"^## Locked sources?.*?" + re.escape(NOTE), text2, flags=re.S | re.M)
     if m:
         removed.append("Locked sources + Beats + standing guardrail")
         text2 = text2[m.end():]
     elif "## Beats" in text2:
         removed.append("WARNING: Beats section without standing note — left in place")
+    # the standing guardrail is also repeated as a closing blockquote in some chapters
+    text2, n_end = re.subn(r"^> Guardrail carried by every chapter:.*?(?:\n\n|\Z)", "", text2, flags=re.S | re.M)
+    if n_end:
+        removed.append("closing guardrail blockquote x%d" % n_end)
+    # compilation-only bullet in the catalogue's guardrail list (who decided the grouping)
+    text2, n_grp = re.subn(r"^- Grouping decision \(domain window\):.*?\n\n", "", text2, flags=re.S | re.M)
+    if n_grp:
+        removed.append("grouping-decision bullet")
     # the ch07 guardrail note has no "Locked sources" heading but has the note
     text2 = re.sub(r"^> status:.*?\n\n", "", text2, flags=re.S | re.M)
     text2 = text2.lstrip("\n")
@@ -98,7 +112,6 @@ def name_fix(text):
 # The chapter files keep the working numbering (ch02 = ID card, ch03 = catalogue, ch05 = grading).
 XREF = {
     "ch02-how-to-read-an-id-card.md": [("opens Chapter 3.", "is given at the start of the Reference catalogue.")],
-    "ch03-the-102-substances.md": [("(see Chapter 5)", "(see Chapter 2)")],
     "ch04-classical-cases.md": [("evidence grades of Chapters 2, 3 and 5 are counts", "evidence grades of Chapters 2 and 3 and of the Reference catalogue are counts")],
     "ch05-how-evidence-is-graded.md": [("The substance ID cards in Chapter 3 label", "The substance ID cards in the Reference catalogue label"),
                                        ("The substance card in Chapter 3 lists", "The substance card in the Reference catalogue lists")],
@@ -107,7 +120,7 @@ XREF = {
 
 book, toc = [], []
 for kind, fname, num, title in ORDER:
-    p = (FR if kind == "front" else CH) / fname
+    p = {"chapter": CH, "front": FR, "part": PT}[kind] / fname
     raw = p.read_text(encoding="utf-8")
     if kind == "chapter":
         body, removed = strip(raw, fname)

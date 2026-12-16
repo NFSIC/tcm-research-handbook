@@ -10,7 +10,7 @@ The chapters are in a teaching order, and the catalogue is at the back for looku
 | **A student or teacher** | The whole book in order. Chapters 2 to 5 build the method step by step; the Reference catalogue is something you return to. |
 | **A researcher or developer** | Chapter 2, then Appendix B, then Volume 2 for the machinery. |
 | **Someone looking up one substance** | Go straight to the alphabetical index at the end of the Reference catalogue and follow the card label. |
-
+| **A patient or carer** | What this book can and cannot tell you → For patients and carers → About this volume → the Walkthrough (one substance, end to end). The technical parts can be skipped. |\n| **A health professional** | What this book can and cannot tell you → For health professionals → Chapter 2 (how grades work) → Chapter 4 (case records) → Appendix A. |\n
 ## What each part does
 
 1. **Chapter 1** explains the list, its history and scope, and why being listed is not the same as being evidenced.
@@ -22,6 +22,11 @@ The chapters are in a teaching order, and the catalogue is at the back for looku
 - **Reference catalogue** lists all 102 substances, with an alphabetical index.
 - **Appendix A** covers the data files, licences and how to cite.
 - **Appendix B** describes a benchmark used to test AI models. It is an instrument, not part of the subject.
+
+Three front pages need no chapter first: **What this book can and cannot tell you**, **For patients
+and carers**, and **For health professionals**. After Chapter 4, a **Walkthrough** follows one
+substance from its card to a real case record. After Chapter 6, a **Recap** summarises each chapter
+and a **Word list** defines the book's terms and answers common questions.
 
 The short guide **"How to read the numbers"** defines every statistical term used later. It
 contains no results; read it once, or look terms up as you meet them.

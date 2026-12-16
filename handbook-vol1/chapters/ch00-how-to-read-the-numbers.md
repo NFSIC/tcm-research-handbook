@@ -21,16 +21,18 @@ understanding the mathematics; a reader who knows what the words mean can follow
 ## Counting
 
 - **support** — the number of distinct cases in which a substance appears. A case that mentions
-  the substance twice counts once. Support measures how *widely* a substance was used.
+  the substance twice counts once. Support measures how *widely* a substance was used. "Widely" means within these records: it does
+  not measure use across China or across all periods.
 - **co-occurrence** — the number of distinct cases in which a substance and a particular symptom
   appear together.
 - **baseline** — how often a symptom appears in a fixed reference set, used as the yardstick. The
   reference is external to the case corpus, so the comparison does not depend on the corpus.
 - **lift** — how much more often a symptom appears with a substance than the baseline would lead
   one to expect. A lift of 3 means "three times the baseline rate". Lift is a *ratio*, not a
-  probability and not a test. Because it is a ratio, a substance that appears in a very large
-  share of all cases cannot have a high lift: there is nothing left for it to be "three times".
-  That is arithmetic, not a finding about the substance.
+  probability and not a test. For a substance that appears in a very large share of all cases, the comparison settles
+  towards one number: how common the symptom is in this corpus divided by how common it is in the
+  reference set. That ratio is close to 1 where the two agree, so such a substance tends to show
+  lift near 1 whatever its symptoms. That is arithmetic, not a finding about the substance.
 - **registry pair** — a substance–symptom association that passes a fixed rule (enough
   co-occurrences and enough lift). Pairs are curated associations, **not** discoveries or
   evidence of effect.
@@ -68,8 +70,12 @@ understanding the mathematics; a reader who knows what the words mean can follow
 - **empirical false discovery rate (FDR)** — here, the expected number of chance entries
   divided by the observed number of entries. It is an average over the whole registry; it does
   **not** say which particular pairs are the chance ones, and it is not a per-pair probability.
-- **p-value** — how surprising the data would be if there were no effect. A small p-value is
-  evidence against "no effect"; it is not the probability that the finding is true.
+  Concretely: the published list has 130 entries. Shuffling the records and re-running the rule
+  produced lists averaging 46.2 or 59.2 entries, depending on the shuffle, which is 36 or 46
+  percent of 130.
+- **p-value** — how surprising a test result would be under a stated "no difference" or "no
+  association" model. A small p-value is evidence against that model; it is not the probability
+  that a finding is true, and not evidence that a treatment works.
 - **multiple comparisons / Holm correction** — when many tests are run, some will look
   "significant" by luck. A correction raises the bar so that the *family* of tests keeps its
   error rate. A result that does not survive the correction is reported as preliminary.

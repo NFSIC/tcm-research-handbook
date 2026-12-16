@@ -18,6 +18,11 @@ appears only where the source asset requires it, labeled as instrumentation.
 
 ## What "food–medicine homology" means
 
+*In plain words:* some things are both food and medicine. In China, the government keeps an
+official list of them; it has 102 entries, ginger and cinnamon among them. This chapter explains the
+list, and why being on it does not say how much recorded experience stands behind a substance. The
+wording of the source studies follows.
+
 Food–medicine homology (FMH, 食药同源) concerns substances that serve both food and medicinal purposes, at the intersection of food law and pharmaceutical regulation (B8 §1). Two prominent frameworks are China's FMH catalog, administered by the National Health Commission, and the US FDA's Generally Recognized as Safe (GRAS) system (B8 §1). The FMH catalog is a list of designated substances admitted for food use (B2 §1.1). In its current form it lists 102 substances, compiled from official announcements of the National Health Commission with batch labels for 2002, 2019, and 2023 (B8 §1; §2.1). Each item in the catalog carries a Chinese name, a category (食药同源 "food–medicine homology", 配伍禁忌 "incompatibility contraindications" or 妊娠禁忌 "pregnancy taboos"), and a batch note (B8 §2.1).
 
 ## History and scope of the catalog
@@ -30,6 +35,10 @@ Catalog admission is a regulatory act; it is not, and does not claim to be, a st
 
 ## The catalog seen from outside China
 
+*In plain words:* a separate study compared the Chinese list with US food rules. Of the 102
+substances, 86 also have a route to food use in the US; 16 do not in that mapping. The comparison
+is descriptive, not a ranking of either system. The study's own wording follows.
+
 B8 cross-analyses all 102 cataloged substances against US food regulatory status (B8 Abstract). In its mapping, 86 substances (84.3%) have a US food-use pathway (classified as BOTH), while 16 substances (15.7%) are FMH-only (B8 §3.1; §4.2). Of the 86 BOTH substances, approximately 40 are explicitly listed as GRAS in 21 CFR §182 or §184, 2 have verified GRAS Notices (goji via GRAS Notice GRN 312 and monk fruit via GRAS Notice GRN 477), and approximately 44 are considered to have food status through a long, documented history of common food use in the US (B8 §3.1; Abstract). B8 labels these counts approximate pending its per-substance judgment-basis table (Supplementary Table S1, being finalized), and reports that no inferential test was performed on the classification (B8 §3.1).
 
 The 16 FMH-only substances comprise 13 botanical or fungal substances with US Dietary Supplement Health and Education Act (DSHEA) dietary-supplement status plus 3 animal-derived substances—ejiao and two snake substances (乌梢蛇, *Zaocys dhumnades*; 蝮蛇, *Gloydius brevicaudus*)—with no established US pathway in B8's mapping (B8 §3.1; §4.2). B8 reads this as a predictable pattern rather than an arbitrary exclusion: the 13 entered the FMH catalog through the "medicine" pathway of traditional pharmacopoeia recognition rather than through food history, and in the US are regulated as DSHEA dietary supplements, a parallel compliance track under the DSHEA framework (whose own safety assessments apply) that restricts them from unqualified food use (B8 §4.2). DSHEA dietary-supplement status does not count toward the BOTH classification in B8's criteria (B8 §2.2).
@@ -39,6 +48,9 @@ B8 also reports a descriptive association between classical evidence grade and U
 B8 keeps several caveats around these numbers. Listing overlap does not imply regulatory equivalence: differences in permitted use levels, preparation forms, and purity standards would require detailed negotiation (B8 §5). Self-affirmed GRAS not notified to FDA is not captured, so the true overlap is potentially higher and the 15.7% FMH-only share should be read as an upper-bound estimate (B8 §4.4). Matching is at substance level, not extract level; classification is at whole-substance level, and extracts and concentrates may have different regulatory status from the parent herb (B8 §4.4). Matching for the EU (Novel Food, Reg 2015/2283), Japan (FOSHU), and Canada was deferred as future work (B8 §4.4). This section is a descriptive comparison of two systems' food-use categories, not a ranking of the systems.
 
 ## Why a graded evidence registry
+
+*In plain words:* the grades sort the historical record and suggest which substances are worth
+studying first. They do not decide whether a substance works.
 
 Because catalog membership itself conveys no information about the depth or concentration of historical clinical evidence behind each substance (B2 Abstract), B2 turns to the historical clinical record and builds a graded evidence registry covering all 102 cataloged substances (B2 §1.1–1.3). Its raw material is the medical case (医案) literature: physicians' own records of consultations, symptoms, patterns, and prescriptions (B2 §1.2). A corpus of structured case records is treated as historical real-world data (RWD)—observed practice, not designed experiment (B2 §1.2). B2 works from 4,259 cases in 28 classical case books, spanning Ming–Qing to early Republican practice, matched against all 102 FMH substances (B2 Abstract; §2.1).
 
