@@ -6,13 +6,14 @@ discovery but a confirmation.
 
 ## How to report an error
 
-Open an issue at the repository of the series: `github.com/NFSIC/tcm-research-handbook`.
-Give the edition you are reading and the passage. Wrong English names, mistranslated symptoms and
-numbers that do not match the data file are exactly the reports that are wanted.
+Write to **feedback@nfsic.org**, or open an issue at the repository of the series:
+`github.com/NFSIC/tcm-research-handbook`. Give the edition you are reading and the passage.
+Wrong English names, mistranslated symptoms and numbers that do not match the data file are
+exactly the reports that are wanted.
 
-**A dedicated corrections e-mail address has not been set up yet.** It will be added to this page
-when the first public edition is released. The authors cannot answer questions about what to take
-or avoid.
+This address is for corrections to the book and its data only. It does not answer questions about
+what to take or avoid, and it cannot give medical advice. Please do not send personal medical
+information.
 
 ## Versions
 

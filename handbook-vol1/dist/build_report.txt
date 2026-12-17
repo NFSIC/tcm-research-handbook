@@ -16,7 +16,7 @@ ch06-the-corpus.md                        1445 words | stripped: status/QA note 
 ch07-reading-the-classics-with-data.md    3288 words | stripped: status/QA note line; Locked sources + Beats + standing guardrail
 chapter-summaries.md                       932 words | stripped: own title line
 glossary-and-questions.md                 2197 words | stripped: own title line
-known-open-items.md                        942 words | stripped: own title line
+known-open-items.md                        946 words | stripped: own title line
 ch03-the-102-substances.md               21456 words | stripped: status/QA note line; Locked sources + Beats + standing guardrail; closing guardrail blockquote x1; grouping-decision bullet
 chA0-appendix.md                           836 words | stripped: status/QA note line; Locked sources + Beats + standing guardrail
 ch08-ai-models-on-fmh.md                   796 words | stripped: status/QA note line; Locked sources + Beats + standing guardrail
